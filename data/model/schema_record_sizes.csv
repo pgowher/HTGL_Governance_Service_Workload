@@ -1,0 +1,8 @@
+event_class,standard,n_fields,bytes_json,bytes_cbor,bytes_protobuf,bytes_crypto_raw
+consent_state_change,ISO/IEC TS 27560 consent record + CDR consent arrangement,12,678,491,353,96
+authorization_decision,IEC 62351-8 RBAC / XACML-style decision record,9,406,277,181,64
+failed_authorization,Decision record with error (FAPI/CDR error codes),9,453,324,232,64
+revocation_notice,CDR arrangement revocation (RFC 7009-style) notification,7,361,217,149,64
+der_metadata_change,IEEE 2030.5 DERCapability/DERSettings subset + AEMO DER Register device fields,13,441,338,224,96
+integrity_checkpoint,RFC 9162 signed tree head,5,278,200,149,96
+housekeeping,Key rotation / policy distribution notice (generic signed control message),7,368,238,156,96

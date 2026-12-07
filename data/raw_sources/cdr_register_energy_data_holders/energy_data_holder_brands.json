@@ -1,0 +1,940 @@
+{
+  "data": [
+    {
+      "dataHolderBrandId": "0f04b9b4-3881-ef11-9443-000d3a79c46e",
+      "interimId": "8a28d246-46ba-4ff3-afcd-14b7d728fa1c",
+      "brandName": "Arcline by RACV",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://public.1stenergy.com.au/public/cdr_arcline.png",
+      "publicBaseUri": "https://public.cdr.energy.arcline.com.au",
+      "abn": "23606408879",
+      "acn": "606408879",
+      "lastUpdated": "2026-11-09T03:49:25Z"
+    },
+    {
+      "dataHolderBrandId": "6b72fd10-3c81-ef11-9443-000d3a79c46e",
+      "interimId": "dfa87138-0611-45c1-a53b-f30d0c0b8de7",
+      "brandName": "Cooperative Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://public.1stenergy.com.au/public/cdr_copower.png",
+      "publicBaseUri": "https://public.cdr.cooperativepower.org.au",
+      "abn": "23606408879",
+      "acn": "606408879",
+      "lastUpdated": "2026-11-09T03:49:25Z"
+    },
+    {
+      "dataHolderBrandId": "31ed7874-3c81-ef11-9443-000d3a79c46e",
+      "interimId": "d5ac4f60-9bec-4602-8dd5-9dbff6b27f8c",
+      "brandName": "RAA Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://public.1stenergy.com.au/public/cdr_raa.png",
+      "publicBaseUri": "https://public.cdr.energy.raa.com.au",
+      "abn": "23606408879",
+      "acn": "606408879",
+      "lastUpdated": "2026-11-09T03:49:25Z"
+    },
+    {
+      "dataHolderBrandId": "721f880f-8e74-ef11-a4e6-000d3a79f8aa",
+      "interimId": "d5693987-1937-4f43-bddc-9df57b1866b0",
+      "brandName": "Aurora Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.auroraenergy.com.au/sites/default/files/2020-05/aurora-logo-transparent.png",
+      "publicBaseUri": "https://public.cdr.auroraenergy.com.au",
+      "abn": "85082464622",
+      "acn": "082464622",
+      "lastUpdated": "2026-09-02T10:51:09Z"
+    },
+    {
+      "dataHolderBrandId": "244d8a80-3828-ed11-a832-000d3a8830d6",
+      "interimId": "37aebb2d-d96c-419f-8be4-f42cdffdb238",
+      "brandName": "Origin Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://res.cloudinary.com/originenergy/image/upload/v1667947270/CDR/origin-energy-logo.png",
+      "publicBaseUri": "https://public.mydata.cdr.originenergy.com.au",
+      "abn": "30000051696",
+      "acn": "000051696",
+      "lastUpdated": "2026-09-02T10:51:12Z"
+    },
+    {
+      "dataHolderBrandId": "d177e382-b12d-ed11-a832-000d3a8830d6",
+      "interimId": "a94e942b-6d39-4b4d-9b31-88e7cb65f6d1",
+      "brandName": "AGL",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://agl.com.au/content/dam/digital/agl/images/logos/agl/agl-vertical-gradient.svg",
+      "publicBaseUri": "https://public.cdr.agl.com.au",
+      "abn": "74115061375",
+      "lastUpdated": "2026-09-02T10:51:15Z"
+    },
+    {
+      "dataHolderBrandId": "1cc7833a-b834-ed11-a832-000d3a8830d6",
+      "interimId": "1f1ef12a-f96f-467d-a69a-08160f2e6576",
+      "brandName": "EnergyAustralia",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.energyaustralia.com.au/themes/custom/ea/assets/images/EA_logo.svg",
+      "publicBaseUri": "https://authncdr.energyaustralia.com.au",
+      "abn": "99086014968",
+      "acn": "086014968",
+      "lastUpdated": "2026-09-02T10:51:15Z"
+    },
+    {
+      "dataHolderBrandId": "40128cc1-56f8-ed11-a83b-000d3a8830d6",
+      "interimId": "1954f65b-b0c4-4e4d-8ae9-c1359ef09ce4",
+      "brandName": "ENGIE",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.engie.com.au/sites/default/files/icons/engie_logo.png",
+      "publicBaseUri": "https://public.cdr.engie.com.au",
+      "abn": "67269241237",
+      "lastUpdated": "2026-09-02T10:53:56Z"
+    },
+    {
+      "dataHolderBrandId": "8bd0fd93-9d26-ee11-a83d-000d3a8830d6",
+      "interimId": "cd3f2e4f-bbef-4890-864b-67b7698c4624",
+      "brandName": "Alinta Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.alintaenergy.com.au/-/jssmedia/alinta-website/data/media/img/alinta_default_logo.png",
+      "publicBaseUri": "https://public.cdr.alintaenergy.com.au",
+      "abn": "22149658300",
+      "acn": "149658300",
+      "lastUpdated": "2026-09-02T10:51:17Z"
+    },
+    {
+      "dataHolderBrandId": "b969898e-572f-ee11-a83d-000d3a8830d6",
+      "interimId": "ee2a4982-1616-4fe4-982a-8633293002ec",
+      "brandName": "Sumo Power (legacy)",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://sumo-public-share.s3.ap-southeast-2.amazonaws.com/SumoIT/URI/Sumo_Logo.png",
+      "publicBaseUri": "https://public-cdr-sumo.bravecloud.com/m8k36eqyhrvhqxeeic/public",
+      "abn": "86601199151",
+      "acn": "601199151",
+      "lastUpdated": "2026-09-02T10:53:40Z"
+    },
+    {
+      "dataHolderBrandId": "49298578-5132-ee11-a83d-000d3a8830d6",
+      "interimId": "0ca1b95d-7f73-4bf9-99a3-fa428d26d733",
+      "brandName": "Kogan Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://s45145.pcdn.co/wp-content/uploads/2023/06/kogan-energy.png",
+      "publicBaseUri": "https://public.cdr.koganenergy.com.au",
+      "abn": "41154914075",
+      "acn": "154914075",
+      "lastUpdated": "2026-09-02T10:52:04Z"
+    },
+    {
+      "dataHolderBrandId": "6aaeaf9b-5132-ee11-a83d-000d3a8830d6",
+      "interimId": "5141e4da-11cf-44ef-900b-54682bc0a49f",
+      "brandName": "Powershop",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.powershop.com.au/_next/image?url=%2Fpowershop-logo.png&w=256&q=75",
+      "publicBaseUri": "https://public.cdr.powershop.com.au",
+      "abn": "41154914075",
+      "acn": "154914075",
+      "lastUpdated": "2026-09-02T10:52:04Z"
+    },
+    {
+      "dataHolderBrandId": "de70398c-7e35-ee11-a83d-000d3a8830d6",
+      "interimId": "be9f78ea-d0cb-44a3-8318-09e41b2a0118",
+      "brandName": "ActewAGL",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.actewagl.com.au/-/media/project/actewagl/actewagldigital/logos/common/logo/brand-logo-actewagl-blue/actewagl_logo_green.png?h=172&w=1343&rev=b507a6379b2542b2afd10075d3318112&hash=640B0A9ED3B13973AEE5A7968C8AEB6A",
+      "publicBaseUri": "https://public.cdr.actewagl.com.au",
+      "abn": "46221314841",
+      "lastUpdated": "2026-09-02T10:52:04Z"
+    },
+    {
+      "dataHolderBrandId": "40596bd5-f037-ee11-a83d-000d3a8830d6",
+      "interimId": "3a767c2a-017c-44ac-b5c8-436689d397b6",
+      "brandName": "Diamond Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://diamondenergy.com.au/wp-content/uploads/2023/06/DE-logo-approved_your-pure-power-people.png",
+      "publicBaseUri": "https://cdr.diamondenergy.com.au:18101",
+      "abn": "97107516334",
+      "acn": "107516334",
+      "lastUpdated": "2026-09-02T10:52:04Z"
+    },
+    {
+      "dataHolderBrandId": "32c3ea87-ce3b-ee11-a81c-002248143709",
+      "interimId": "15ed284e-f7b0-440d-b5dc-e9fe4c28c410",
+      "brandName": "COVAU PTY LIMITED",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://covau.com.au/wp-content/uploads/2022/01/covau-logo-300.png",
+      "publicBaseUri": "https://public.cdr.covau.com.au",
+      "abn": "54090117730",
+      "acn": "090117730",
+      "lastUpdated": "2026-09-02T10:52:39Z"
+    },
+    {
+      "dataHolderBrandId": "4f2f096c-5841-ee11-a81c-002248143709",
+      "interimId": "97d5098f-d882-454b-979c-3c2b3cdbf44d",
+      "brandName": "Next Business Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://nextbusinessenergy.com.au/logo/nbe-logo.png",
+      "publicBaseUri": "https://public.cdr.nextbusinessenergy.com.au",
+      "abn": "91167937555",
+      "acn": "167937555",
+      "lastUpdated": "2026-09-02T10:52:45Z"
+    },
+    {
+      "dataHolderBrandId": "ee8b5d25-93ae-ee11-a81c-0022481494e2",
+      "interimId": "78943358-0f53-4518-ac7d-f6a1903e276d",
+      "brandName": "1st Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://public.1stenergy.com.au/cdr-1e.png",
+      "publicBaseUri": "https://public.cdr.1stenergy.com.au",
+      "abn": "71604999706",
+      "acn": "604999706",
+      "lastUpdated": "2026-09-02T10:52:40Z"
+    },
+    {
+      "dataHolderBrandId": "098b7b04-de22-ef11-8ee7-00224814bfdf",
+      "interimId": "59aabae5-18fa-4a69-a2ce-50d197716c33",
+      "brandName": "OVO Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://email-assets.ovoenergy.com.au/ovo_energy_full_green_logo.png",
+      "publicBaseUri": "https://public.cdr.ovoenergy.com.au",
+      "abn": "99623475089",
+      "acn": "623475089",
+      "lastUpdated": "2026-09-02T10:52:44Z"
+    },
+    {
+      "dataHolderBrandId": "81963e1d-f5cb-f011-ad8e-002248150129",
+      "brandName": "Indigo Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://indigopower.com.au/wp-content/uploads/2025/11/indigo-power_logo.png",
+      "publicBaseUri": "https://public.cdr.indigopower.com.au",
+      "abn": "91167937555",
+      "acn": "167937555",
+      "lastUpdated": "2026-09-02T10:52:45Z"
+    },
+    {
+      "dataHolderBrandId": "f120a1b5-4c00-ef11-a73d-002248e1c726",
+      "interimId": "f918026a-b02c-4dea-89a0-e3295b7e7812",
+      "brandName": "Blue NRG",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.bluenrg.com.au/wp-content/uploads/2024/02/Blue-NRGLogo-Inverted-RGB-1200px-W-72ppi.png",
+      "publicBaseUri": "https://public.cdr.bluenrg.com.au",
+      "abn": "30151014658",
+      "acn": "151014658",
+      "lastUpdated": "2026-09-02T10:52:46Z"
+    },
+    {
+      "dataHolderBrandId": "47dd2161-c951-ee11-a81c-002248e31327",
+      "interimId": "6b6e0923-4a4a-455a-a1b0-9f3228175788",
+      "brandName": "Nectr",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://nectr.com.au/wp-content/uploads/2023/04/header-logo.svg",
+      "publicBaseUri": "https://public.cdr.nectr.com.au",
+      "abn": "82630397214",
+      "acn": "630397214",
+      "lastUpdated": "2026-09-02T10:52:46Z"
+    },
+    {
+      "dataHolderBrandId": "3b80d279-c455-ee11-a81c-002248e31327",
+      "interimId": "052218fc-fb37-4087-b2cc-ced3f0dad299",
+      "brandName": "Dodo Power & Gas",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://s0.2mdn.net/creatives/assets/4983616/Dodo_Logo_Aug23_V1.svg",
+      "publicBaseUri": "https://public.cdr.dodo.com",
+      "abn": "15123155840",
+      "acn": "123155840",
+      "lastUpdated": "2026-09-02T10:52:48Z"
+    },
+    {
+      "dataHolderBrandId": "a18c6866-f45c-ee11-a81c-002248e31327",
+      "interimId": "b43ff855-5598-4dbb-8c1c-582f02c71e6f",
+      "brandName": "Momentum Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.momentumenergy.com.au/assets/images/logo.svg",
+      "publicBaseUri": "https://public.cdr.momentumenergy.com.au",
+      "abn": "42100569159",
+      "acn": "100569159",
+      "lastUpdated": "2026-09-02T10:52:49Z"
+    },
+    {
+      "dataHolderBrandId": "d37e16d2-dd5d-ee11-a81c-002248e31327",
+      "interimId": "a53e525f-5ca0-4764-9617-3d2c161d828c",
+      "brandName": "Pacific Blue Retail",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.pacificblue.com.au/sites/default/files/2023-04/Pacific_Blue_300px.png",
+      "publicBaseUri": "https://public.cdr.pacificblue.com.au",
+      "abn": "43155908839",
+      "acn": "155908839",
+      "lastUpdated": "2026-09-02T10:52:51Z"
+    },
+    {
+      "dataHolderBrandId": "8bbfb815-515e-ee11-a81c-002248e31327",
+      "interimId": "5c3a9def-c09b-4cbc-807d-a18364ee5232",
+      "brandName": "Tango Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.tangoenergy.com/sites/default/files/2022-08/Default-Logo-Tango.png",
+      "publicBaseUri": "https://public.cdr.tangoenergy.com",
+      "abn": "43155908839",
+      "acn": "155908839",
+      "lastUpdated": "2026-09-02T10:52:51Z"
+    },
+    {
+      "dataHolderBrandId": "c12829c8-3a63-ee11-a81c-002248e31327",
+      "interimId": "a259655d-31c2-4492-a5d9-2207f46c0713",
+      "brandName": "GloBird Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.globirdenergy.com.au/wp-content/uploads/2017/09/GloBird_web_logo.svg",
+      "publicBaseUri": "https://publiccdr.globirdenergy.com.au",
+      "abn": "68600285827",
+      "acn": "600285827",
+      "lastUpdated": "2026-09-02T10:52:51Z"
+    },
+    {
+      "dataHolderBrandId": "dc328d2c-a56c-ee11-a81c-002248e31327",
+      "interimId": "bc9c8ab7-5dc7-4b6b-ac48-2fe68fa781db",
+      "brandName": "Lumo Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.lumoenergy.com.au/assets/images/logo--lumo.svg",
+      "publicBaseUri": "https://public.cdr.lumoenergy.com.au",
+      "abn": "69100528327",
+      "acn": "100528327",
+      "lastUpdated": "2026-09-02T10:52:51Z"
+    },
+    {
+      "dataHolderBrandId": "39230258-a56c-ee11-a81c-002248e31327",
+      "interimId": "eb76743a-4ee5-40a7-aa1b-bd3b719a7622",
+      "brandName": "Red Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.redenergy.com.au/assets/img/logo-red-energy.png",
+      "publicBaseUri": "https://public.cdr.redenergy.com.au",
+      "abn": "60107479372",
+      "acn": "107479372",
+      "lastUpdated": "2026-09-02T10:52:53Z"
+    },
+    {
+      "dataHolderBrandId": "42b1464d-6f42-f011-a2d9-6045bd3d9cc4",
+      "brandName": "Snowy Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://snowyenergy.com.au/wp-content/themes/snowyenergy/assets/img/svg/Snowy_Energy_Logo_RGB_TM.svg",
+      "publicBaseUri": "https://public.cdr.snowyenergy.com.au",
+      "abn": "60107479372",
+      "acn": "107479372",
+      "lastUpdated": "2026-09-02T10:52:53Z"
+    },
+    {
+      "dataHolderBrandId": "54968899-b7b5-ef11-95f6-6045bd3f1493",
+      "interimId": "dbfb4be7-27bf-4335-9d92-7e25f1bb8e2a",
+      "brandName": "Amber",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://cdn.prod.website-files.com/65bcfbd87eded73b1edd9413/65bcfdc9d78f09c7ba620068_amber-logo.svg",
+      "publicBaseUri": "https://public.cdr.amber.com.au",
+      "abn": "98623603805",
+      "acn": "623603805",
+      "lastUpdated": "2026-11-26T02:16:28Z"
+    },
+    {
+      "dataHolderBrandId": "94bec46a-2308-ef11-989a-6045bd4001ae",
+      "interimId": "1a7c7ab5-f351-4039-8c99-21ff2a8f1787",
+      "brandName": "1st Energy (EL Retail Energy)",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://public.1stenergy.com.au/cdr-1e.png",
+      "publicBaseUri": "https://public.cdr.elr.1stenergy.com.au",
+      "abn": "23606408879",
+      "acn": "606408879",
+      "lastUpdated": "2026-11-09T03:49:25Z"
+    },
+    {
+      "dataHolderBrandId": "40f826f2-3ed1-ee11-a73d-6045bd4001ae",
+      "brandName": "ENGIE large business",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.engie.com.au/sites/default/files/icons/engie_logo.png",
+      "publicBaseUri": "https://public-cdr-engie.bravecloud.com/b1swktl2zamng9xf/public",
+      "abn": "67269241237",
+      "lastUpdated": "2026-09-02T10:53:56Z"
+    },
+    {
+      "dataHolderBrandId": "3a732abd-b2e1-ee11-a73d-6045bd4001ae",
+      "interimId": "3f85802e-1636-4e3a-9395-cba0062bfab9",
+      "brandName": "Ergon Energy Retail",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.ergon.com.au/__data/assets/image/0013/210613/retail-logo.png",
+      "publicBaseUri": "https://public.cdr.ergonretail.com.au",
+      "abn": "11121177802",
+      "acn": "121177802",
+      "lastUpdated": "2026-09-02T10:53:56Z"
+    },
+    {
+      "interimId": "fb416e50-6dda-470e-a2aa-a108efd433b4",
+      "brandName": "Active Utilities Retail",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/active-utilities",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "d4aa3c79-ef00-454c-b1f0-dbd01b25bcca",
+      "brandName": "Altogether",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/altogether",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "e48e8b94-ff6b-44cf-a572-0dff928cf056",
+      "brandName": "Ampol Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/ampol",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "e7efef1f-22b8-4a15-826c-047f71aa2d20",
+      "brandName": "Arc Energy Group",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/arc-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "bd2863a7-8430-4656-88bf-56bb5c12663c",
+      "brandName": "Arcstream",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/arcstream",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "ea94715b-96fa-4ed2-9a44-6a7f1f40676c",
+      "brandName": "Besy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/besy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "736b2c27-aa4b-4554-987b-80101a93b728",
+      "brandName": "Brighte Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/brighte",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "40c3b4cd-2df1-4d55-843e-a7ff32aa9dc6",
+      "brandName": "CleanCo Queensland",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/cleanco",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "d2c959ec-e0d4-4fc4-bcb3-2faf8060cd18",
+      "brandName": "CleanPeak Energy Retail",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/cleanpeak",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "db23f052-0bec-48ab-87fe-59290d142704",
+      "brandName": "Coles Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/coles",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "46b1550c-fd41-40ff-8374-2af6d0cc7293",
+      "brandName": "CPE Mascot",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/cpe-mascot",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "89b94654-8f1b-4e49-bcdb-7ab5df451372",
+      "brandName": "Discover Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/discover",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "6dfc2033-f5ba-4e61-8119-1eac508e0ad1",
+      "brandName": "Ellis Air Connect",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/ea-connect",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "d433eba6-dfb2-4d88-94e2-771b1157dd62",
+      "brandName": "Evergy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/evergy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "6b04484e-f1a0-483d-8860-95b50a27bb22",
+      "brandName": "Flipped Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/flipped",
+      "lastUpdated": "2025-07-07T05:16:38Z"
+    },
+    {
+      "interimId": "ee434966-7168-4884-9b98-98d71bd3ef3c",
+      "brandName": "Flow Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/flow-power",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "f112314b-b7f3-45a0-b586-49573f8953ce",
+      "brandName": "Future X Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/future-x",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "a983ebe7-14b5-4c15-8d69-6d5aac7f47ef",
+      "brandName": "GEE Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/gee-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "6fd3819d-4c31-4525-82cc-bd6f445af3d2",
+      "brandName": "Glow Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/glow-power",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "126f03dc-3947-428b-99fd-685b94fe1363",
+      "brandName": "Humenergy Group",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/humenergy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "3e2d5a2a-2fb4-4ef6-bf7f-86e2f68ef620",
+      "brandName": "iGENO",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/igeno",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "ec724d29-819e-4f7a-8b6a-30c88280bb9b",
+      "brandName": "iO Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/radian",
+      "lastUpdated": "2026-02-09T21:42:19Z"
+    },
+    {
+      "interimId": "d1c6becb-c00e-4e23-8117-227a4ecc03b0",
+      "brandName": "Locality Planning Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/locality-planning",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "9f59f54f-aeec-44ff-b481-a7e10be6a28e",
+      "brandName": "Localvolts",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/localvolts",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "911c4a0a-6bba-4b30-86b6-bcec385b0dd1",
+      "brandName": "Macarthur Energy Retail",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/macarthur",
+      "lastUpdated": "2025-07-07T05:21:45Z"
+    },
+    {
+      "interimId": "81e1f31b-c676-4f7b-8648-4a59b29be236",
+      "brandName": "Macquarie",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/macquarie",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "cd90f1f3-a930-4674-9ce7-18a9dbc1eeb3",
+      "brandName": "Metered Energy Holdings",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/metered-energy",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "db8a51cd-63f3-4979-8002-e410cb95a8f3",
+      "brandName": "Microgrid Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/microgrid",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "45cd7adb-8830-4189-b5d7-4010c6dabb3c",
+      "brandName": "MYOB powered by OVO",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/ovo-energy",
+      "lastUpdated": "2025-07-07T05:24:42Z"
+    },
+    {
+      "interimId": "e4959768-2b87-42f0-aa24-328acd8c3126",
+      "brandName": "Perpetual Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/perpetual",
+      "lastUpdated": "2025-07-07T05:37:41Z"
+    },
+    {
+      "interimId": "9a676d1f-6ec5-48a4-98af-5a2ab293d373",
+      "brandName": "PowerHub",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/powerhub",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "499d880c-ee78-44ba-9442-a275f9465290",
+      "brandName": "Powow Power",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://powowpower.com.au/wp-content/uploads/2022/02/logo-whitepowowpower.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/powow",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "4fd2ea8f-504b-4432-a5ca-d6d6a22fa5c8",
+      "brandName": "Radian Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/radian",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "a10b23c3-af4d-458a-a22b-7b91ba09e8d2",
+      "brandName": "Real Utilities",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/real-utilities",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "859e29b4-4a81-4038-9533-3b3ff7b6dbe5",
+      "brandName": "Savant Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/savant",
+      "lastUpdated": "2025-07-07T05:42:40Z"
+    },
+    {
+      "interimId": "3d4f1a26-66b6-4457-9877-5389818f1b75",
+      "brandName": "seene",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/seene",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "baa3b594-2022-48ed-bf0d-9abeb74f4952",
+      "brandName": "Shell Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/shell-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "d3181009-82ca-4dde-8c30-a19db4412374",
+      "brandName": "Smart Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/smart-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "e1822b3f-8cc0-42d6-b270-f3554e255bf6",
+      "brandName": "Solstice Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/solstice",
+      "lastUpdated": "2025-07-07T05:45:39Z"
+    },
+    {
+      "interimId": "58e05a48-1826-4adb-be5f-4d71af1494ca",
+      "brandName": "Stanwell Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/stanwell",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "d709dd2d-e1df-44ec-b427-90865c77b7bf",
+      "brandName": "Telstra Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/telstra-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "466f86ff-86a8-4dac-9437-e22f17c91ead",
+      "brandName": "Tesla Energy Ventures",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/tesla",
+      "lastUpdated": "2025-07-07T05:49:03Z"
+    },
+    {
+      "interimId": "d43e8fb4-b1a2-4cfd-bde4-ab91daec7399",
+      "brandName": "YES Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/yes-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "6cbf6fb7-f565-4f2e-9b65-903b0badb20c",
+      "brandName": "ZEN Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/zen-energy",
+      "lastUpdated": "2022-10-21T05:35:24Z"
+    },
+    {
+      "interimId": "0dfc837b-563a-40e4-ad61-bc3ae4ba02bd",
+      "brandName": "ASENO",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/aseno",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "2b41d472-89d2-45e5-879a-644ec17298b3",
+      "brandName": "Commander Power & Gas",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/commander",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "c3698c76-4441-4ab0-946b-4f0e6c7cbc96",
+      "brandName": "Energy Locals Urban",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/energy-locals-urban",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "9b48c5f7-f842-45b0-85e3-161272172ab1",
+      "brandName": "ERC Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/erc-energy",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "7985e477-007f-429b-a58f-b39df8b5b89c",
+      "brandName": "Silver Asset Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/silver-asset",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "751d0efd-70cd-417e-ac49-f497cc953c41",
+      "brandName": "Veolia Energy",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/veolia",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    },
+    {
+      "interimId": "cb97e271-6c22-4bb5-85cc-deb41635706f",
+      "brandName": "WINconnect",
+      "industries": [
+        "energy"
+      ],
+      "logoUri": "https://www.cdr.gov.au/sites/default/files/2022-08/No-logo-available-2.png",
+      "publicBaseUri": "https://cdr.energymadeeasy.gov.au/winconnect",
+      "lastUpdated": "2026-02-09T06:52:53Z"
+    }
+  ],
+  "links": {
+    "self": "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
+  },
+  "meta": {}
+}

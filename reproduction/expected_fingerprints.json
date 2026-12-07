@@ -1,0 +1,12 @@
+{
+  "contract_version": "htgl-analytical-release-contract-v1",
+  "configuration_sha256": "a6bdea7967a4d58135457553f6682a5777c00573ff1bbefe9c2d44e8cf1ff158",
+  "deterministic_release_frame_sha256": {
+    "with_daily_samples": "516f9daf7d20a68c1f5b3a3fd2f6fff700a8ee9b57f98e84518e5df291424c4c",
+    "without_daily_samples": "0ad5ac74c22cf26b96c329a5bf08880744829171c5d7b7aa978e3377ad744e5a"
+  },
+  "provenance": {
+    "with_daily_samples": "Published in the TSC-2026-08-1192 supplement (Windows 11, CPython 3.13.12, NumPy 2.4.4, pandas 3.0.2, SciPy 1.18.0); reproduced 2026-11-30 on Linux with CPython 3.12.16 (exact lock) and CPython 3.14.4 (NumPy 2.3.5, pandas 2.3.3, SciPy 1.16.3).",
+    "without_daily_samples": "Reproduced 2026-11-30 on Linux with CPython 3.12.16 (exact lock) and CPython 3.14.4; identical on both."
+  }
+}

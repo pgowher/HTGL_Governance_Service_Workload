@@ -1,0 +1,10 @@
+id,name,result,fit_rate_per_consent_day,fit_log_sd,n_fit,n_holdout,MAPE,coverage,inside,signed_bias,exponent_b,n,r2,share_within,fit_rate_per_household_year,n_holdout_blocks,relative_difference,max_relative_error
+V1,"Temporal back-test, CDR banking API invocations",PASS,13.9928,0.082051,5,6,0.0809182,1,6,0.0225717,,,,,,,,
+V2,"Temporal back-test, CDR banking sessions (per-session decision count)",FAIL,1.4097,0.110578,5,6,0.311762,0.166667,1,-0.271428,,,,,,,,
+V3,"Temporal back-test, CDR energy API invocations",FAIL,26.0448,0.087514,5,6,0.202164,0.666667,4,0.177487,,,,,,,,
+V4,"Cross-sector transfer, banking -> energy",PASS,13.9928,0.082051,5,6,0.367384,0,0,-0.367384,,,,,,,,
+V5,Constant per-consent intensity (scaling exponent),PASS,,,,,,,,,1.00445,11,0.984513,,,,,
+V6,Little's law consistency of CDR consent stocks and flows,PASS,,,,,,,,,,22,,0.772727,,,,
+V7,"Energy-native churn back-test, Elhub supplier switches",FAIL,,0.29118,,,0.322054,0.857143,6,,,,,,0.100594,7,,
+V8,UK Open Banking intensity stability,PASS,,,,,,,,,,,,,,,0.0847139,
+V9,Nesting of the v1 model,PASS,,,,,,,,,,,,,,,,4.69079e-07

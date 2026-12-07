@@ -1,0 +1,70 @@
+{
+  "method": "manual_transcription from official statistics pages (via web search summaries, 2026-11-30)",
+  "verification_status": "Each figure re-checked against its source page on 2026-11-30 (see per-figure 'verified').",
+  "figures": [
+    {
+      "id": "abs_mobility_1yr_2021",
+      "metric": "share of persons who changed usual address within Australia in the year before the 2021 Census",
+      "value": 0.143,
+      "alt_value": 0.15,
+      "note": "ABS 'Population movement in Australia' reports 14.3%; ABS 'Location: Census' reports 3.8 M people (15.0%). Bases differ; both kept as the interval.",
+      "urls": [
+        "https://abs.gov.au/articles/population-movement-australia",
+        "https://www.abs.gov.au/statistics/people/people-and-communities/location-census/latest-release"
+      ],
+      "verified": true,
+      "quote": "14.3% of the population changed their address within Australia in the year prior to the 2021 Census",
+      "page_date": "2022-11-08",
+      "alt_value_quote": "3.8 million people (15.0 per cent) moved in the year before the 2021 Census."
+    },
+    {
+      "id": "us_cps_mover_rate_2022",
+      "metric": "US mover rate (persons, past year), CPS ASEC 2022",
+      "value": 0.087,
+      "note": "The 8.7% figure appears only inside a chart image on census.gov; it is no longer used.",
+      "urls": [
+        "https://www.census.gov/library/visualizations/time-series/demo/historic.html"
+      ],
+      "verified": false,
+      "superseded_by": "census_cps_mobility_a4 (archived Table A-4; owner-occupied mover rate 5.5% in 2019-2020)"
+    },
+    {
+      "id": "ssb_intermunicipal_moves_2024",
+      "metric": "Moves between municipalities per person per year, Norway 2024",
+      "value": 0.0455,
+      "note": "45.5 per 1,000 mean population (253,292 moves). Excludes moves within a municipality, so it is a lower bound on address changes. 2025: 253,882 domestic in-migrations.",
+      "urls": [
+        "https://ssb.no/en/befolkning/flytting/statistikk/flyttinger"
+      ],
+      "verified": true,
+      "quote": "Table 4, 2024: 253 292 moves between municipalities, 45.5 per 1000 mean population; 2025: 253 882, 45.2",
+      "page_date": "2026-03-13"
+    },
+    {
+      "id": "aer_residential_customers_necf_2025q4",
+      "metric": "Residential electricity customers in NECF regions (NSW, QLD, SA, TAS, ACT), 31 Dec 2025",
+      "value": 7000000.0,
+      "note": "aer.gov.au refused scripted access and the browser offered a file download; pending manual save of the PDF (source id aer_key_insights_2025q4).",
+      "urls": [
+        "https://www.aer.gov.au/system/files/2026-04/Key%20insights%20%E2%80%93%20October%20to%20December%202025%20retail%20performance%20data.pdf"
+      ],
+      "verified": false
+    },
+    {
+      "id": "cdr_access_token_expiry",
+      "metric": "CDR security profile: access-token lifetime bounds",
+      "value": [
+        120,
+        600
+      ],
+      "unit": "seconds",
+      "note": "Consumer Data Standards security profile requires access-token expiry greater than 2 minutes and less than 10 minutes. Used to set the token-granularity sweep. Confirm in the current standards version.",
+      "urls": [
+        "https://consumerdatastandardsaustralia.github.io/standards/#security-profile"
+      ],
+      "verified": true,
+      "quote": "An Access Token MUST expire between 2 minutes to 10 minutes after the Data Holder issues it",
+      "page_date": "standards v1.36.0"
+    }
+  ]
+}

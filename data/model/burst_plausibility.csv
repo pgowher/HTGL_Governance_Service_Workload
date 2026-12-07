@@ -1,0 +1,5 @@
+window,sector,average_tps,peak_tps,observed_peak_over_average,modelled_max_PAR_1s_all_scenarios,modelled_max_PAR_60s_all_scenarios
+2023-10-01 to 2026-11-29,energy,0.02,1278,63900,1977.502563,67.85297441
+2023-10-01 to 2026-11-29,banking,1.56,15625,10016.02564,1977.502563,67.85297441
+30 days to 2026-11-29,energy,0.01,57,5700,1977.502563,67.85297441
+30 days to 2026-11-29,banking,3.12,1225,392.6282051,1977.502563,67.85297441

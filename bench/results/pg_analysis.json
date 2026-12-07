@@ -1,0 +1,30 @@
+{
+  "label": "POST-HOC analysis; the pre-specified queue model is reported as FAILED",
+  "prespecified_model": "T = D + rho/mu (1 + c_s^2)/(2(1 - rho)); D from rho=0.1 run; mu, c_s^2 from closed-loop saturation",
+  "prespecified_result": "FAIL",
+  "prespecified_mean_abs_rel_error_rho_0.3_to_0.8": 5.408182494956665,
+  "diagnosis": "Group commit completes commits in clumps; inter-completion SCV at saturation (about 7-21) does not estimate service-time SCV, so Pollaczek-Khinchine over-predicts delay.",
+  "md1_bound_mean_rel_error_rho_0.3_to_0.8": 1.2081542450698979,
+  "md1_bound_always_conservative": true,
+  "flat_response_ms_rho_0.3_to_0.9": [
+    2.8371243268735,
+    4.2955997059405
+  ],
+  "p99_ms_rho_0.3_to_0.9_max": 41.9674912799564,
+  "sustained_capacity_events_per_s": 789.4929765011484,
+  "first_unstable_offered_per_s": [
+    882.4045951711308,
+    853.0060837289989
+  ],
+  "closed_loop_capacity_by_rep": [
+    877.2144183346093,
+    928.8469422854009,
+    897.9011407673672
+  ],
+  "batching_events_per_s": {
+    "1": 797.1012240215412,
+    "10": 2277.0447834629067,
+    "100": 1685.5542950560323
+  },
+  "planning_rule": "Provision against the measured sustained capacity with margin; the textbook single-server queue is conservative (safe) by 2-35x for group-commit backends."
+}

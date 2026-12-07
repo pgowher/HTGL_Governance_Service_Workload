@@ -1,0 +1,956 @@
+{
+ "source": "ACCC Consumer Data Right performance dashboard (Get Metrics Analysis page)",
+ "url": "https://www.cdr.gov.au/performance",
+ "method": "manual_transcription",
+ "transcribed_utc": "2026-11-30",
+ "transcriber": "Claude (browser pane), for the authors",
+ "window_definition": "Cumulative from 2023-10-01 (Date Slider start) to each end date; quarterly flows are differences of consecutive cumulative values. 'active_ongoing' is the end-of-window value (verified: identical across windows with the same end date).",
+ "data_start": "Authorisation (consent) metrics are 'No Data Provided' before Q4 2023 (Get Metrics v4 mandatory from 2023-11-01); cumulative windows starting 2020-01-01 give identical totals.",
+ "quality_control": [
+  "Every row: banking + energy (+ non-bank lending) equals the dashboard Total row, all columns (asserted below and in tests).",
+  "Additivity: cumulative to 2024-03-31 equals the separately read Q4 2023 + Q1 2024 windows in every column.",
+  "API values read in Power BI focus mode (full-size table); two early small-font misreads were caught by the sum check and corrected.",
+  "Second read of the 2026-11-29 API window matched the first read exactly."
+ ],
+ "known_issues": [
+  "Banking abandonment stage counts sum to more than the reported banking Total abandonments (e.g. +51,178 for the full period); energy stage counts sum exactly.",
+  "Energy data-holder rejections stay at 165,875 from 2024-12 to 2025-12, suggesting some holders stopped reporting rejections.",
+  "Energy pre-identification abandonments rise from 7,642 (cumulative to 2025-12-31) to 304,826 (to 2026-11-29): a 2026 surge.",
+  "Banking active authorisations rise from 88,595 (2023-12) to 1,770,512 (2026-11), partly reflecting the reporting ramp-up after v4.",
+  "Average/peak TPS are dashboard aggregates over data holders, not ecosystem totals (banking average TPS 1.56 vs ~105/s implied by invocations)."
+ ],
+ "consent_metrics_cumulative": {
+  "columns": [
+   "active_ongoing",
+   "once_off",
+   "new_ongoing",
+   "expired",
+   "revoked",
+   "amended"
+  ],
+  "rows": [
+   {
+    "end": "2023-12-31",
+    "banking": [
+     88595,
+     346,
+     100129,
+     320063,
+     26102,
+     3521
+    ],
+    "energy": [
+     744,
+     68,
+     612,
+     1,
+     4,
+     4
+    ],
+    "non_bank_lending": null,
+    "total": [
+     89339,
+     414,
+     100741,
+     320064,
+     26106,
+     3525
+    ],
+    "evidence": "consent_cum_2023-12-31.png"
+   },
+   {
+    "end": "2024-03-31",
+    "banking": [
+     228258,
+     1123,
+     319850,
+     949991,
+     60074,
+     13880
+    ],
+    "energy": [
+     2629,
+     840,
+     2938,
+     75,
+     45,
+     7
+    ],
+    "non_bank_lending": null,
+    "total": [
+     230887,
+     1963,
+     322788,
+     950066,
+     60119,
+     13887
+    ],
+    "evidence": "consent_cum_2024-03-31.png"
+   },
+   {
+    "end": "2024-06-30",
+    "banking": [
+     276784,
+     2354,
+     448506,
+     1015160,
+     104655,
+     25411
+    ],
+    "energy": [
+     4065,
+     1531,
+     5191,
+     9407,
+     920,
+     20
+    ],
+    "non_bank_lending": null,
+    "total": [
+     280849,
+     3885,
+     453697,
+     1024567,
+     105575,
+     25431
+    ],
+    "evidence": "consent_cum_2024-06-30.png"
+   },
+   {
+    "end": "2024-09-30",
+    "banking": [
+     286306,
+     3361,
+     584636,
+     1094280,
+     160380,
+     37589
+    ],
+    "energy": [
+     6523,
+     2323,
+     9152,
+     19220,
+     2450,
+     23
+    ],
+    "non_bank_lending": null,
+    "total": [
+     292829,
+     5684,
+     593788,
+     1113500,
+     162830,
+     37612
+    ],
+    "evidence": "consent_cum_2024-09-30.png"
+   },
+   {
+    "end": "2024-12-31",
+    "banking": [
+     375427,
+     4315,
+     836401,
+     1162417,
+     274494,
+     51708
+    ],
+    "energy": [
+     8094,
+     2824,
+     13135,
+     20378,
+     4804,
+     25
+    ],
+    "non_bank_lending": null,
+    "total": [
+     383521,
+     7139,
+     849536,
+     1182795,
+     279298,
+     51733
+    ],
+    "evidence": "consent_cum_2024-12-31.png"
+   },
+   {
+    "end": "2025-03-31",
+    "banking": [
+     468642,
+     5295,
+     1145199,
+     1247502,
+     390994,
+     65311
+    ],
+    "energy": [
+     7539,
+     3355,
+     15804,
+     22316,
+     6735,
+     44
+    ],
+    "non_bank_lending": null,
+    "total": [
+     476181,
+     8650,
+     1161003,
+     1269818,
+     397729,
+     65355
+    ],
+    "evidence": "consent_cum_2025-03-31.png"
+   },
+   {
+    "end": "2025-06-30",
+    "banking": [
+     573057,
+     8190,
+     1436515,
+     1344977,
+     499690,
+     76822
+    ],
+    "energy": [
+     7940,
+     3838,
+     18856,
+     24023,
+     8710,
+     209
+    ],
+    "non_bank_lending": null,
+    "total": [
+     580997,
+     12028,
+     1455371,
+     1369000,
+     508400,
+     77031
+    ],
+    "evidence": "consent_cum_2025-06-30.png"
+   },
+   {
+    "end": "2025-09-30",
+    "banking": [
+     697290,
+     17284,
+     1850009,
+     1496037,
+     633865,
+     92012
+    ],
+    "energy": [
+     6939,
+     4528,
+     21783,
+     27039,
+     10792,
+     325
+    ],
+    "non_bank_lending": null,
+    "total": [
+     704229,
+     21812,
+     1871792,
+     1523076,
+     644657,
+     92337
+    ],
+    "evidence": "consent_cum_2025-09-30.png"
+   },
+   {
+    "end": "2025-12-31",
+    "banking": [
+     878446,
+     26899,
+     2432279,
+     1670789,
+     875856,
+     111513
+    ],
+    "energy": [
+     6881,
+     4756,
+     26605,
+     30663,
+     12455,
+     397
+    ],
+    "non_bank_lending": null,
+    "total": [
+     885327,
+     31655,
+     2458884,
+     1701452,
+     888311,
+     111910
+    ],
+    "evidence": "consent_cum_2025-12-31.png"
+   },
+   {
+    "end": "2026-03-31",
+    "banking": [
+     1096748,
+     36182,
+     3091202,
+     1873765,
+     1138846,
+     138226
+    ],
+    "energy": [
+     6553,
+     5608,
+     33600,
+     37575,
+     13897,
+     459
+    ],
+    "non_bank_lending": null,
+    "total": [
+     1103301,
+     41790,
+     3124802,
+     1911340,
+     1152743,
+     138685
+    ],
+    "evidence": "consent_cum_2026-03-31.png"
+   },
+   {
+    "end": "2026-06-30",
+    "banking": [
+     1347328,
+     45920,
+     3857803,
+     2072749,
+     1457157,
+     172178
+    ],
+    "energy": [
+     5419,
+     8113,
+     39987,
+     45457,
+     16676,
+     542
+    ],
+    "non_bank_lending": null,
+    "total": [
+     1352747,
+     54033,
+     3897790,
+     2118206,
+     1473833,
+     172720
+    ],
+    "evidence": "consent_cum_2026-06-30.png"
+   },
+   {
+    "end": "2026-09-30",
+    "banking": [
+     1458385,
+     326862,
+     4646559,
+     2412782,
+     1764675,
+     211431
+    ],
+    "energy": [
+     6548,
+     10898,
+     46911,
+     52561,
+     18734,
+     632
+    ],
+    "non_bank_lending": [
+     5,
+     0,
+     6,
+     0,
+     2,
+     0
+    ],
+    "total": [
+     1464938,
+     337760,
+     4693476,
+     2465343,
+     1783411,
+     212063
+    ],
+    "evidence": "consent_cum_2026-09-30.png"
+   },
+   {
+    "end": "2026-11-29",
+    "banking": [
+     1770512,
+     574898,
+     5219823,
+     2746906,
+     2005904,
+     271265
+    ],
+    "energy": [
+     6272,
+     12361,
+     51690,
+     56626,
+     21710,
+     672
+    ],
+    "non_bank_lending": [
+     6,
+     2,
+     10,
+     1,
+     5,
+     0
+    ],
+    "total": [
+     1776790,
+     587261,
+     5271523,
+     2803533,
+     2027619,
+     271937
+    ],
+    "evidence": "consent_cum_2026-11-29.png"
+   }
+  ]
+ },
+ "api_invocations_cumulative": {
+  "columns": [
+   "sessions",
+   "total_invocations",
+   "server_side_errors",
+   "data_holder_rejections"
+  ],
+  "rows": [
+   {
+    "end": "2023-12-31",
+    "banking": [
+     18185184,
+     199838834,
+     440418,
+     46496
+    ],
+    "energy": [
+     187100,
+     1364551,
+     15143,
+     55
+    ],
+    "non_bank_lending": null,
+    "total": [
+     18372284,
+     201203385,
+     455561,
+     46551
+    ],
+    "evidence": "api_cum_2023-12-31.png"
+   },
+   {
+    "end": "2024-03-31",
+    "banking": [
+     41031155,
+     441952362,
+     1388780,
+     82160
+    ],
+    "energy": [
+     1187238,
+     5986424,
+     66759,
+     33946
+    ],
+    "non_bank_lending": null,
+    "total": [
+     42218393,
+     447938786,
+     1455539,
+     116106
+    ],
+    "evidence": "api_cum_2024-03-31.jpg"
+   },
+   {
+    "end": "2024-06-30",
+    "banking": [
+     71208306,
+     752620169,
+     2310657,
+     323414
+    ],
+    "energy": [
+     3559307,
+     14946761,
+     143416,
+     154106
+    ],
+    "non_bank_lending": null,
+    "total": [
+     74767613,
+     767566930,
+     2454073,
+     477520
+    ],
+    "evidence": "api_cum_2024-06-30.png"
+   },
+   {
+    "end": "2024-09-30",
+    "banking": [
+     102994266,
+     1078817816,
+     4353308,
+     891661
+    ],
+    "energy": [
+     6579076,
+     28878459,
+     290778,
+     165796
+    ],
+    "non_bank_lending": null,
+    "total": [
+     109573342,
+     1107696275,
+     4644086,
+     1057457
+    ],
+    "evidence": "api_cum_2024-09-30.png"
+   },
+   {
+    "end": "2024-12-31",
+    "banking": [
+     153168008,
+     1556230551,
+     6412491,
+     6991175
+    ],
+    "energy": [
+     10102672,
+     45570621,
+     362844,
+     165875
+    ],
+    "non_bank_lending": null,
+    "total": [
+     163270680,
+     1601801172,
+     6775335,
+     7157050
+    ],
+    "evidence": "api_cum_2024-12-31.png"
+   },
+   {
+    "end": "2025-03-31",
+    "banking": [
+     205275893,
+     2103350376,
+     8621751,
+     9414632
+    ],
+    "energy": [
+     13411925,
+     62511351,
+     427408,
+     165875
+    ],
+    "non_bank_lending": null,
+    "total": [
+     218687818,
+     2165861727,
+     9049159,
+     9580507
+    ],
+    "evidence": "api_cum_2025-03-31.png"
+   },
+   {
+    "end": "2025-06-30",
+    "banking": [
+     273211346,
+     2746592986,
+     14518148,
+     12486400
+    ],
+    "energy": [
+     17830896,
+     80781502,
+     548224,
+     165875
+    ],
+    "non_bank_lending": null,
+    "total": [
+     291042242,
+     2827374488,
+     15066372,
+     12652275
+    ],
+    "evidence": "api_cum_2025-06-30.png"
+   },
+   {
+    "end": "2025-09-30",
+    "banking": [
+     346696844,
+     3463607503,
+     23027914,
+     16726346
+    ],
+    "energy": [
+     21954608,
+     97404086,
+     657277,
+     165875
+    ],
+    "non_bank_lending": null,
+    "total": [
+     368651452,
+     3561011589,
+     23685191,
+     16892221
+    ],
+    "evidence": "api_cum_2025-09-30.png"
+   },
+   {
+    "end": "2025-12-31",
+    "banking": [
+     497005993,
+     4569860753,
+     39191921,
+     43391287
+    ],
+    "energy": [
+     25634429,
+     112225251,
+     890552,
+     165875
+    ],
+    "non_bank_lending": null,
+    "total": [
+     522640422,
+     4682086004,
+     40082473,
+     43557162
+    ],
+    "evidence": "api_cum_2025-12-31.png"
+   },
+   {
+    "end": "2026-03-31",
+    "banking": [
+     681968326,
+     5749203279,
+     52782253,
+     64348415
+    ],
+    "energy": [
+     28899218,
+     127016717,
+     1175285,
+     165963
+    ],
+    "non_bank_lending": null,
+    "total": [
+     710867544,
+     5876219996,
+     53957538,
+     64514378
+    ],
+    "evidence": "api_cum_2026-03-31.png"
+   },
+   {
+    "end": "2026-06-30",
+    "banking": [
+     934014395,
+     7226406570,
+     70014051,
+     88404871
+    ],
+    "energy": [
+     33342532,
+     142338247,
+     1407159,
+     166060
+    ],
+    "non_bank_lending": null,
+    "total": [
+     967356927,
+     7368744817,
+     71421210,
+     88570931
+    ],
+    "evidence": "api_cum_2026-06-30.png"
+   },
+   {
+    "end": "2026-09-30",
+    "banking": [
+     1250050880,
+     9215069646,
+     97255219,
+     103159972
+    ],
+    "energy": [
+     35212047,
+     152203131,
+     1599917,
+     166302
+    ],
+    "non_bank_lending": [
+     6,
+     8524,
+     1112,
+     0
+    ],
+    "total": [
+     1285262933,
+     9367281301,
+     98856248,
+     103326274
+    ],
+    "evidence": "api_cum_2026-09-30.png"
+   },
+   {
+    "end": "2026-11-29",
+    "banking": [
+     1446382039,
+     10491288896,
+     128964672,
+     110166994
+    ],
+    "energy": [
+     36632564,
+     159199992,
+     1714563,
+     166573
+    ],
+    "non_bank_lending": [
+     138127,
+     1583027,
+     10290,
+     0
+    ],
+    "total": [
+     1483152730,
+     10652071915,
+     130689525,
+     110333567
+    ],
+    "evidence": "api_cum_2026-11-29.png"
+   }
+  ]
+ },
+ "abandonments_cumulative": {
+  "columns": [
+   "total",
+   "pre_identification",
+   "pre_authentication",
+   "pre_account_selection",
+   "pre_authorisation",
+   "rejected_authorisation",
+   "failed_token_exchange"
+  ],
+  "rows": [
+   {
+    "end": "2024-12-31",
+    "banking": [
+     548631,
+     280898,
+     90858,
+     30072,
+     7392,
+     12369,
+     28383
+    ],
+    "energy": [
+     14486,
+     3399,
+     4776,
+     1952,
+     156,
+     3710,
+     493
+    ],
+    "non_bank_lending": null,
+    "total": [
+     563117,
+     284297,
+     95634,
+     32024,
+     7548,
+     16079,
+     28876
+    ],
+    "evidence": [
+     "abandon_cum_2024-12-31_left.png",
+     "abandon_cum_2024-12-31_right.png"
+    ]
+   },
+   {
+    "end": "2025-12-31",
+    "banking": [
+     1540366,
+     811269,
+     328853,
+     138914,
+     47341,
+     55127,
+     96729
+    ],
+    "energy": [
+     27675,
+     7642,
+     9483,
+     2630,
+     337,
+     6865,
+     718
+    ],
+    "non_bank_lending": null,
+    "total": [
+     1568041,
+     818911,
+     338336,
+     141544,
+     47678,
+     61992,
+     97447
+    ],
+    "evidence": [
+     "abandon_cum_2025-12-31_left.png",
+     "abandon_cum_2025-12-31_right.png"
+    ]
+   },
+   {
+    "end": "2026-11-29",
+    "banking": [
+     3281170,
+     1634040,
+     808096,
+     414000,
+     136975,
+     131962,
+     207275
+    ],
+    "energy": [
+     356869,
+     304826,
+     18354,
+     3480,
+     721,
+     11189,
+     18299
+    ],
+    "non_bank_lending": [
+     72,
+     56,
+     5,
+     0,
+     0,
+     10,
+     1
+    ],
+    "total": [
+     3638111,
+     1938922,
+     826455,
+     417480,
+     137696,
+     143161,
+     225575
+    ],
+    "evidence": [
+     "abandon_cum_2026-11-29_left.jpg",
+     "abandon_cum_2026-11-29_right.png"
+    ]
+   }
+  ]
+ },
+ "api_tiers_full_period": {
+  "columns": [
+   "high_priority",
+   "low_priority",
+   "unauthenticated",
+   "unattended",
+   "large_payload",
+   "authenticated_errors",
+   "unauthenticated_errors"
+  ],
+  "banking": [
+   2665018916,
+   1451465262,
+   581112538,
+   5759867714,
+   30639300,
+   63322809,
+   3817326
+  ],
+  "energy": [
+   93201662,
+   219190,
+   690923,
+   34493793,
+   4199256,
+   717891,
+   2551
+  ],
+  "non_bank_lending": [
+   631748,
+   140,
+   942785,
+   3262,
+   101,
+   64,
+   25
+  ],
+  "total": [
+   2758852326,
+   1451684592,
+   582746246,
+   5794364769,
+   35038657,
+   64040764,
+   3819902
+  ],
+  "evidence": "api_tiers_detailed_2023-10-01_2026-11-29.png"
+ },
+ "tps_full_period": {
+  "columns": [
+   "average_tps",
+   "average_authenticated_tps",
+   "average_unauthenticated_tps",
+   "peak_tps",
+   "peak_authenticated_tps"
+  ],
+  "banking": [
+   1.56,
+   1.36,
+   0.3,
+   15625,
+   15544
+  ],
+  "energy": [
+   0.02,
+   0.02,
+   0.0,
+   1278,
+   862
+  ],
+  "non_bank_lending": [
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "total": [
+   1.22,
+   1.06,
+   0.23,
+   15625,
+   15544
+  ],
+  "evidence": "tps_2023-10-01_2026-11-29.png"
+ }
+}

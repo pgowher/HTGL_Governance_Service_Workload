@@ -1,0 +1,37 @@
+{
+  "code_version": "calibration-v1-2026-11-30",
+  "cdr_mode": "quarterly_transcription",
+  "parameters": 38,
+  "case_studies": {
+    "norway": {
+      "N_c_metering_points": 3393299,
+      "N_c_households": 2685603,
+      "N_a_by_type": {
+        "Balance Supplier": 130,
+        "Grid Owner": 118,
+        "Regulated Balance Supplier": 117,
+        "Third Party": 77
+      },
+      "as_of": "2026-10-31"
+    },
+    "california": {
+      "N_c": 16756869,
+      "N_c_residential": 14847224,
+      "N_a_distribution_utilities": 48,
+      "N_a_retail_entities": 88,
+      "as_of": "2025"
+    }
+  },
+  "outputs_sha256": {
+    "aemo_quarterly.csv": "bdf1873428f925da367fe1a5ed22bc95cd110e92646e20ebdbd587520d204284",
+    "beta_regression.csv": "09e9ac3888b3717230be1f78d6423c8aa010c511e0fd94cdf02e745ee7e6aa48",
+    "cdr_quarterly.csv": "3ddef92a12e1c6438b062903683f5f62dcbab7a6e3611f67840d96f7831c3619",
+    "elhub_monthly.csv": "308533adb55ae1cfe74d4a9b17e7b04cf62ffae54a620587f9f6714676531443",
+    "obl_monthly.csv": "2bce3a31d6eef17ff0f7b060bd1611c137258b00dc96e09780ec11c70e16b47e",
+    "parameter_calibration.csv": "084f1ac92921196d9de0d2244736ef517562139b8e84fb3ec4bc80041255e5a7",
+    "provenance.csv": "7d036c2feec0ccc88d85b54a8b27d3c7cbd3934921eda33aca08a931459e325c",
+    "sahamati_monthly.csv": "103903039813b2f7f035bb77a460e6510b529efaf0d4d7c3c242f3104671ebff",
+    "us_states.csv": "a3b4e1e6be666b41d8bba6bc5cbd3aa207d2a8e15c5c1554997fa25b95fc404f",
+    "us_tenure_mobility.csv": "d00e78d6f8b98953276721a53e6a2d526e9377299d9c416cadef54160a3d807b"
+  }
+}

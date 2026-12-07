@@ -1,0 +1,14 @@
+{
+  "reference_burst": {
+    "period": 3600,
+    "jitter": 60,
+    "f_unattended_energy": 0.2597329822898602,
+    "PAR_1s": 16.324245955101752,
+    "PAR_60s": 16.324245955101752
+  },
+  "capacities_events_per_s": {
+    "PostgreSQL hash chain, 1 event/tx": 789.4929765011484,
+    "PostgreSQL hash chain, 10 events/tx": 2277.0447834629067,
+    "Trillian transparency log": 166.3210485120762
+  }
+}

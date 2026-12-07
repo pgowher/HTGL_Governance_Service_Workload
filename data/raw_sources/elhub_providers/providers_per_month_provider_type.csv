@@ -1,0 +1,281 @@
+MONTH,ACTOR_TYPE,COUNT
+2021-01-31,Balance Supplier,163
+2021-01-31,Grid Owner,141
+2021-01-31,Regulated Balance Supplier,140
+2021-01-31,Third Party,34
+2021-02-28,Balance Supplier,162
+2021-02-28,Grid Owner,138
+2021-02-28,Regulated Balance Supplier,138
+2021-02-28,Third Party,33
+2021-03-31,Balance Supplier,159
+2021-03-31,Grid Owner,136
+2021-03-31,Regulated Balance Supplier,136
+2021-03-31,Third Party,35
+2021-04-30,Balance Supplier,158
+2021-04-30,Grid Owner,137
+2021-04-30,Regulated Balance Supplier,137
+2021-04-30,Third Party,35
+2021-05-31,Balance Supplier,156
+2021-05-31,Grid Owner,137
+2021-05-31,Regulated Balance Supplier,137
+2021-05-31,Third Party,36
+2021-06-30,Balance Supplier,153
+2021-06-30,Grid Owner,135
+2021-06-30,Regulated Balance Supplier,135
+2021-06-30,Third Party,36
+2021-07-31,Balance Supplier,153
+2021-07-31,Grid Owner,134
+2021-07-31,Regulated Balance Supplier,134
+2021-07-31,Third Party,37
+2021-08-31,Balance Supplier,155
+2021-08-31,Grid Owner,134
+2021-08-31,Regulated Balance Supplier,134
+2021-08-31,Third Party,37
+2021-09-30,Balance Supplier,157
+2021-09-30,Grid Owner,134
+2021-09-30,Regulated Balance Supplier,134
+2021-09-30,Third Party,38
+2021-10-31,Balance Supplier,157
+2021-10-31,Grid Owner,134
+2021-10-31,Regulated Balance Supplier,134
+2021-10-31,Third Party,38
+2021-11-30,Balance Supplier,158
+2021-11-30,Grid Owner,135
+2021-11-30,Regulated Balance Supplier,135
+2021-11-30,Third Party,38
+2021-12-31,Balance Supplier,159
+2021-12-31,Grid Owner,135
+2021-12-31,Regulated Balance Supplier,135
+2021-12-31,Third Party,38
+2022-01-31,Balance Supplier,155
+2022-01-31,Grid Owner,133
+2022-01-31,Regulated Balance Supplier,133
+2022-01-31,Third Party,40
+2022-02-28,Balance Supplier,156
+2022-02-28,Grid Owner,133
+2022-02-28,Regulated Balance Supplier,133
+2022-02-28,Third Party,41
+2022-03-31,Balance Supplier,152
+2022-03-31,Grid Owner,133
+2022-03-31,Regulated Balance Supplier,133
+2022-03-31,Third Party,43
+2022-04-30,Balance Supplier,151
+2022-04-30,Grid Owner,133
+2022-04-30,Regulated Balance Supplier,134
+2022-04-30,Third Party,42
+2022-05-31,Balance Supplier,150
+2022-05-31,Grid Owner,133
+2022-05-31,Regulated Balance Supplier,133
+2022-05-31,Third Party,42
+2022-06-30,Balance Supplier,150
+2022-06-30,Grid Owner,131
+2022-06-30,Regulated Balance Supplier,131
+2022-06-30,Third Party,44
+2022-07-31,Balance Supplier,150
+2022-07-31,Grid Owner,131
+2022-07-31,Regulated Balance Supplier,131
+2022-07-31,Third Party,44
+2022-08-31,Balance Supplier,150
+2022-08-31,Grid Owner,130
+2022-08-31,Regulated Balance Supplier,130
+2022-08-31,Third Party,45
+2022-09-30,Balance Supplier,149
+2022-09-30,Grid Owner,131
+2022-09-30,Regulated Balance Supplier,131
+2022-09-30,Third Party,47
+2022-10-31,Balance Supplier,151
+2022-10-31,Grid Owner,132
+2022-10-31,Regulated Balance Supplier,132
+2022-10-31,Third Party,47
+2022-11-30,Balance Supplier,149
+2022-11-30,Grid Owner,127
+2022-11-30,Regulated Balance Supplier,127
+2022-11-30,Third Party,48
+2022-12-31,Balance Supplier,148
+2022-12-31,Grid Owner,127
+2022-12-31,Regulated Balance Supplier,127
+2022-12-31,Third Party,50
+2023-01-31,Balance Supplier,145
+2023-01-31,Grid Owner,127
+2023-01-31,Regulated Balance Supplier,127
+2023-01-31,Third Party,49
+2023-02-28,Balance Supplier,144
+2023-02-28,Grid Owner,127
+2023-02-28,Regulated Balance Supplier,127
+2023-02-28,Third Party,51
+2023-03-31,Balance Supplier,143
+2023-03-31,Grid Owner,126
+2023-03-31,Regulated Balance Supplier,126
+2023-03-31,Third Party,52
+2023-04-30,Balance Supplier,142
+2023-04-30,Grid Owner,125
+2023-04-30,Regulated Balance Supplier,125
+2023-04-30,Third Party,53
+2023-05-31,Balance Supplier,140
+2023-05-31,Grid Owner,126
+2023-05-31,Regulated Balance Supplier,126
+2023-05-31,Third Party,55
+2023-06-30,Balance Supplier,138
+2023-06-30,Grid Owner,126
+2023-06-30,Regulated Balance Supplier,126
+2023-06-30,Third Party,56
+2023-07-31,Balance Supplier,139
+2023-07-31,Grid Owner,126
+2023-07-31,Regulated Balance Supplier,126
+2023-07-31,Third Party,56
+2023-08-31,Balance Supplier,139
+2023-08-31,Grid Owner,126
+2023-08-31,Regulated Balance Supplier,126
+2023-08-31,Third Party,57
+2023-09-30,Balance Supplier,140
+2023-09-30,Grid Owner,126
+2023-09-30,Regulated Balance Supplier,126
+2023-09-30,Third Party,58
+2023-10-31,Balance Supplier,141
+2023-10-31,Grid Owner,125
+2023-10-31,Regulated Balance Supplier,125
+2023-10-31,Third Party,59
+2023-11-30,Balance Supplier,138
+2023-11-30,Grid Owner,125
+2023-11-30,Regulated Balance Supplier,125
+2023-11-30,Third Party,59
+2023-12-31,Balance Supplier,138
+2023-12-31,Grid Owner,125
+2023-12-31,Regulated Balance Supplier,125
+2023-12-31,Third Party,57
+2024-01-31,Balance Supplier,138
+2024-01-31,Grid Owner,126
+2024-01-31,Regulated Balance Supplier,126
+2024-01-31,Third Party,58
+2024-02-29,Balance Supplier,138
+2024-02-29,Grid Owner,125
+2024-02-29,Regulated Balance Supplier,125
+2024-02-29,Third Party,58
+2024-03-30,Balance Supplier,137
+2024-03-30,Grid Owner,125
+2024-03-30,Regulated Balance Supplier,125
+2024-03-30,Third Party,59
+2024-04-30,Balance Supplier,138
+2024-04-30,Grid Owner,126
+2024-04-30,Regulated Balance Supplier,126
+2024-04-30,Third Party,58
+2024-05-31,Balance Supplier,137
+2024-05-31,Grid Owner,126
+2024-05-31,Regulated Balance Supplier,126
+2024-05-31,Third Party,58
+2024-06-30,Balance Supplier,136
+2024-06-30,Grid Owner,124
+2024-06-30,Regulated Balance Supplier,124
+2024-06-30,Third Party,58
+2024-07-31,Balance Supplier,136
+2024-07-31,Grid Owner,124
+2024-07-31,Regulated Balance Supplier,124
+2024-07-31,Third Party,58
+2024-08-31,Balance Supplier,134
+2024-08-31,Grid Owner,124
+2024-08-31,Regulated Balance Supplier,124
+2024-08-31,Third Party,56
+2024-09-30,Balance Supplier,131
+2024-09-30,Grid Owner,124
+2024-09-30,Regulated Balance Supplier,124
+2024-09-30,Third Party,56
+2024-10-31,Balance Supplier,131
+2024-10-31,Grid Owner,125
+2024-10-31,Regulated Balance Supplier,125
+2024-10-31,Third Party,59
+2024-11-30,Balance Supplier,131
+2024-11-30,Grid Owner,125
+2024-11-30,Regulated Balance Supplier,125
+2024-11-30,Third Party,59
+2024-12-31,Balance Supplier,133
+2024-12-31,Grid Owner,123
+2024-12-31,Regulated Balance Supplier,123
+2024-12-31,Third Party,57
+2025-01-31,Balance Supplier,133
+2025-01-31,Grid Owner,122
+2025-01-31,Regulated Balance Supplier,122
+2025-01-31,Third Party,58
+2025-02-28,Balance Supplier,131
+2025-02-28,Grid Owner,122
+2025-02-28,Regulated Balance Supplier,122
+2025-02-28,Third Party,58
+2025-03-31,Balance Supplier,130
+2025-03-31,Grid Owner,122
+2025-03-31,Regulated Balance Supplier,122
+2025-03-31,Third Party,60
+2025-04-30,Balance Supplier,129
+2025-04-30,Grid Owner,122
+2025-04-30,Regulated Balance Supplier,122
+2025-04-30,Third Party,61
+2025-05-31,Balance Supplier,128
+2025-05-31,Grid Owner,122
+2025-05-31,Regulated Balance Supplier,122
+2025-05-31,Third Party,66
+2025-06-30,Balance Supplier,127
+2025-06-30,Grid Owner,122
+2025-06-30,Regulated Balance Supplier,122
+2025-06-30,Third Party,66
+2025-07-31,Balance Supplier,127
+2025-07-31,Grid Owner,122
+2025-07-31,Regulated Balance Supplier,122
+2025-07-31,Third Party,64
+2025-08-31,Balance Supplier,128
+2025-08-31,Grid Owner,121
+2025-08-31,Regulated Balance Supplier,121
+2025-08-31,Third Party,64
+2025-09-30,Balance Supplier,128
+2025-09-30,Grid Owner,122
+2025-09-30,Regulated Balance Supplier,122
+2025-09-30,Third Party,63
+2025-10-31,Balance Supplier,128
+2025-10-31,Grid Owner,122
+2025-10-31,Regulated Balance Supplier,122
+2025-10-31,Third Party,64
+2025-11-30,Balance Supplier,126
+2025-11-30,Grid Owner,122
+2025-11-30,Regulated Balance Supplier,122
+2025-11-30,Third Party,68
+2025-12-31,Balance Supplier,127
+2025-12-31,Grid Owner,122
+2025-12-31,Regulated Balance Supplier,122
+2025-12-31,Third Party,68
+2026-01-31,Balance Supplier,126
+2026-01-31,Grid Owner,121
+2026-01-31,Regulated Balance Supplier,122
+2026-01-31,Third Party,70
+2026-02-28,Balance Supplier,126
+2026-02-28,Grid Owner,121
+2026-02-28,Regulated Balance Supplier,122
+2026-02-28,Third Party,75
+2026-03-31,Balance Supplier,126
+2026-03-31,Grid Owner,120
+2026-03-31,Regulated Balance Supplier,121
+2026-03-31,Third Party,77
+2026-04-30,Balance Supplier,127
+2026-04-30,Grid Owner,122
+2026-04-30,Regulated Balance Supplier,122
+2026-04-30,Third Party,76
+2026-05-31,Balance Supplier,129
+2026-05-31,Grid Owner,119
+2026-05-31,Regulated Balance Supplier,119
+2026-05-31,Third Party,75
+2026-06-30,Balance Supplier,129
+2026-06-30,Grid Owner,118
+2026-06-30,Regulated Balance Supplier,118
+2026-06-30,Third Party,77
+2026-07-31,Balance Supplier,129
+2026-07-31,Grid Owner,118
+2026-07-31,Regulated Balance Supplier,118
+2026-07-31,Third Party,78
+2026-08-31,Balance Supplier,129
+2026-08-31,Grid Owner,119
+2026-08-31,Regulated Balance Supplier,118
+2026-08-31,Third Party,77
+2026-09-30,Balance Supplier,129
+2026-09-30,Grid Owner,119
+2026-09-30,Regulated Balance Supplier,118
+2026-09-30,Third Party,77
+2026-10-31,Balance Supplier,130
+2026-10-31,Grid Owner,118
+2026-10-31,Regulated Balance Supplier,117
+2026-10-31,Third Party,77

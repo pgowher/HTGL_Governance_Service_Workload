@@ -1,0 +1,535 @@
+{
+  "schema_version": 1,
+  "description": "Raw calibration sources for the TSC v2 revision. Stage 1 (fetch_sources.py) acquires or registers these files and records SHA-256 digests in data/raw_sources/manifest.json. Stage 2 calibration reads only the archived files and verifies the manifest first.",
+  "sources": [
+    {
+      "id": "eia861_2025",
+      "title": "EIA Form 861 annual electric power industry data, 2025 (final, released 2026-10-07)",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+      "method": "http",
+      "filename": "f8612025.zip",
+      "expected_bytes": 4756816,
+      "licence": "U.S. government public domain; acknowledge 'Source: U.S. Energy Information Administration (Oct 2026)'",
+      "calibrates": [
+        "N_c by state and sector",
+        "N_a (utilities per state) for beta regression",
+        "alpha_d (net-metered PV customers)",
+        "PV-paired storage share"
+      ]
+    },
+    {
+      "id": "eia861_2024",
+      "title": "EIA Form 861 annual electric power industry data, 2024",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip",
+      "method": "http",
+      "filename": "f8612024.zip",
+      "expected_bytes": 4568208,
+      "licence": "U.S. government public domain",
+      "calibrates": [
+        "DER registration growth (year-on-year net-metered installs) for the lambda_m registration term"
+      ]
+    },
+    {
+      "id": "elhub_supplier_switches",
+      "title": "Elhub: supplier switches per month (balance_supplier_changes_monthly)",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/balance_supplier_changes_monthly/balance_supplier_changes_monthly-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "balance_supplier_changes_monthly.csv",
+      "expected_bytes": 2885,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "energy-native contract/consent change rate (Norway case)"
+      ]
+    },
+    {
+      "id": "elhub_metering_points",
+      "title": "Elhub: active metering points per month by type",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/active_meteringpoints_per_month_mptype/active_meteringpoints_per_month_mptype-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "active_meteringpoints_per_month_mptype.csv",
+      "expected_bytes": 3035,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "N_c (Norway case)",
+        "prosumer/production metering points for alpha_d"
+      ]
+    },
+    {
+      "id": "elhub_metering_point_statistics",
+      "title": "Elhub: metering point statistics (by grid area type, production type, settlement method, resolution)",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/metering_point_statistics/metering_point_statistics-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "metering_point_statistics.csv",
+      "expected_bytes": 13150,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "DER segments (Norway case)"
+      ]
+    },
+    {
+      "id": "elhub_providers",
+      "title": "Elhub: active market actors per month by actor type",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/providers_per_month_provider_type/providers_per_month_provider_type-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "providers_per_month_provider_type.csv",
+      "expected_bytes": 1143,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "N_a (Norway case)"
+      ]
+    },
+    {
+      "id": "elhub_grid_areas",
+      "title": "Elhub: active grid areas per month by type",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/grid_areas_per_month_grid_area_type/grid_areas_per_month_grid_area_type-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "grid_areas_per_month_grid_area_type.csv",
+      "expected_bytes": 1206,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "N_a (Norway case)"
+      ]
+    },
+    {
+      "id": "elhub_installed_capacity",
+      "title": "Elhub: installed capacity per date, price area, group and metering point type",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/installed_capacity_per_date_mba_group_mptype/installed_capacity_per_date_mba_group_mptype-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "installed_capacity_per_date_mba_group_mptype.csv",
+      "expected_bytes": 300420,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "DER growth (Norway case)"
+      ]
+    },
+    {
+      "id": "elhub_consumption_hourly",
+      "title": "Elhub: hourly consumption per group and price area, full history",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/consumption_per_group_mba_hour/consumption_per_group_mba_hour-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "consumption_per_group_mba_hour.csv",
+      "expected_bytes": 14893314,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "diurnal driver for the dispatch-driven DER class only (not for consent or authorization)"
+      ]
+    },
+    {
+      "id": "elhub_production_hourly",
+      "title": "Elhub: hourly production per group and price area, full history",
+      "publisher": "Elhub AS",
+      "url": "https://data.elhub.no/download/production_per_group_mba_hour/production_per_group_mba_hour-all-en-0000-00-00.csv",
+      "method": "http",
+      "filename": "production_per_group_mba_hour.csv",
+      "expected_bytes": 10563898,
+      "licence": "CC BY 4.0",
+      "calibrates": [
+        "diurnal driver for prosumer/DER events (Norway case)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2020_12",
+      "title": "AEMO DER Register data, December 2020 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2020/december-2020-derr-data.csv",
+      "method": "http",
+      "filename": "december-2020-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2021_03",
+      "title": "AEMO DER Register data, March 2021 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2021/march-2021-derr-data.csv",
+      "method": "http",
+      "filename": "march-2021-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2021_06",
+      "title": "AEMO DER Register data, June 2021 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2021/june-2021-derr-data.csv",
+      "method": "http",
+      "filename": "june-2021-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2021_09",
+      "title": "AEMO DER Register data, September 2021 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2021/september-2021-derr-data.xlsx",
+      "method": "http",
+      "filename": "september-2021-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2021_12",
+      "title": "AEMO DER Register data, December 2021 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2021/december-2021-derr-data.xlsx",
+      "method": "http",
+      "filename": "december-2021-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2022_06",
+      "title": "AEMO DER Register data, June 2022 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2022/june-2022-derr-data.xlsx",
+      "method": "http",
+      "filename": "june-2022-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2022_09",
+      "title": "AEMO DER Register data, September 2022 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2022/september-2022-derr-data.xlsx",
+      "method": "http",
+      "filename": "september-2022-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2022_12",
+      "title": "AEMO DER Register data, December 2022 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2022/december-2022-derr-data.xlsx",
+      "method": "http",
+      "filename": "december-2022-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2023_03",
+      "title": "AEMO DER Register data, March 2023 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2023/march-2023-derr-data.xlsx",
+      "method": "http",
+      "filename": "march-2023-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2023_06",
+      "title": "AEMO DER Register data, June 2023 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2023/june-2023-derr-data.xlsx",
+      "method": "http",
+      "filename": "june-2023-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2023_09",
+      "title": "AEMO DER Register data, September 2023 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2023/september-2023-derr-data.csv",
+      "method": "http",
+      "filename": "september-2023-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2024_03",
+      "title": "AEMO DER Register data, March 2024 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2024/march-2024-derr-data.xlsx",
+      "method": "http",
+      "filename": "march-2024-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2024_06",
+      "title": "AEMO DER Register data, June 2024 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2024/june-2024-der-data.csv",
+      "method": "http",
+      "filename": "june-2024-der-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2024_12",
+      "title": "AEMO DER Register data, December 2024 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2024/december-2024-derr-data.csv",
+      "method": "http",
+      "filename": "december-2024-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2025_03",
+      "title": "AEMO DER Register data, March 2025 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2025/march-25-derr-data.csv",
+      "method": "http",
+      "filename": "march-25-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2025_07",
+      "title": "AEMO DER Register data, July 2025 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2025/july-2025-derr-data.xlsx",
+      "method": "http",
+      "filename": "july-2025-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2025_09",
+      "title": "AEMO DER Register data, September 2025 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2025/september-2025-derr-data.csv",
+      "method": "http",
+      "filename": "september-2025-derr-data.csv",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2025_12",
+      "title": "AEMO DER Register data, December 2025 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2025/december-2025-derr-data.xlsx",
+      "method": "http",
+      "filename": "december-2025-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "aemo_derr_2026_03",
+      "title": "AEMO DER Register data, March 2026 reporting date (postcode aggregates)",
+      "publisher": "Australian Energy Market Operator",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/der/reports/2026/march-2026-derr-data.xlsx",
+      "method": "http",
+      "filename": "march-2026-derr-data.xlsx",
+      "licence": "AEMO general permission: any use with accurate attribution to AEMO (https://www.aemo.com.au/privacy-and-legal-notices/copyright-permissions, read 2026-11-30)",
+      "calibrates": [
+        "N_d and device mix (Australia case)",
+        "quarterly DER registration growth (lambda_m registration term)"
+      ]
+    },
+    {
+      "id": "cdr_dashboard_export",
+      "title": "ACCC CDR performance dashboard: daily Get Metrics aggregates by sector (2020-01-01 to present)",
+      "publisher": "Australian Competition and Consumer Commission",
+      "url": "https://www.cdr.gov.au/performance",
+      "method": "manual",
+      "filename": "cdr_get_metrics_export.csv",
+      "licence": "Check cdr.gov.au copyright terms; ACCC disclaimer applies",
+      "notes": "Embedded Power BI report. Export visual data (Consent Metrics, API Invocations, Transactions, Overview active authorisations) per sector for the full date range, or request the series from CDRtechnicaloperations@accc.gov.au. Until then, the manual transcription in data/raw_sources/snapshots/cdr_dashboard_2026-11-29.json is used.",
+      "calibrates": [
+        "consent lifecycle rates",
+        "access requests per authorisation (rho)",
+        "abandonment and rejection rates (epsilon)",
+        "peak vs average TPS",
+        "back-testing series"
+      ]
+    },
+    {
+      "id": "obl_api_performance_csv",
+      "title": "Open Banking Limited: historic API performance data (CSV)",
+      "publisher": "Open Banking Limited",
+      "url": "https://www.openbanking.org.uk/wp-content/uploads/Historic-Data-Download-csv-October-2026.csv",
+      "method": "http",
+      "filename": "Historic-Data-Download-csv-October-2026.csv",
+      "licence": "OBL Open Licence (MIT) covers specifications and downloadable reference applications; reuse of performance data is not explicitly addressed. Attribute Open Banking Limited; confirm before public redistribution.",
+      "notes": "Direct file behind the 'Download historical data' dropdown on https://www.openbanking.org.uk/api-performance/ (October 2026 edition).",
+      "calibrates": [
+        "calls per connection (cross-sector analogue)",
+        "failure and rejection fractions",
+        "back-testing series"
+      ],
+      "expected_bytes": 6275
+    },
+    {
+      "id": "obl_api_performance_pdf",
+      "title": "Open Banking Limited: historic API performance data (PDF edition with notes)",
+      "publisher": "Open Banking Limited",
+      "url": "https://www.openbanking.org.uk/wp-content/uploads/Historic-Data-Download-55.pdf",
+      "method": "http",
+      "filename": "Historic-Data-Download-55.pdf",
+      "expected_bytes": 144435,
+      "licence": "OBL Open Licence (MIT) covers specifications and downloadable reference applications; reuse of performance data is not explicitly addressed. Attribute Open Banking Limited; confirm before public redistribution.",
+      "calibrates": [
+        "definitions and caveats for the CSV series"
+      ]
+    },
+    {
+      "id": "sahamati_dashboard_2026-10",
+      "title": "Sahamati AA usage metrics (monthly, Apr-26 to Oct-26, as on 31 October 2026)",
+      "publisher": "Sahamati",
+      "url": "https://sahamati.org.in/aa-dashboard/",
+      "method": "manual",
+      "filename": "sahamati_aa_usage_2026-10.json",
+      "licence": "Site terms not reviewed; keep the HTML snapshot private until checked. The parsed JSON holds only published aggregate figures.",
+      "notes": "HTML table without a download. Transcribe monthly rows into JSON and save a PDF print of the page beside it.",
+      "calibrates": [
+        "consents per user-year (analogue)",
+        "data deliveries per consent (analogue)",
+        "back-testing series"
+      ]
+    },
+    {
+      "id": "census_cps_mobility_a1",
+      "title": "US Census Bureau CPS ASEC Table A-1: annual geographic mobility rates 1948-present",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/demo/tables/geographic-mobility/time-series/historic/tab-a-1.xls",
+      "method": "http",
+      "filename": "tab-a-1.xls",
+      "expected_bytes": 50176,
+      "licence": "U.S. government public domain",
+      "calibrates": [
+        "tenancy-change rate upper bound (all persons)"
+      ]
+    },
+    {
+      "id": "census_cps_mobility_a4",
+      "title": "US Census Bureau CPS ASEC Table A-4: annual geographic mobility by tenure",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/demo/tables/geographic-mobility/time-series/historic/tab-a-4.xls",
+      "method": "http",
+      "filename": "tab-a-4.xls",
+      "expected_bytes": 93184,
+      "licence": "U.S. government public domain",
+      "calibrates": [
+        "owner-occupier mover rate (tenancy change at DER sites, which are mostly owner-occupied)"
+      ]
+    },
+    {
+      "id": "cdr_register_data_recipients",
+      "title": "CDR Register public API: all data recipients (accreditation status, software products)",
+      "publisher": "Australian Competition and Consumer Commission (CDR Register)",
+      "url": "https://api.cdr.gov.au/cdr-register/v1/all/data-recipients",
+      "method": "http",
+      "filename": "data_recipients.json",
+      "licence": "Public CDR Register endpoint; check ACCC reuse terms",
+      "notes": "Snapshot changes daily; the manifest records the retrieval time.",
+      "calibrates": [
+        "Australia actor count: active accredited data recipients"
+      ],
+      "headers": {
+        "x-v": "3",
+        "Accept": "application/json"
+      }
+    },
+    {
+      "id": "cdr_register_energy_data_holders",
+      "title": "CDR Register public API: energy data holder brands summary",
+      "publisher": "Australian Competition and Consumer Commission (CDR Register)",
+      "url": "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary",
+      "method": "http",
+      "filename": "energy_data_holder_brands.json",
+      "headers": {
+        "x-v": "1",
+        "Accept": "application/json"
+      },
+      "licence": "Public CDR Register endpoint; check ACCC reuse terms",
+      "notes": "Snapshot changes over time; the manifest records retrieval time.",
+      "calibrates": [
+        "Australia actor count: energy data holders (retailer brands and legal entities by ABN)"
+      ]
+    },
+    {
+      "id": "aer_key_insights_2025q4",
+      "title": "AER Key insights - October to December 2025 retail performance data (PDF)",
+      "publisher": "Australian Energy Regulator",
+      "url": "https://www.aer.gov.au/system/files/2026-04/Key%20insights%20%E2%80%93%20October%20to%20December%202025%20retail%20performance%20data.pdf",
+      "method": "manual",
+      "filename": "key_insights_2025q4.pdf",
+      "licence": "Check AER copyright",
+      "notes": "aer.gov.au does not answer scripted requests from this host; save the PDF manually into data/raw_sources/aer_key_insights_2025q4/.",
+      "calibrates": [
+        "Australia NECF residential customer count"
+      ]
+    },
+    {
+      "id": "ca_dgstats_interconnected",
+      "title": "California DG Stats: Interconnected Applications Data Set (as of 2026-09-30)",
+      "publisher": "CPUC / California DG Stats",
+      "url": "https://www.californiadgstats.ca.gov/downloads/",
+      "method": "blocked",
+      "filename": "interconnected_applications.zip",
+      "expected_bytes": 160200000,
+      "licence": "Site terms (v1, 2016-09-01) restrict extraction and use to NEM purposes; research use needs written clarification from the publisher before download",
+      "notes": "Do not download until the terms question is resolved. Fallback: EIA-861 PV-paired storage counts for California.",
+      "calibrates": [
+        "PV+storage pairing (multiplicity m_s) for the California case"
+      ]
+    }
+  ]
+}

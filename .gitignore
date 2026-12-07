@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv-htgl/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local caches
+.matplotlib_cache/
+
+# Generated analytical outputs
+htgl_analytical_data/
+analytical_artifacts/
+htgl_analytical_figures/
+
+# Legacy or temporary outputs
+tmp/
+temp/
+*.log
+
+# Raw sources too large for GitHub (>100 MB); archived via Zenodo, digests in data/raw_sources/manifest.json
+data/raw_sources/elhub_consumption_hourly/
+data/raw_sources/elhub_production_hourly/
+*.part
+.venv-dev/
+.venv-bench/
+.venv-runner/
+.venv-win/
+.venv-win-check/
+windows_repro_*/
+bench/_gen/
+
+# v2 benchmark run state and generated files (results travel as a tarball, see RUN_SHEET.md)
+bench/results_v2/
+bench/v2/.run_id
+bench/v2/fabric/caliper/node_modules/
+bench/v2/fabric/caliper/package.json
+bench/v2/fabric/caliper/package-lock.json
+bench/v2/fabric/caliper/networkconfig.yaml
+bench/v2/fabric/caliper/benchconfig_rep*.yaml
+bench/v2/fabric/caliper/report.html
+
+# Go modules vendored by the Fabric test network deployCC step (recreate from go.sum)
+bench/v2/fabric/chaincode/governance/vendor/

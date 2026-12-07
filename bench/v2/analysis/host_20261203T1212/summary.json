@@ -1,0 +1,281 @@
+{
+  "run_id": "host_20261203T1212",
+  "protocol_sha256_in_runs": {
+    "pg_full": "bc8abca1f61a6ea2f677b629b83021bfa4e95bd613cb527a9641f5d187b2a9f0",
+    "trillian_full": "bc8abca1f61a6ea2f677b629b83021bfa4e95bd613cb527a9641f5d187b2a9f0",
+    "fabric_full": "bc8abca1f61a6ea2f677b629b83021bfa4e95bd613cb527a9641f5d187b2a9f0"
+  },
+  "pg": {
+    "P1": {
+      "mape": 0.43320672222844175,
+      "max_abs_error": 1.8952813506102535,
+      "steps": 30,
+      "pass": false
+    },
+    "P2": {
+      "mape": 0.4207277657517951,
+      "steps": 30,
+      "pass": false
+    },
+    "P3_critical": {
+      "level": 0.8,
+      "capacity_per_s": 2835.4,
+      "range_per_s": [
+        2835.4,
+        2856.875
+      ]
+    },
+    "P3_audit": {
+      "level": 0.8,
+      "capacity_per_s": 2835.4,
+      "range_per_s": [
+        2835.4,
+        2856.875
+      ]
+    },
+    "P4": {
+      "per_rep_closed_loop_max": [
+        3625.6,
+        3661.2,
+        3678.0,
+        3687.6,
+        3685.6
+      ],
+      "cv": 0.006998428150105953
+    },
+    "P5": {
+      "steps": 46,
+      "invalid": [
+        {
+          "rep": 0,
+          "phase": "grid",
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.00200376605
+        },
+        {
+          "rep": 1,
+          "phase": "grid",
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.00200343935
+        },
+        {
+          "rep": 2,
+          "phase": "grid",
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.00200275056
+        },
+        {
+          "rep": 3,
+          "phase": "grid",
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.0020033769999999
+        },
+        {
+          "rep": 4,
+          "phase": "grid",
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.00200150852
+        }
+      ],
+      "max_generator_cpu": 0.0160855648222875
+    },
+    "chain_verified_all": true,
+    "calibration_mean_service_ms": 0.28193597746422,
+    "batching_closed_loop_events_per_s": {
+      "1": 3248.0,
+      "5": 2938.0,
+      "10": 1906.0,
+      "20": 1515.0,
+      "50": 1363.0
+    }
+  },
+  "trillian": {
+    "P3_critical": {
+      "level": 0.3,
+      "capacity_per_s": 1390.8,
+      "range_per_s": [
+        1390.8,
+        1743.25
+      ]
+    },
+    "P3_audit": {
+      "level": 0.5,
+      "capacity_per_s": 2309.875,
+      "range_per_s": [
+        2309.875,
+        2908.258333333333
+      ]
+    },
+    "P4": {
+      "per_rep_closed_loop_max": [
+        5816.3,
+        5166.5,
+        4958.1,
+        4760.4,
+        4620.9
+      ],
+      "cv": 0.09241716013246491,
+      "note": "repetitions share one log; capacity declines monotonically as the tree grows"
+    },
+    "P5": {
+      "steps": 42,
+      "invalid": [
+        {
+          "config": "main",
+          "rep": 0,
+          "target_utilisation": 0.8,
+          "lag_p99_s": 0.0326425656999986
+        },
+        {
+          "config": "main",
+          "rep": 3,
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.00201027901
+        },
+        {
+          "config": "main",
+          "rep": 4,
+          "target_utilisation": 0.1,
+          "lag_p99_s": 0.0020027782999999
+        },
+        {
+          "config": "sens_50ms_1000",
+          "rep": 0,
+          "target_utilisation": 0.9,
+          "lag_p99_s": 0.1017743223499998
+        },
+        {
+          "config": "sens_50ms_1000",
+          "rep": 1,
+          "target_utilisation": 0.9,
+          "lag_p99_s": 0.0622917005900003
+        },
+        {
+          "config": "sens_200ms_1000",
+          "rep": 0,
+          "target_utilisation": 0.9,
+          "lag_p99_s": 0.0397893327199991
+        },
+        {
+          "config": "sens_200ms_1000",
+          "rep": 1,
+          "target_utilisation": 0.9,
+          "lag_p99_s": 0.0446658267199998
+        },
+        {
+          "config": "sens_100ms_5000",
+          "rep": 0,
+          "target_utilisation": 0.9,
+          "lag_p99_s": 0.1078197881599999
+        },
+        {
+          "config": "sens_100ms_5000",
+          "rep": 1,
+          "target_utilisation": 0.9,
+          "lag_p99_s": 0.0712865963499997
+        }
+      ],
+      "max_generator_cpu": 0.0502764579118844
+    },
+    "integration_delay_median_by_config_s": {
+      "main u=0.1": [
+        0.0636,
+        0.1178
+      ],
+      "main u=0.3": [
+        0.0697,
+        0.1261
+      ],
+      "main u=0.5": [
+        0.0778,
+        0.1938
+      ],
+      "main u=0.7": [
+        0.0904,
+        0.1632
+      ],
+      "sens_100ms_5000 u=0.3": [
+        0.0707,
+        0.1251
+      ],
+      "sens_100ms_5000 u=0.6": [
+        0.0834,
+        0.1401
+      ],
+      "sens_200ms_1000 u=0.3": [
+        0.1306,
+        0.2321
+      ],
+      "sens_200ms_1000 u=0.6": [
+        0.1551,
+        0.2686
+      ],
+      "sens_50ms_1000 u=0.3": [
+        0.0407,
+        0.0716
+      ],
+      "sens_50ms_1000 u=0.6": [
+        0.0471,
+        0.0838
+      ]
+    }
+  },
+  "fabric": {
+    "P3_critical": {
+      "level": 2000.0,
+      "capacity_per_s": 2000.0,
+      "range_per_s": [
+        2000.0,
+        2000.0
+      ]
+    },
+    "P3_audit": {
+      "level": 2000.0,
+      "capacity_per_s": 2000.0,
+      "range_per_s": [
+        2000.0,
+        2000.0
+      ]
+    },
+    "critical_tier_met_by_rate": {
+      "100": false,
+      "250": false,
+      "500": false,
+      "750": false,
+      "1000": false,
+      "1500": false,
+      "2000": true
+    },
+    "saturated": false,
+    "highest_rate_tested": 2000,
+    "P4": {
+      "cv_throughput_at_max_rate": 0.00017724760661517832
+    }
+  },
+  "headroom_instances_needed_peak_1s": {
+    "Fabric, audit tier (lower bound, not saturated)": {
+      "consent": 1.0,
+      "request": 6.0,
+      "session": 2.0,
+      "token": 2.0
+    },
+    "PostgreSQL 1 event/tx, critical tier": {
+      "consent": 1.0,
+      "request": 5.0,
+      "session": 2.0,
+      "token": 2.0
+    },
+    "Trillian, audit tier (acceptance + integration)": {
+      "consent": 1.0,
+      "request": 5.0,
+      "session": 2.0,
+      "token": 2.0
+    },
+    "Trillian, critical tier (acceptance)": {
+      "consent": 1.0,
+      "request": 9.0,
+      "session": 3.0,
+      "token": 3.0
+    }
+  }
+}

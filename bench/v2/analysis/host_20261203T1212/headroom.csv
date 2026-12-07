@@ -1,0 +1,385 @@
+case,adoption,K,granularity,backend_tier,capacity_events_per_s,demand_metric,demand_events_per_s,headroom,instances_needed
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,2.746610205,1032.3270462034857,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),44.83634052921244,63.238880928577075,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,2.746610205,506.3696324539069,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),44.83634052921244,31.019480706589896,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,2.746610205,840.9911955453467,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),44.83634052921244,51.51791990015411,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,2.746610205,728.1703083892824,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),44.83634052921244,44.60667343484311,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.095265873,2588.777820889887,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),17.879389497081238,158.58483313777975,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.095265873,1269.8286637841768,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),17.879389497081238,77.78789092474574,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.095265873,2108.9628161910236,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),17.879389497081238,129.1920510136591,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.095265873,1826.0406439231765,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),17.879389497081238,111.86064268729615,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.095265873,2588.777820889887,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),17.879389497081238,158.58483313777975,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.095265873,1269.8286637841768,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),17.879389497081238,77.78789092474574,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.095265873,2108.9628161910236,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),17.879389497081238,129.1920510136591,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.095265873,1826.0406439231765,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),17.879389497081238,111.86064268729615,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.6155773652,4606.08229004454,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),10.048836313918294,282.162024678697,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.6155773652,2259.3423322966587,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),10.048836313918294,138.40408546347314,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.6155773652,3752.371562995215,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),10.048836313918294,229.86492443912857,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.6155773652,3248.9823587815054,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),10.048836313918294,199.02802051117794,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,235.0280499,12.064091929479945,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),3836.655692915528,0.7390290468950942,2
+Australia (NECF regions),mid,0.1,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,235.0280499,5.9175915410597115,1
+Australia (NECF regions),mid,0.1,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),3836.655692915528,0.3625032088670724,3
+Australia (NECF regions),mid,0.1,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,235.0280499,9.828082226707869,1
+Australia (NECF regions),mid,0.1,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),3836.655692915528,0.6020542850027529,2
+Australia (NECF regions),mid,0.1,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,235.0280499,8.509622578458027,1
+Australia (NECF regions),mid,0.1,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),3836.655692915528,0.5212873294033252,2
+Australia (NECF regions),mid,0.1,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,64.20308163,44.16298919014988,1
+Australia (NECF regions),mid,0.1,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),1048.0668956035952,2.70536166335743,1
+Australia (NECF regions),mid,0.1,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,64.20308163,21.66251159119011,1
+Australia (NECF regions),mid,0.1,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),1048.0668956035952,1.3270145310705768,1
+Australia (NECF regions),mid,0.1,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,64.20308163,35.97763442745202,1
+Australia (NECF regions),mid,0.1,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),1048.0668956035952,2.2039385173688872,1
+Australia (NECF regions),mid,0.1,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,64.20308163,31.151152705191418,1
+Australia (NECF regions),mid,0.1,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),1048.0668956035952,1.908275138151534,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,64.20308163,44.16298919014988,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),1048.0668956035952,2.70536166335743,1
+Australia (NECF regions),mid,0.1,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,64.20308163,21.66251159119011,1
+Australia (NECF regions),mid,0.1,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),1048.0668956035952,1.3270145310705768,1
+Australia (NECF regions),mid,0.1,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,64.20308163,35.97763442745202,1
+Australia (NECF regions),mid,0.1,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),1048.0668956035952,2.2039385173688872,1
+Australia (NECF regions),mid,0.1,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,64.20308163,31.151152705191418,1
+Australia (NECF regions),mid,0.1,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),1048.0668956035952,1.908275138151534,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.033697147,2742.9697452768532,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),16.874326470714973,168.03041027567977,1
+Australia (NECF regions),mid,0.1,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.033697147,1345.461776726757,1
+Australia (NECF regions),mid,0.1,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),16.874326470714973,82.42106743719242,1
+Australia (NECF regions),mid,0.1,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.033697147,2234.576158697669,1
+Australia (NECF regions),mid,0.1,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),16.874326470714973,136.88694502910903,1
+Australia (NECF regions),mid,0.1,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.033697147,1934.8026700125931,1
+Australia (NECF regions),mid,0.1,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),16.874326470714973,118.52324911876967,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,704.2769519,4.025973010121446,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),11496.790183324965,0.24662535845113417,5
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,704.2769519,1.9747913036879832,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),11496.790183324965,0.12097289572329738,9
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,704.2769519,3.27978218479025,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),11496.790183324965,0.20091477387751763,5
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,704.2769519,2.8397919236237894,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),11496.790183324965,0.17396159868176211,6
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,191.8725522,14.777517510917855,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),3132.1747341459,0.905249623876164,2
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,191.8725522,7.248561527186482,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),3132.1747341459,0.44403652990300096,3
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,191.8725522,12.03859006155441,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),3132.1747341459,0.7374668388766856,2
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,191.8725522,10.423585745163189,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),3132.1747341459,0.6385339803034239,2
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,191.8725522,14.777517510917855,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),3132.1747341459,0.905249623876164,2
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,191.8725522,7.248561527186482,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),3132.1747341459,0.44403652990300096,3
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,191.8725522,12.03859006155441,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),3132.1747341459,0.7374668388766856,2
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,191.8725522,10.423585745163189,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),3132.1747341459,0.6385339803034239,2
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.915407286,1480.311796203536,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),31.267579640857925,90.68178709601591,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.915407286,726.1118876207512,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),31.267579640857925,44.48057751750685,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.915407286,1205.9445617040428,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),31.267579640857925,73.87444204288981,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.915407286,1044.164348030991,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),31.267579640857925,63.96401713762849,1
+Australia (NECF regions),high,1.0,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,2346.639657,1.2082809525280258,1
+Australia (NECF regions),high,1.0,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),38307.12292886362,0.07401756600894674,14
+Australia (NECF regions),high,1.0,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,2346.639657,0.5926772761430409,2
+Australia (NECF regions),high,1.0,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),38307.12292886362,0.03630656373183435,28
+Australia (NECF regions),high,1.0,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,2346.639657,0.984333062432346,2
+Australia (NECF regions),high,1.0,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),38307.12292886362,0.060298838006953466,17
+Australia (NECF regions),high,1.0,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,2346.639657,0.8522825368752387,2
+Australia (NECF regions),high,1.0,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),38307.12292886362,0.05220961134862576,20
+Australia (NECF regions),high,1.0,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,638.7210045,4.4391839003628695,1
+Australia (NECF regions),high,1.0,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),10426.638774147654,0.2719380676187073,4
+Australia (NECF regions),high,1.0,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,638.7210045,2.177476535453438,1
+Australia (NECF regions),high,1.0,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),10426.638774147654,0.13338910363408976,8
+Australia (NECF regions),high,1.0,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,638.7210045,3.6164068250866483,1
+Australia (NECF regions),high,1.0,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),10426.638774147654,0.2215359187207313,5
+Australia (NECF regions),high,1.0,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,638.7210045,3.131257600594533,1
+Australia (NECF regions),high,1.0,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),10426.638774147654,0.19181636990809572,6
+Australia (NECF regions),high,1.0,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,638.7210045,4.4391839003628695,1
+Australia (NECF regions),high,1.0,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),10426.638774147654,0.2719380676187073,4
+Australia (NECF regions),high,1.0,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,638.7210045,2.177476535453438,1
+Australia (NECF regions),high,1.0,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),10426.638774147654,0.13338910363408976,8
+Australia (NECF regions),high,1.0,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,638.7210045,3.6164068250866483,1
+Australia (NECF regions),high,1.0,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),10426.638774147654,0.2215359187207313,5
+Australia (NECF regions),high,1.0,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,638.7210045,3.131257600594533,1
+Australia (NECF regions),high,1.0,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),10426.638774147654,0.19181636990809572,6
+Australia (NECF regions),high,1.0,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,5.16802266,548.6431052142484,1
+Australia (NECF regions),high,1.0,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),84.3640730033792,33.609093291245294,1
+Australia (NECF regions),high,1.0,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,5.16802266,269.11646707059907,1
+Australia (NECF regions),high,1.0,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),84.3640730033792,16.485690537301245,1
+Australia (NECF regions),high,1.0,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,5.16802266,446.9552770885103,1
+Australia (NECF regions),high,1.0,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),84.3640730033792,27.3798421267247,1
+Australia (NECF regions),high,1.0,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,5.16802266,386.9952071765877,1
+Australia (NECF regions),high,1.0,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),84.3640730033792,23.706773852892212,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,5.934638088,477.7713413954014,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),96.87849180302679,29.26759022802431,1
+California,low (current energy CDR order),0.001,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,5.934638088,234.35295958690986,1
+California,low (current energy CDR order),0.001,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),96.87849180302679,14.356127703017636,1
+California,low (current energy CDR order),0.001,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,5.934638088,389.2191850199982,1
+California,low (current energy CDR order),0.001,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),96.87849180302679,23.84301156025875,1
+California,low (current energy CDR order),0.001,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,5.934638088,337.00454355322097,1
+California,low (current energy CDR order),0.001,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),96.87849180302679,20.644417174313542,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.866850299,1518.814873114794,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),30.474923442231244,93.04043061420089,1
+California,low (current energy CDR order),0.001,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.866850299,744.998139778534,1
+California,low (current energy CDR order),0.001,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),30.474923442231244,45.63752235953678,1
+California,low (current energy CDR order),0.001,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.866850299,1237.3113158764318,1
+California,low (current energy CDR order),0.001,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),30.474923442231244,75.79592461909334,1
+California,low (current energy CDR order),0.001,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.866850299,1071.3231805846046,1
+California,low (current energy CDR order),0.001,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),30.474923442231244,65.62772844339486,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.866850299,1518.814873114794,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),30.474923442231244,93.04043061420089,1
+California,low (current energy CDR order),0.001,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.866850299,744.998139778534,1
+California,low (current energy CDR order),0.001,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),30.474923442231244,45.63752235953678,1
+California,low (current energy CDR order),0.001,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.866850299,1237.3113158764318,1
+California,low (current energy CDR order),0.001,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),30.474923442231244,75.79592461909334,1
+California,low (current energy CDR order),0.001,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.866850299,1071.3231805846046,1
+California,low (current energy CDR order),0.001,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),30.474923442231244,65.62772844339486,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.5393932484,5256.647183498561,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),8.805188053402896,322.01470119700826,1
+California,low (current energy CDR order),0.001,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.5393932484,2578.4527413450655,1
+California,low (current energy CDR order),0.001,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),8.805188053402896,157.95233350666538,1
+California,low (current energy CDR order),0.001,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.5393932484,4282.358014031085,1
+California,low (current energy CDR order),0.001,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),8.805188053402896,262.33113773275,1
+California,low (current energy CDR order),0.001,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.5393932484,3707.869918528999,1
+California,low (current energy CDR order),0.001,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),8.805188053402896,227.13881723707993,1
+California,mid,0.1,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,561.3795166,5.050772100080575,1
+California,mid,0.1,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),9164.097303134526,0.3094030875283448,4
+California,mid,0.1,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,561.3795166,2.4774683772279267,1
+California,mid,0.1,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),9164.097303134526,0.15176617554292937,7
+California,mid,0.1,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,561.3795166,4.11464068726586,1
+California,mid,0.1,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),9164.097303134526,0.25205701375627265,4
+California,mid,0.1,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,561.3795166,3.5626522537071135,1
+California,mid,0.1,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),9164.097303134526,0.21824299042699075,5
+California,mid,0.1,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,152.9995849,18.532076422646558,1
+California,mid,0.1,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),2497.602854936072,1.135248542175683,1
+California,mid,0.1,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,152.9995849,9.090220740853788,1
+California,mid,0.1,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),2497.602854936072,0.5568539438731537,2
+California,mid,0.1,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,152.9995849,15.09726318218266,1
+California,mid,0.1,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),2497.602854936072,0.9248367871757268,2
+California,mid,0.1,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,152.9995849,13.071930889924918,1
+California,mid,0.1,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),2497.602854936072,0.8007678226533703,2
+California,mid,0.1,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,152.9995849,18.532076422646558,1
+California,mid,0.1,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),2497.602854936072,1.135248542175683,1
+California,mid,0.1,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,152.9995849,9.090220740853788,1
+California,mid,0.1,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),2497.602854936072,0.5568539438731537,2
+California,mid,0.1,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,152.9995849,15.09726318218266,1
+California,mid,0.1,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),2497.602854936072,0.9248367871757268,2
+California,mid,0.1,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,152.9995849,13.071930889924918,1
+California,mid,0.1,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),2497.602854936072,0.8007678226533703,2
+California,mid,0.1,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.566520051,1809.9991750440736,1
+California,mid,0.1,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),25.57225860612254,110.87796520723224,1
+California,mid,0.1,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.566520051,887.8277677404591,1
+California,mid,0.1,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),25.57225860612254,54.38706144114361,1
+California,mid,0.1,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.566520051,1474.5262906309267,1
+California,mid,0.1,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),25.57225860612254,90.32737528498821,1
+California,mid,0.1,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.566520051,1276.715225396116,1
+California,mid,0.1,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),25.57225860612254,78.209751856692,1
+California,mature (UK open-banking order),0.3,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1683.519174,1.68421010214167,1
+California,mature (UK open-banking order),0.3,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),27482.181066505742,0.10317230619864011,10
+California,mature (UK open-banking order),0.3,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,1683.519174,0.8261266170764741,2
+California,mature (UK open-banking order),0.3,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),27482.181066505742,0.050607337046296344,20
+California,mature (UK open-banking order),0.3,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1683.519174,1.3720514952685654,1
+California,mature (UK open-banking order),0.3,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),27482.181066505742,0.08404991563115743,12
+California,mature (UK open-banking order),0.3,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1683.519174,1.187987657573302,1
+California,mature (UK open-banking order),0.3,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),27482.181066505742,0.07277442773410461,14
+California,mature (UK open-banking order),0.3,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,458.497034,6.1841185214733585,1
+California,mature (UK open-banking order),0.3,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),7484.618352700651,0.3788302711489507,3
+California,mature (UK open-banking order),0.3,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,458.497034,3.0333893065053066,1
+California,mature (UK open-banking order),0.3,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),7484.618352700651,0.18582109794524956,6
+California,mature (UK open-banking order),0.3,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,458.497034,5.037927900750608,1
+California,mature (UK open-banking order),0.3,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),7484.618352700651,0.30861627021590693,4
+California,mature (UK open-banking order),0.3,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,458.497034,4.362078381514677,1
+California,mature (UK open-banking order),0.3,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),7484.618352700651,0.2672146936227345,4
+California,mature (UK open-banking order),0.3,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,458.497034,6.1841185214733585,1
+California,mature (UK open-banking order),0.3,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),7484.618352700651,0.3788302711489507,3
+California,mature (UK open-banking order),0.3,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,458.497034,3.0333893065053066,1
+California,mature (UK open-banking order),0.3,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),7484.618352700651,0.18582109794524956,6
+California,mature (UK open-banking order),0.3,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,458.497034,5.037927900750608,1
+California,mature (UK open-banking order),0.3,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),7484.618352700651,0.30861627021590693,4
+California,mature (UK open-banking order),0.3,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,458.497034,4.362078381514677,1
+California,mature (UK open-banking order),0.3,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),7484.618352700651,0.2672146936227345,4
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,3.777964666,750.5099307882199,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),61.67242441746784,45.97516680724024,1
+California,mature (UK open-banking order),0.3,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,3.777964666,368.1347293998223,1
+California,mature (UK open-banking order),0.3,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),61.67242441746784,22.551407912643622,1
+California,mature (UK open-banking order),0.3,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,3.777964666,611.4072534314168,1
+California,mature (UK open-banking order),0.3,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),61.67242441746784,37.45393539848842,1
+California,mature (UK open-banking order),0.3,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,3.777964666,529.385575783466,1
+California,mature (UK open-banking order),0.3,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),61.67242441746784,32.42940453356863,1
+California,high,1.0,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,5611.139515,0.5053162539302857,2
+California,high,1.0,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),91597.62153125035,0.0309549522422113,33
+California,high,1.0,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,5611.139515,0.24786409182698785,5
+California,high,1.0,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),91597.62153125035,0.015183800373304463,66
+California,high,1.0,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,5611.139515,0.41165880723962006,3
+California,high,1.0,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),91597.62153125035,0.025217630778894627,40
+California,high,1.0,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,5611.139515,0.3564338392680297,3
+California,high,1.0,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),91597.62153125035,0.02183462808930754,46
+California,high,1.0,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1527.751788,1.855929753950319,1
+California,high,1.0,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),24939.39594565847,0.11369160689289251,9
+California,high,1.0,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,1527.751788,0.9103573047168313,2
+California,high,1.0,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),24939.39594565847,0.05576718870940075,18
+California,high,1.0,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1527.751788,1.5119439022381298,1
+California,high,1.0,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),24939.39594565847,0.09261952474843764,11
+California,high,1.0,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1527.751788,1.3091131790578536,1
+California,high,1.0,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),24939.39594565847,0.08019440424130106,13
+California,high,1.0,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1527.751788,1.855929753950319,1
+California,high,1.0,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),24939.39594565847,0.11369160689289251,9
+California,high,1.0,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,1527.751788,0.9103573047168313,2
+California,high,1.0,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),24939.39594565847,0.05576718870940075,18
+California,high,1.0,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1527.751788,1.5119439022381298,1
+California,high,1.0,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),24939.39594565847,0.09261952474843764,11
+California,high,1.0,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1527.751788,1.3091131790578536,1
+California,high,1.0,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),24939.39594565847,0.08019440424130106,13
+California,high,1.0,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,11.72855196,241.75192382402165,1
+California,high,1.0,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),191.45976689223073,14.80937768819073,1
+California,high,1.0,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,11.72855196,118.58241364691024,1
+California,high,1.0,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),191.45976689223073,7.2641893520264045,1
+California,high,1.0,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,11.72855196,196.94460218770263,1
+California,high,1.0,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),191.45976689223073,12.06454513913718,1
+California,high,1.0,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,11.72855196,170.5240345799687,1
+California,high,1.0,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),191.45976689223073,10.44605888988554,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1.262378309,2246.0778831395464,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),20.60737400450144,137.59152424664296,1
+Norway,low (current energy CDR order),0.001,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,1.262378309,1101.7299569268819,1
+Norway,low (current energy CDR order),0.001,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),20.60737400450144,67.4904041483498,1
+Norway,low (current energy CDR order),0.001,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1.262378309,1829.7803309293079,1
+Norway,low (current energy CDR order),0.001,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),20.60737400450144,112.08973057389237,1
+Norway,low (current energy CDR order),0.001,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1.262378309,1584.311125865519,1
+Norway,low (current energy CDR order),0.001,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),20.60737400450144,97.05263754436268,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.4358118149,6506.019118941514,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),7.114299256566878,398.54944215099954,1
+Norway,low (current energy CDR order),0.001,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.4358118149,3191.285670672165,1
+Norway,low (current energy CDR order),0.001,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),7.114299256566878,195.49360377499124,1
+Norway,low (current energy CDR order),0.001,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.4358118149,5300.166083221073,1
+Norway,low (current energy CDR order),0.001,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),7.114299256566878,324.68060685918744,1
+Norway,low (current energy CDR order),0.001,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.4358118149,4589.136713649936,1
+Norway,low (current energy CDR order),0.001,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),7.114299256566878,281.1239628630878,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.4358118149,6506.019118941514,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),7.114299256566878,398.54944215099954,1
+Norway,low (current energy CDR order),0.001,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.4358118149,3191.285670672165,1
+Norway,low (current energy CDR order),0.001,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),7.114299256566878,195.49360377499124,1
+Norway,low (current energy CDR order),0.001,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.4358118149,5300.166083221073,1
+Norway,low (current energy CDR order),0.001,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),7.114299256566878,324.68060685918744,1
+Norway,low (current energy CDR order),0.001,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.4358118149,4589.136713649936,1
+Norway,low (current energy CDR order),0.001,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),7.114299256566878,281.1239628630878,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.1324587613,21405.907560755666,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),2.1622893983693134,1311.29533453677,1
+Norway,low (current energy CDR order),0.001,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.1324587613,10499.871706108124,1
+Norway,low (current energy CDR order),0.001,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),2.1622893983693134,643.2071493523805,1
+Norway,low (current energy CDR order),0.001,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.1324587613,17438.446330994037,1
+Norway,low (current energy CDR order),0.001,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),2.1622893983693134,1068.2543242093254,1
+Norway,low (current energy CDR order),0.001,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.1324587613,15099.038979160376,1
+Norway,low (current energy CDR order),0.001,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),2.1622893983693134,924.9455699631586,1
+Norway,mid,0.1,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,113.6194853,24.955226583833152,1
+Norway,mid,0.1,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),1854.752423329268,1.5287215502921283,1
+Norway,mid,0.1,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,113.6194853,12.240858126823428,1
+Norway,mid,0.1,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),1854.752423329268,0.7498574917635226,2
+Norway,mid,0.1,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,113.6194853,20.329919589945547,1
+Norway,mid,0.1,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),1854.752423329268,1.2453818477043908,1
+Norway,mid,0.1,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,113.6194853,17.602614505066764,1
+Norway,mid,0.1,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),1854.752423329268,1.0783110321592213,1
+Norway,mid,0.1,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,30.98414263,91.51132674088133,1
+Norway,mid,0.1,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),505.79276500007325,5.605853219350794,1
+Norway,mid,0.1,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,30.98414263,44.88747733343364,1
+Norway,mid,0.1,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),505.79276500007325,2.7497427726151806,1
+Norway,mid,0.1,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,30.98414263,74.55023130972464,1
+Norway,mid,0.1,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),505.79276500007325,4.566840729719939,1
+Norway,mid,0.1,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,30.98414263,64.54914773286401,1
+Norway,mid,0.1,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),505.79276500007325,3.9541886290123394,1
+Norway,mid,0.1,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,30.98414263,91.51132674088133,1
+Norway,mid,0.1,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),505.79276500007325,5.605853219350794,1
+Norway,mid,0.1,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,30.98414263,44.88747733343364,1
+Norway,mid,0.1,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),505.79276500007325,2.7497427726151806,1
+Norway,mid,0.1,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,30.98414263,74.55023130972464,1
+Norway,mid,0.1,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),505.79276500007325,4.566840729719939,1
+Norway,mid,0.1,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,30.98414263,64.54914773286401,1
+Norway,mid,0.1,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),505.79276500007325,3.9541886290123394,1
+Norway,mid,0.1,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.3585021723,7909.017626892634,1
+Norway,mid,0.1,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),5.852277636063466,484.49512759398607,1
+Norway,mid,0.1,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.3585021723,3879.474400607419,1
+Norway,mid,0.1,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),5.852277636063466,237.65106279809402,1
+Norway,mid,0.1,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.3585021723,6443.126927741632,1
+Norway,mid,0.1,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),5.852277636063466,394.69675631345086,1
+Norway,mid,0.1,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.3585021723,5578.766753821425,1
+Norway,mid,0.1,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),5.852277636063466,341.74728616349444,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,340.6085146,8.324512977398129,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),5560.1771667322655,0.5099477795356607,2
+Norway,mature (UK open-banking order),0.3,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,340.6085146,4.083280189379035,1
+Norway,mature (UK open-banking order),0.3,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),5560.1771667322655,0.25013591443119026,4
+Norway,mature (UK open-banking order),0.3,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,340.6085146,6.781612616797455,1
+Norway,mature (UK open-banking order),0.3,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),5560.1771667322655,0.41543190634652405,3
+Norway,mature (UK open-banking order),0.3,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,340.6085146,5.871843815615525,1
+Norway,mature (UK open-banking order),0.3,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),5560.1771667322655,0.35970076852342575,3
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,92.6997239,30.586930367329824,1
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),1513.2530929136242,1.873711683311817,1
+Norway,mature (UK open-banking order),0.3,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,92.6997239,15.003280932102108,1
+Norway,mature (UK open-banking order),0.3,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),1513.2530929136242,0.9190795687204891,2
+Norway,mature (UK open-banking order),0.3,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,92.6997239,24.91781963117584,1
+Norway,mature (UK open-banking order),0.3,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),1513.2530929136242,1.5264300537807305,1
+Norway,mature (UK open-banking order),0.3,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,92.6997239,21.575037290914736,1
+Norway,mature (UK open-banking order),0.3,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),1513.2530929136242,1.3216559803285723,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,92.6997239,30.586930367329824,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),1513.2530929136242,1.873711683311817,1
+Norway,mature (UK open-banking order),0.3,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,92.6997239,15.003280932102108,1
+Norway,mature (UK open-banking order),0.3,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),1513.2530929136242,0.9190795687204891,2
+Norway,mature (UK open-banking order),0.3,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,92.6997239,24.91781963117584,1
+Norway,mature (UK open-banking order),0.3,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),1513.2530929136242,1.5264300537807305,1
+Norway,mature (UK open-banking order),0.3,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,92.6997239,21.575037290914736,1
+Norway,mature (UK open-banking order),0.3,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),1513.2530929136242,1.3216559803285723,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,0.8207319511,3454.7211135131356,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),13.397830232966943,211.6312828791608,1
+Norway,mature (UK open-banking order),0.3,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,0.8207319511,1694.584934991207,1
+Norway,mature (UK open-banking order),0.3,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),13.397830232966943,103.80785364616521,1
+Norway,mature (UK open-banking order),0.3,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,0.8207319511,2814.408525102685,1
+Norway,mature (UK open-banking order),0.3,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),13.397830232966943,172.40664792992226,1
+Norway,mature (UK open-banking order),0.3,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,0.8207319511,2436.8492018855436,1
+Norway,mature (UK open-banking order),0.3,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),13.397830232966943,149.27790285614785,1
+Norway,high,1.0,request,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,1135.070117,2.4979954608390065,1
+Norway,high,1.0,request,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),18529.16376619412,0.15302363537706426,7
+Norway,high,1.0,request,"Trillian, critical tier (acceptance)",1390.8,mean p95,1135.070117,1.2252987539447309,1
+Norway,high,1.0,request,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),18529.16376619412,0.0750600522262894,14
+Norway,high,1.0,request,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,1135.070117,2.035006441809092,1
+Norway,high,1.0,request,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),18529.16376619412,0.12466158911144683,9
+Norway,high,1.0,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,1135.070117,1.762005685856674,1
+Norway,high,1.0,request,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),18529.16376619412,0.1079379525831024,10
+Norway,high,1.0,session,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,308.7049608,9.184821625969803,1
+Norway,high,1.0,session,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),5039.375707659245,0.5626490590273976,2
+Norway,high,1.0,session,"Trillian, critical tier (acceptance)",1390.8,mean p95,308.7049608,4.505272595541652,1
+Norway,high,1.0,session,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),5039.375707659245,0.2759865667261425,4
+Norway,high,1.0,session,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,308.7049608,7.4824680303615,1
+Norway,high,1.0,session,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),5039.375707659245,0.45836530832366157,3
+Norway,high,1.0,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,308.7049608,6.4786778768214734,1
+Norway,high,1.0,session,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),5039.375707659245,0.3968745566956321,3
+Norway,high,1.0,token,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,308.7049608,9.184821625969803,1
+Norway,high,1.0,token,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),5039.375707659245,0.5626490590273976,2
+Norway,high,1.0,token,"Trillian, critical tier (acceptance)",1390.8,mean p95,308.7049608,4.505272595541652,1
+Norway,high,1.0,token,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),5039.375707659245,0.2759865667261425,4
+Norway,high,1.0,token,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,308.7049608,7.4824680303615,1
+Norway,high,1.0,token,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),5039.375707659245,0.45836530832366157,3
+Norway,high,1.0,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,308.7049608,6.4786778768214734,1
+Norway,high,1.0,token,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),5039.375707659245,0.3968745566956321,3
+Norway,high,1.0,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,mean p95,2.438760281,1162.6398962170076,1
+Norway,high,1.0,consent,"PostgreSQL 1 event/tx, critical tier",2835.4,peak 1 s (p95 mean x PAR),39.81092265257706,71.22166006409945,1
+Norway,high,1.0,consent,"Trillian, critical tier (acceptance)",1390.8,mean p95,2.438760281,570.2897537062192,1
+Norway,high,1.0,consent,"Trillian, critical tier (acceptance)",1390.8,peak 1 s (p95 mean x PAR),39.81092265257706,34.93513607150649,1
+Norway,high,1.0,consent,"Trillian, audit tier (acceptance + integration)",2309.875,mean p95,2.438760281,947.1513120809269,1
+Norway,high,1.0,consent,"Trillian, audit tier (acceptance + integration)",2309.875,peak 1 s (p95 mean x PAR),39.81092265257706,58.021137067278595,1
+Norway,high,1.0,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,mean p95,2.438760281,820.0888031438298,1
+Norway,high,1.0,consent,"Fabric, audit tier (lower bound, not saturated)",2000.0,peak 1 s (p95 mean x PAR),39.81092265257706,50.23746918537029,1

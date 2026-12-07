@@ -1,0 +1,13 @@
+case,adoption,uncertainty_p95_over_p5_session,granularity_range_request_over_consent,granularity_range_session_over_consent,adoption_range_session
+Australia (NECF regions),high,2.829423185,392.6497819,83.64450606,512.374287
+Australia (NECF regions),low (current energy CDR order),2.280457374,6.183183051,2.137289478,512.374287
+Australia (NECF regions),mature (UK open-banking order),2.822704266,333.189157,71.10266134,512.374287
+Australia (NECF regions),mid,2.802901377,234.0302431,50.19107411,512.374287
+California,high,2.823342819,414.6031878,88.23824984,743.7263307
+California,low (current energy CDR order),2.338441733,15.10292797,4.030262128,743.7263307
+California,mature (UK open-banking order),2.820056911,387.6895435,82.56245761,743.7263307
+California,mid,2.812720854,328.5700667,70.09483816,743.7263307
+Norway,high,2.822910215,401.3691028,85.55166694,591.281114
+Norway,low (current energy CDR order),1.843308968,7.66579209,2.40846211,591.281114
+Norway,mature (UK open-banking order),2.817827341,352.7334178,75.28005481,591.281114
+Norway,mid,2.803638953,262.155434,56.15212419,591.281114

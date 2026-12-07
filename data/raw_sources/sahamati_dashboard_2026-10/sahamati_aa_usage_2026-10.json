@@ -1,0 +1,73 @@
+{
+  "source": "Sahamati Ecosystem Dashboard (AA Usage Metrics)",
+  "url": "https://sahamati.org.in/aa-dashboard/",
+  "method": "parsed from archived HTML (aa-dashboard.html in the same folder)",
+  "as_on": "2026-10-31",
+  "units": "millions",
+  "definitions": {
+    "data_delivered_monthly_m": "Monthly count of successful data pulls of accounts linked in the ecosystem (page text)",
+    "consents_fulfilled_new_monthly_m": "Monthly count of consent requests against which data was successfully delivered; does not imply total data fetch requests (page text)"
+  },
+  "caveats": [
+    "Only Apr-26 to Oct-26 are shown on the page; earlier months are not published there.",
+    "Cumulative data fetches are not published; the v4 figure of 6.0 B cumulative fetches is not supported by this page."
+  ],
+  "rows": [
+    {
+      "month": "Apr-26",
+      "accounts_linked_monthly_m": 9.86,
+      "consents_fulfilled_new_monthly_m": 19.62,
+      "data_delivered_monthly_m": 290.73,
+      "accounts_linked_cumulative_m": 294.42,
+      "consents_fulfilled_cumulative_m": 450.69
+    },
+    {
+      "month": "May-26",
+      "accounts_linked_monthly_m": 10.4,
+      "consents_fulfilled_new_monthly_m": 23.5,
+      "data_delivered_monthly_m": 302.53,
+      "accounts_linked_cumulative_m": 304.82,
+      "consents_fulfilled_cumulative_m": 474.19
+    },
+    {
+      "month": "Jun-26",
+      "accounts_linked_monthly_m": 9.68,
+      "consents_fulfilled_new_monthly_m": 19.3,
+      "data_delivered_monthly_m": 295.2,
+      "accounts_linked_cumulative_m": 314.5,
+      "consents_fulfilled_cumulative_m": 493.5
+    },
+    {
+      "month": "Jul-26",
+      "accounts_linked_monthly_m": 11.68,
+      "consents_fulfilled_new_monthly_m": 44.84,
+      "data_delivered_monthly_m": 343.78,
+      "accounts_linked_cumulative_m": 326.3,
+      "consents_fulfilled_cumulative_m": 538.32
+    },
+    {
+      "month": "Aug-26",
+      "accounts_linked_monthly_m": 11.72,
+      "consents_fulfilled_new_monthly_m": 27.94,
+      "data_delivered_monthly_m": 352.48,
+      "accounts_linked_cumulative_m": 338.04,
+      "consents_fulfilled_cumulative_m": 566.26
+    },
+    {
+      "month": "Sep-26",
+      "accounts_linked_monthly_m": 14.16,
+      "consents_fulfilled_new_monthly_m": 28.85,
+      "data_delivered_monthly_m": 379.64,
+      "accounts_linked_cumulative_m": 352.19,
+      "consents_fulfilled_cumulative_m": 595.11
+    },
+    {
+      "month": "Oct-26",
+      "accounts_linked_monthly_m": 20.38,
+      "consents_fulfilled_new_monthly_m": 32.5,
+      "data_delivered_monthly_m": 406.6,
+      "accounts_linked_cumulative_m": 372.57,
+      "consents_fulfilled_cumulative_m": 627.6
+    }
+  ]
+}

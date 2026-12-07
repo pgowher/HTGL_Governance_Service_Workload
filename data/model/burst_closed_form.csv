@@ -1,0 +1,361 @@
+case,granularity,mechanism,scenario,window_s,mean_events_per_s,PAR,expected_peak_events_per_s,p999_peak_events_per_s
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=1s,1,529.1365496,234.4999511,124082.495,125172
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=1s,60,529.1365496,4.636261752,2453.215546,2473
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=1s,900,529.1365496,1,529.1365496,531.5077778
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=10s,1,529.1365496,24.11623542,12760.7816,13111
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=10s,60,529.1365496,4.636261752,2453.215546,2473
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=10s,900,529.1365496,1,529.1365496,531.5077778
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=60s,1,529.1365496,4.636261752,2453.215546,2608
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=60s,60,529.1365496,4.636261752,2453.215546,2473
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=900s; J=60s,900,529.1365496,1,529.1365496,531.5077778
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=1s,1,529.1365496,935.7790033,495154.8729,497331
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=1s,60,529.1365496,16.32424596,8637.755179,8674.85
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=1s,900,529.1365496,1.779198947,941.4391917,944.6011111
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=10s,1,529.1365496,94.24414064,49868.0194,50560
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=10s,60,529.1365496,16.32424596,8637.755179,8674.85
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=10s,900,529.1365496,1.779198947,941.4391917,944.6011111
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=60s,1,529.1365496,16.32424596,8637.755179,8926
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=60s,60,529.1365496,16.32424596,8637.755179,8674.85
+Australia (NECF regions),request,clock-aligned,f=energy unattended share; P=3600s; J=60s,900,529.1365496,1.779198947,941.4391917,944.6011111
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=1s,1,529.1365496,494.713755,261771.1293,263354
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=1s,60,529.1365496,8.68853456,4597.421198,4624.5
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=1s,900,529.1365496,1,529.1365496,531.5077778
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=10s,1,529.1365496,49.87711256,26391.80324,26895
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=10s,60,529.1365496,8.68853456,4597.421198,4624.5
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=10s,900,529.1365496,1,529.1365496,531.5077778
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=60s,1,529.1365496,8.68853456,4597.421198,4808
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=60s,60,529.1365496,8.68853456,4597.421198,4624.5
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=900s; J=60s,900,529.1365496,1,529.1365496,531.5077778
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=1s,1,529.1365496,1977.502563,1046368.883,1049531
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=1s,60,529.1365496,33.40168136,17674.05042,17727.11667
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=1s,900,529.1365496,2.64754312,1400.911831,1404.768889
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=10s,1,529.1365496,198.1559934,104851.5786,105854
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=10s,60,529.1365496,33.40168136,17674.05042,17727.11667
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=10s,900,529.1365496,2.64754312,1400.911831,1404.768889
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=60s,1,529.1365496,33.40168136,17674.05042,18086
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=60s,60,529.1365496,33.40168136,17674.05042,17727.11667
+Australia (NECF regions),request,clock-aligned,f=banking unattended share; P=3600s; J=60s,900,529.1365496,2.64754312,1400.911831,1404.768889
+Australia (NECF regions),request,mass revocation,q=0.01; w=600s; fan-out=3,1,529.1365496,1.264581988,669.1365496,750
+Australia (NECF regions),request,mass revocation,q=0.01; w=600s; fan-out=3,60,529.1365496,1.264581988,669.1365496,679.4833333
+Australia (NECF regions),request,mass revocation,q=0.01; w=600s; fan-out=3,900,529.1365496,1.176387992,622.4698829,625.0411111
+Australia (NECF regions),request,mass revocation,q=0.01; w=3600s; fan-out=3,1,529.1365496,1.044096998,552.4698829,627
+Australia (NECF regions),request,mass revocation,q=0.01; w=3600s; fan-out=3,60,529.1365496,1.044096998,552.4698829,561.8666667
+Australia (NECF regions),request,mass revocation,q=0.01; w=3600s; fan-out=3,900,529.1365496,1.044096998,552.4698829,554.8922222
+Australia (NECF regions),request,mass revocation,q=0.1; w=600s; fan-out=3,1,529.1365496,3.645819876,1929.13655,2066
+Australia (NECF regions),request,mass revocation,q=0.1; w=600s; fan-out=3,60,529.1365496,3.645819876,1929.13655,1946.683333
+Australia (NECF regions),request,mass revocation,q=0.1; w=600s; fan-out=3,900,529.1365496,2.763879917,1462.469883,1466.411111
+Australia (NECF regions),request,mass revocation,q=0.1; w=3600s; fan-out=3,1,529.1365496,1.440969979,762.4698829,849
+Australia (NECF regions),request,mass revocation,q=0.1; w=3600s; fan-out=3,60,529.1365496,1.440969979,762.4698829,773.5166667
+Australia (NECF regions),request,mass revocation,q=0.1; w=3600s; fan-out=3,900,529.1365496,1.440969979,762.4698829,765.3155556
+Australia (NECF regions),request,synchronised dispatch,participation=0.05; w=60s,1,529.1365496,4.567029786,2416.582383,2570
+Australia (NECF regions),request,synchronised dispatch,participation=0.05; w=60s,60,529.1365496,4.567029786,2416.582383,2436.216667
+Australia (NECF regions),request,synchronised dispatch,participation=0.05; w=60s,900,529.1365496,1.237801986,654.9662718,657.6044444
+Australia (NECF regions),request,synchronised dispatch,participation=0.05; w=300s,1,529.1365496,1.713405957,906.6257162,1001
+Australia (NECF regions),request,synchronised dispatch,participation=0.05; w=300s,60,529.1365496,1.713405957,906.6257162,918.6666667
+Australia (NECF regions),request,synchronised dispatch,participation=0.05; w=300s,900,529.1365496,1.237801986,654.9662718,657.6044444
+Australia (NECF regions),request,synchronised dispatch,participation=0.2; w=60s,1,529.1365496,15.26811915,8078.919883,8358
+Australia (NECF regions),request,synchronised dispatch,participation=0.2; w=60s,60,529.1365496,15.26811915,8078.919883,8114.8
+Australia (NECF regions),request,synchronised dispatch,participation=0.2; w=60s,900,529.1365496,1.951207943,1032.455438,1035.766667
+Australia (NECF regions),request,synchronised dispatch,participation=0.2; w=300s,1,529.1365496,3.853623829,2039.093216,2180
+Australia (NECF regions),request,synchronised dispatch,participation=0.2; w=300s,60,529.1365496,3.853623829,2039.093216,2057.133333
+Australia (NECF regions),request,synchronised dispatch,participation=0.2; w=300s,900,529.1365496,1.951207943,1032.455438,1035.766667
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=1s,1,112.9311508,234.4999511,26482.34934,26987
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=1s,60,112.9311508,4.636261752,523.578375,532.7333333
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=1s,900,112.9311508,1,112.9311508,114.0277778
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=10s,1,112.9311508,24.11623542,2723.474219,2886
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=10s,60,112.9311508,4.636261752,523.578375,532.7333333
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=10s,900,112.9311508,1,112.9311508,114.0277778
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=60s,1,112.9311508,4.636261752,523.578375,596
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=60s,60,112.9311508,4.636261752,523.578375,532.7333333
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=900s; J=60s,900,112.9311508,1,112.9311508,114.0277778
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=1s,1,112.9311508,935.7790033,105678.5997,106685
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=1s,60,112.9311508,16.32424596,1843.515881,1860.666667
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=1s,900,112.9311508,1.779198947,200.9269846,202.3888889
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=10s,1,112.9311508,94.24414064,10643.09926,10963
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=10s,60,112.9311508,16.32424596,1843.515881,1860.666667
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=10s,900,112.9311508,1.779198947,200.9269846,202.3888889
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=60s,1,112.9311508,16.32424596,1843.515881,1978
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=60s,60,112.9311508,16.32424596,1843.515881,1860.666667
+Australia (NECF regions),session,clock-aligned,f=energy unattended share; P=3600s; J=60s,900,112.9311508,1.779198947,200.9269846,202.3888889
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=1s,1,112.9311508,494.713755,55868.59366,56600
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=1s,60,112.9311508,8.68853456,981.2062065,993.7333333
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=1s,900,112.9311508,1,112.9311508,114.0277778
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=10s,1,112.9311508,49.87711256,5632.679719,5866
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=10s,60,112.9311508,8.68853456,981.2062065,993.7333333
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=10s,900,112.9311508,1,112.9311508,114.0277778
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=60s,1,112.9311508,8.68853456,981.2062065,1079
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=60s,60,112.9311508,8.68853456,981.2062065,993.7333333
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=900s; J=60s,900,112.9311508,1,112.9311508,114.0277778
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=1s,1,112.9311508,1977.502563,223321.6401,224783
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=1s,60,112.9311508,33.40168136,3772.090314,3796.616667
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=1s,900,112.9311508,2.64754312,298.9900913,300.7733333
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=10s,1,112.9311508,198.1559934,22377.98437,22842
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=10s,60,112.9311508,33.40168136,3772.090314,3796.616667
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=10s,900,112.9311508,2.64754312,298.9900913,300.7733333
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=60s,1,112.9311508,33.40168136,3772.090314,3963
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=60s,60,112.9311508,33.40168136,3772.090314,3796.616667
+Australia (NECF regions),session,clock-aligned,f=banking unattended share; P=3600s; J=60s,900,112.9311508,2.64754312,298.9900913,300.7733333
+Australia (NECF regions),session,mass revocation,q=0.01; w=600s; fan-out=3,1,112.9311508,2.23969338,252.9311508,303
+Australia (NECF regions),session,mass revocation,q=0.01; w=600s; fan-out=3,60,112.9311508,2.23969338,252.9311508,259.3
+Australia (NECF regions),session,mass revocation,q=0.01; w=600s; fan-out=3,900,112.9311508,1.826462253,206.2644841,207.7455556
+Australia (NECF regions),session,mass revocation,q=0.01; w=3600s; fan-out=3,1,112.9311508,1.206615563,136.2644841,174
+Australia (NECF regions),session,mass revocation,q=0.01; w=3600s; fan-out=3,60,112.9311508,1.206615563,136.2644841,140.95
+Australia (NECF regions),session,mass revocation,q=0.01; w=3600s; fan-out=3,900,112.9311508,1.206615563,136.2644841,137.4688889
+Australia (NECF regions),session,mass revocation,q=0.1; w=600s; fan-out=3,1,112.9311508,13.3969338,1512.931151,1635
+Australia (NECF regions),session,mass revocation,q=0.1; w=600s; fan-out=3,60,112.9311508,13.3969338,1512.931151,1528.466667
+Australia (NECF regions),session,mass revocation,q=0.1; w=600s; fan-out=3,900,112.9311508,9.264622532,1046.264484,1049.597778
+Australia (NECF regions),session,mass revocation,q=0.1; w=3600s; fan-out=3,1,112.9311508,3.066155633,346.2644841,405
+Australia (NECF regions),session,mass revocation,q=0.1; w=3600s; fan-out=3,60,112.9311508,3.066155633,346.2644841,353.7166667
+Australia (NECF regions),session,mass revocation,q=0.1; w=3600s; fan-out=3,900,112.9311508,3.066155633,346.2644841,348.1833333
+Australia (NECF regions),session,synchronised dispatch,participation=0.05; w=60s,1,112.9311508,17.7132436,2000.376984,2140
+Australia (NECF regions),session,synchronised dispatch,participation=0.05; w=60s,60,112.9311508,17.7132436,2000.376984,2018.25
+Australia (NECF regions),session,synchronised dispatch,participation=0.05; w=60s,900,112.9311508,2.11421624,238.760873,240.3544444
+Australia (NECF regions),session,synchronised dispatch,participation=0.05; w=300s,1,112.9311508,4.34264872,490.4203175,560
+Australia (NECF regions),session,synchronised dispatch,participation=0.05; w=300s,60,112.9311508,4.34264872,490.4203175,499.2833333
+Australia (NECF regions),session,synchronised dispatch,participation=0.05; w=300s,900,112.9311508,2.11421624,238.760873,240.3544444
+Australia (NECF regions),session,synchronised dispatch,participation=0.2; w=60s,1,112.9311508,67.85297441,7662.714484,7935
+Australia (NECF regions),session,synchronised dispatch,participation=0.2; w=60s,60,112.9311508,67.85297441,7662.714484,7697.666667
+Australia (NECF regions),session,synchronised dispatch,participation=0.2; w=60s,900,112.9311508,5.45686496,616.2500397,618.8088889
+Australia (NECF regions),session,synchronised dispatch,participation=0.2; w=300s,1,112.9311508,14.37059488,1622.887817,1749
+Australia (NECF regions),session,synchronised dispatch,participation=0.2; w=300s,60,112.9311508,14.37059488,1622.887817,1638.983333
+Australia (NECF regions),session,synchronised dispatch,participation=0.2; w=300s,900,112.9311508,5.45686496,616.2500397,618.8088889
+California,request,clock-aligned,f=energy unattended share; P=900s; J=1s,1,1266.14429,234.4999511,296910.774,298596
+California,request,clock-aligned,f=energy unattended share; P=900s; J=1s,60,1266.14429,4.636261752,5870.176343,5900.766667
+California,request,clock-aligned,f=energy unattended share; P=900s; J=1s,900,1266.14429,1,1266.14429,1269.811111
+California,request,clock-aligned,f=energy unattended share; P=900s; J=10s,1,1266.14429,24.11623542,30534.63377,31076
+California,request,clock-aligned,f=energy unattended share; P=900s; J=10s,60,1266.14429,4.636261752,5870.176343,5900.766667
+California,request,clock-aligned,f=energy unattended share; P=900s; J=10s,900,1266.14429,1,1266.14429,1269.811111
+California,request,clock-aligned,f=energy unattended share; P=900s; J=60s,1,1266.14429,4.636261752,5870.176343,6108
+California,request,clock-aligned,f=energy unattended share; P=900s; J=60s,60,1266.14429,4.636261752,5870.176343,5900.766667
+California,request,clock-aligned,f=energy unattended share; P=900s; J=60s,900,1266.14429,1,1266.14429,1269.811111
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=1s,1,1266.14429,935.7790033,1184831.241,1188196
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=1s,60,1266.14429,16.32424596,20668.8508,20726.23333
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=1s,900,1266.14429,1.779198947,2252.722587,2257.613333
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=10s,1,1266.14429,94.24414064,119326.6805,120396
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=10s,60,1266.14429,16.32424596,20668.8508,20726.23333
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=10s,900,1266.14429,1.779198947,2252.722587,2257.613333
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=60s,1,1266.14429,16.32424596,20668.8508,21115
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=60s,60,1266.14429,16.32424596,20668.8508,20726.23333
+California,request,clock-aligned,f=energy unattended share; P=3600s; J=60s,900,1266.14429,1.779198947,2252.722587,2257.613333
+California,request,clock-aligned,f=banking unattended share; P=900s; J=1s,1,1266.14429,494.713755,626378.9959,628826
+California,request,clock-aligned,f=banking unattended share; P=900s; J=1s,60,1266.14429,8.68853456,11000.93842,11042.8
+California,request,clock-aligned,f=banking unattended share; P=900s; J=1s,900,1266.14429,1,1266.14429,1269.811111
+California,request,clock-aligned,f=banking unattended share; P=900s; J=10s,1,1266.14429,49.87711256,63151.62125,63930
+California,request,clock-aligned,f=banking unattended share; P=900s; J=10s,60,1266.14429,8.68853456,11000.93842,11042.8
+California,request,clock-aligned,f=banking unattended share; P=900s; J=10s,900,1266.14429,1,1266.14429,1269.811111
+California,request,clock-aligned,f=banking unattended share; P=900s; J=60s,1,1266.14429,8.68853456,11000.93842,11326
+California,request,clock-aligned,f=banking unattended share; P=900s; J=60s,60,1266.14429,8.68853456,11000.93842,11042.8
+California,request,clock-aligned,f=banking unattended share; P=900s; J=60s,900,1266.14429,1,1266.14429,1269.811111
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=1s,1,1266.14429,1977.502563,2503803.578,2508695
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=1s,60,1266.14429,33.40168136,42291.34812,42373.41667
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=1s,900,1266.14429,2.64754312,3352.171603,3358.136667
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=10s,1,1266.14429,198.1559934,250894.0795,252443
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=10s,60,1266.14429,33.40168136,42291.34812,42373.41667
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=10s,900,1266.14429,2.64754312,3352.171603,3358.136667
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=60s,1,1266.14429,33.40168136,42291.34812,42928
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=60s,60,1266.14429,33.40168136,42291.34812,42373.41667
+California,request,clock-aligned,f=banking unattended share; P=3600s; J=60s,900,1266.14429,2.64754312,3352.171603,3358.136667
+California,request,mass revocation,q=0.01; w=600s; fan-out=3,1,1266.14429,1.264691302,1601.28167,1726
+California,request,mass revocation,q=0.01; w=600s; fan-out=3,60,1266.14429,1.264691302,1601.28167,1617.266667
+California,request,mass revocation,q=0.01; w=600s; fan-out=3,900,1266.14429,1.176460868,1489.56921,1493.546667
+California,request,mass revocation,q=0.01; w=3600s; fan-out=3,1,1266.14429,1.044115217,1322.00052,1436
+California,request,mass revocation,q=0.01; w=3600s; fan-out=3,60,1266.14429,1.044115217,1322.00052,1336.533333
+California,request,mass revocation,q=0.01; w=3600s; fan-out=3,900,1266.14429,1.044115217,1322.00052,1325.747778
+California,request,mass revocation,q=0.1; w=600s; fan-out=3,1,1266.14429,3.646913016,4617.51809,4829
+California,request,mass revocation,q=0.1; w=600s; fan-out=3,60,1266.14429,3.646913016,4617.51809,4644.65
+California,request,mass revocation,q=0.1; w=600s; fan-out=3,900,1266.14429,2.764608677,3500.39349,3506.488889
+California,request,mass revocation,q=0.1; w=3600s; fan-out=3,1,1266.14429,1.441152169,1824.70659,1958
+California,request,mass revocation,q=0.1; w=3600s; fan-out=3,60,1266.14429,1.441152169,1824.70659,1841.766667
+California,request,mass revocation,q=0.1; w=3600s; fan-out=3,900,1266.14429,1.441152169,1824.70659,1829.107778
+California,request,synchronised dispatch,participation=0.05; w=60s,1,1266.14429,2.47520114,3133.96179,3308
+California,request,synchronised dispatch,participation=0.05; w=60s,60,1266.14429,2.47520114,3133.96179,3156.316667
+California,request,synchronised dispatch,participation=0.05; w=60s,900,1266.14429,1.098346743,1390.665456,1394.508889
+California,request,synchronised dispatch,participation=0.05; w=300s,1,1266.14429,1.295040228,1639.70779,1766
+California,request,synchronised dispatch,participation=0.05; w=300s,60,1266.14429,1.295040228,1639.70779,1655.883333
+California,request,synchronised dispatch,participation=0.05; w=300s,900,1266.14429,1.098346743,1390.665456,1394.508889
+California,request,synchronised dispatch,participation=0.2; w=60s,1,1266.14429,6.900804562,8737.41429,9028
+California,request,synchronised dispatch,participation=0.2; w=60s,60,1266.14429,6.900804562,8737.41429,8774.733333
+California,request,synchronised dispatch,participation=0.2; w=60s,900,1266.14429,1.393386971,1764.228956,1768.556667
+California,request,synchronised dispatch,participation=0.2; w=300s,1,1266.14429,2.180160912,2760.39829,2924
+California,request,synchronised dispatch,participation=0.2; w=300s,60,1266.14429,2.180160912,2760.39829,2781.383333
+California,request,synchronised dispatch,participation=0.2; w=300s,900,1266.14429,1.393386971,1764.228956,1768.556667
+California,session,clock-aligned,f=energy unattended share; P=900s; J=1s,1,269.815812,234.4999511,63271.7947,64051
+California,session,clock-aligned,f=energy unattended share; P=900s; J=1s,60,269.815812,4.636261752,1250.936729,1265.066667
+California,session,clock-aligned,f=energy unattended share; P=900s; J=1s,900,269.815812,1,269.815812,271.5088889
+California,session,clock-aligned,f=energy unattended share; P=900s; J=10s,1,269.815812,24.11623542,6506.941642,6758
+California,session,clock-aligned,f=energy unattended share; P=900s; J=10s,60,269.815812,4.636261752,1250.936729,1265.066667
+California,session,clock-aligned,f=energy unattended share; P=900s; J=10s,900,269.815812,1,269.815812,271.5088889
+California,session,clock-aligned,f=energy unattended share; P=900s; J=60s,1,269.815812,4.636261752,1250.936729,1362
+California,session,clock-aligned,f=energy unattended share; P=900s; J=60s,60,269.815812,4.636261752,1250.936729,1265.066667
+California,session,clock-aligned,f=energy unattended share; P=900s; J=60s,900,269.815812,1,269.815812,271.5088889
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=1s,1,269.815812,935.7790033,252487.9716,254042
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=1s,60,269.815812,16.32424596,4404.539677,4431.033333
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=1s,900,269.815812,1.779198947,480.0560085,482.3144444
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=10s,1,269.815812,94.24414064,25428.55933,25923
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=10s,60,269.815812,16.32424596,4404.539677,4431.033333
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=10s,900,269.815812,1.779198947,480.0560085,482.3144444
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=60s,1,269.815812,16.32424596,4404.539677,4611
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=60s,60,269.815812,16.32424596,4404.539677,4431.033333
+California,session,clock-aligned,f=energy unattended share; P=3600s; J=60s,900,269.815812,1.779198947,480.0560085,482.3144444
+California,session,clock-aligned,f=banking unattended share; P=900s; J=1s,1,269.815812,494.713755,133481.5935,134612
+California,session,clock-aligned,f=banking unattended share; P=900s; J=1s,60,269.815812,8.68853456,2344.304007,2363.65
+California,session,clock-aligned,f=banking unattended share; P=900s; J=1s,900,269.815812,1,269.815812,271.5088889
+California,session,clock-aligned,f=banking unattended share; P=900s; J=10s,1,269.815812,49.87711256,13457.63362,13818
+California,session,clock-aligned,f=banking unattended share; P=900s; J=10s,60,269.815812,8.68853456,2344.304007,2363.65
+California,session,clock-aligned,f=banking unattended share; P=900s; J=10s,900,269.815812,1,269.815812,271.5088889
+California,session,clock-aligned,f=banking unattended share; P=900s; J=60s,1,269.815812,8.68853456,2344.304007,2495
+California,session,clock-aligned,f=banking unattended share; P=900s; J=60s,60,269.815812,8.68853456,2344.304007,2363.65
+California,session,clock-aligned,f=banking unattended share; P=900s; J=60s,900,269.815812,1,269.815812,271.5088889
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=1s,1,269.815812,1977.502563,533561.4597,535820
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=1s,60,269.815812,33.40168136,9012.301777,9050.2
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=1s,900,269.815812,2.64754312,714.3489966,717.1033333
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=10s,1,269.815812,198.1559934,53465.62024,54182
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=10s,60,269.815812,33.40168136,9012.301777,9050.2
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=10s,900,269.815812,2.64754312,714.3489966,717.1033333
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=60s,1,269.815812,33.40168136,9012.301777,9307
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=60s,60,269.815812,33.40168136,9012.301777,9050.2
+California,session,clock-aligned,f=banking unattended share; P=3600s; J=60s,900,269.815812,2.64754312,714.3489966,717.1033333
+California,session,mass revocation,q=0.01; w=600s; fan-out=3,1,269.815812,2.242096887,604.953192,682
+California,session,mass revocation,q=0.01; w=600s; fan-out=3,60,269.815812,2.242096887,604.953192,614.7833333
+California,session,mass revocation,q=0.01; w=600s; fan-out=3,900,269.815812,1.828064591,493.240732,495.53
+California,session,mass revocation,q=0.01; w=3600s; fan-out=3,1,269.815812,1.207016148,325.672042,383
+California,session,mass revocation,q=0.01; w=3600s; fan-out=3,60,269.815812,1.207016148,325.672042,332.9
+California,session,mass revocation,q=0.01; w=3600s; fan-out=3,900,269.815812,1.207016148,325.672042,327.5322222
+California,session,mass revocation,q=0.1; w=600s; fan-out=3,1,269.815812,13.42096887,3621.189612,3809
+California,session,mass revocation,q=0.1; w=600s; fan-out=3,60,269.815812,13.42096887,3621.189612,3645.216667
+California,session,mass revocation,q=0.1; w=600s; fan-out=3,900,269.815812,9.280645911,2504.065012,2509.221111
+California,session,mass revocation,q=0.1; w=3600s; fan-out=3,1,269.815812,3.070161478,828.378112,919
+California,session,mass revocation,q=0.1; w=3600s; fan-out=3,60,269.815812,3.070161478,828.378112,839.8833333
+California,session,mass revocation,q=0.1; w=3600s; fan-out=3,900,269.815812,3.070161478,828.378112,831.3444444
+California,session,synchronised dispatch,participation=0.05; w=60s,1,269.815812,7.922565014,2137.633312,2282
+California,session,synchronised dispatch,participation=0.05; w=60s,60,269.815812,7.922565014,2137.633312,2156.1
+California,session,synchronised dispatch,participation=0.05; w=60s,900,269.815812,1.461504334,394.3369786,396.3844444
+California,session,synchronised dispatch,participation=0.05; w=300s,1,269.815812,2.384513003,643.379312,723
+California,session,synchronised dispatch,participation=0.05; w=300s,60,269.815812,2.384513003,643.379312,653.5166667
+California,session,synchronised dispatch,participation=0.05; w=300s,900,269.815812,1.461504334,394.3369786,396.3844444
+California,session,synchronised dispatch,participation=0.2; w=60s,1,269.815812,28.69026006,7741.085812,8014
+California,session,synchronised dispatch,participation=0.2; w=60s,60,269.815812,28.69026006,7741.085812,7776.216667
+California,session,synchronised dispatch,participation=0.2; w=60s,900,269.815812,2.846017337,767.9004786,770.7566667
+California,session,synchronised dispatch,participation=0.2; w=300s,1,269.815812,6.538052011,1764.069812,1895
+California,session,synchronised dispatch,participation=0.2; w=300s,60,269.815812,6.538052011,1764.069812,1780.85
+California,session,synchronised dispatch,participation=0.2; w=300s,900,269.815812,2.846017337,767.9004786,770.7566667
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=1s,1,256.4639033,234.4999511,60140.77278,60900
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=1s,60,256.4639033,4.636261752,1189.033786,1202.816667
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=1s,900,256.4639033,1,256.4639033,258.1155556
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=10s,1,256.4639033,24.11623542,6184.94387,6429
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=10s,60,256.4639033,4.636261752,1189.033786,1202.816667
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=10s,900,256.4639033,1,256.4639033,258.1155556
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=60s,1,256.4639033,4.636261752,1189.033786,1297
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=60s,60,256.4639033,4.636261752,1189.033786,1202.816667
+Norway,request,clock-aligned,f=energy unattended share; P=900s; J=60s,900,256.4639033,1,256.4639033,258.1155556
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=1s,1,256.4639033,935.7790033,239993.5358,241509
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=1s,60,256.4639033,16.32424596,4186.579837,4212.416667
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=1s,900,256.4639033,1.779198947,456.3003067,458.5022222
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=10s,1,256.4639033,94.24414064,24170.22018,24652
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=10s,60,256.4639033,16.32424596,4186.579837,4212.416667
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=10s,900,256.4639033,1.779198947,456.3003067,458.5022222
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=60s,1,256.4639033,16.32424596,4186.579837,4388
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=60s,60,256.4639033,16.32424596,4186.579837,4212.416667
+Norway,request,clock-aligned,f=energy unattended share; P=3600s; J=60s,900,256.4639033,1.779198947,456.3003067,458.5022222
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=1s,1,256.4639033,494.713755,126876.2206,127978
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=1s,60,256.4639033,8.68853456,2228.295487,2247.15
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=1s,900,256.4639033,1,256.4639033,258.1155556
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=10s,1,256.4639033,49.87711256,12791.67897,13143
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=10s,60,256.4639033,8.68853456,2228.295487,2247.15
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=10s,900,256.4639033,1,256.4639033,258.1155556
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=60s,1,256.4639033,8.68853456,2228.295487,2376
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=60s,60,256.4639033,8.68853456,2228.295487,2247.15
+Norway,request,clock-aligned,f=banking unattended share; P=900s; J=60s,900,256.4639033,1,256.4639033,258.1155556
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=1s,1,256.4639033,1977.502563,507158.0261,509360
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=1s,60,256.4639033,33.40168136,8566.325579,8603.266667
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=1s,900,256.4639033,2.64754312,678.9992428,681.6844444
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=10s,1,256.4639033,198.1559934,50819.85953,51518
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=10s,60,256.4639033,33.40168136,8566.325579,8603.266667
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=10s,900,256.4639033,2.64754312,678.9992428,681.6844444
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=60s,1,256.4639033,33.40168136,8566.325579,8854
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=60s,60,256.4639033,33.40168136,8566.325579,8603.266667
+Norway,request,clock-aligned,f=banking unattended share; P=3600s; J=60s,900,256.4639033,2.64754312,678.9992428,681.6844444
+Norway,request,mass revocation,q=0.01; w=600s; fan-out=3,1,256.4639033,1.264621957,324.3298833,381
+Norway,request,mass revocation,q=0.01; w=600s; fan-out=3,60,256.4639033,1.264621957,324.3298833,331.5333333
+Norway,request,mass revocation,q=0.01; w=600s; fan-out=3,900,256.4639033,1.176414638,301.70789,303.4988889
+Norway,request,mass revocation,q=0.01; w=3600s; fan-out=3,1,256.4639033,1.04410366,267.7749,320
+Norway,request,mass revocation,q=0.01; w=3600s; fan-out=3,60,256.4639033,1.04410366,267.7749,274.3333333
+Norway,request,mass revocation,q=0.01; w=3600s; fan-out=3,900,256.4639033,1.04410366,267.7749,269.4622222
+Norway,request,mass revocation,q=0.1; w=600s; fan-out=3,1,256.4639033,3.64621957,935.1237033,1031
+Norway,request,mass revocation,q=0.1; w=600s; fan-out=3,60,256.4639033,3.64621957,935.1237033,947.35
+Norway,request,mass revocation,q=0.1; w=600s; fan-out=3,900,256.4639033,2.76414638,708.90377,711.6477778
+Norway,request,mass revocation,q=0.1; w=3600s; fan-out=3,1,256.4639033,1.441036595,369.57387,430
+Norway,request,mass revocation,q=0.1; w=3600s; fan-out=3,60,256.4639033,1.441036595,369.57387,377.2666667
+Norway,request,mass revocation,q=0.1; w=3600s; fan-out=3,900,256.4639033,1.441036595,369.57387,371.5555556
+Norway,request,synchronised dispatch,participation=0.05; w=60s,1,256.4639033,1.121407599,287.60057,341
+Norway,request,synchronised dispatch,participation=0.05; w=60s,60,256.4639033,1.121407599,287.60057,294.3833333
+Norway,request,synchronised dispatch,participation=0.05; w=60s,900,256.4639033,1.00809384,258.5396811,260.1977778
+Norway,request,synchronised dispatch,participation=0.05; w=300s,1,256.4639033,1.02428152,262.6912367,314
+Norway,request,synchronised dispatch,participation=0.05; w=300s,60,256.4639033,1.02428152,262.6912367,269.1833333
+Norway,request,synchronised dispatch,participation=0.05; w=300s,900,256.4639033,1.00809384,258.5396811,260.1977778
+Norway,request,synchronised dispatch,participation=0.2; w=60s,1,256.4639033,1.485630395,381.01057,443
+Norway,request,synchronised dispatch,participation=0.2; w=60s,60,256.4639033,1.485630395,381.01057,388.8166667
+Norway,request,synchronised dispatch,participation=0.2; w=60s,900,256.4639033,1.03237536,264.7670144,266.4444444
+Norway,request,synchronised dispatch,participation=0.2; w=300s,1,256.4639033,1.097126079,281.3732367,335
+Norway,request,synchronised dispatch,participation=0.2; w=300s,60,256.4639033,1.097126079,281.3732367,288.0833333
+Norway,request,synchronised dispatch,participation=0.2; w=300s,900,256.4639033,1.03237536,264.7670144,266.4444444
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=1s,1,54.70542284,234.4999511,12828.41898,13180
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=1s,60,54.70542284,4.636261752,253.6286595,260
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=1s,900,54.70542284,1,54.70542284,55.46888889
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=10s,1,54.70542284,24.11623542,1319.288856,1433
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=10s,60,54.70542284,4.636261752,253.6286595,260
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=10s,900,54.70542284,1,54.70542284,55.46888889
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=60s,1,54.70542284,4.636261752,253.6286595,304
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=60s,60,54.70542284,4.636261752,253.6286595,260
+Norway,session,clock-aligned,f=energy unattended share; P=900s; J=60s,900,54.70542284,1,54.70542284,55.46888889
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=1s,1,54.70542284,935.7790033,51192.18606,51893
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=1s,60,54.70542284,16.32424596,893.0247775,904.9666667
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=1s,900,54.70542284,1.779198947,97.3318307,98.35
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=10s,1,54.70542284,94.24414064,5155.665564,5379
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=10s,60,54.70542284,16.32424596,893.0247775,904.9666667
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=10s,900,54.70542284,1.779198947,97.3318307,98.35
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=60s,1,54.70542284,16.32424596,893.0247775,987
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=60s,60,54.70542284,16.32424596,893.0247775,904.9666667
+Norway,session,clock-aligned,f=energy unattended share; P=3600s; J=60s,900,54.70542284,1.779198947,97.3318307,98.35
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=1s,1,54.70542284,494.713755,27063.52515,27573
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=1s,60,54.70542284,8.68853456,475.3099569,484.0333333
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=1s,900,54.70542284,1,54.70542284,55.46888889
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=10s,1,54.70542284,49.87711256,2728.548533,2891
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=10s,60,54.70542284,8.68853456,475.3099569,484.0333333
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=10s,900,54.70542284,1,54.70542284,55.46888889
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=60s,1,54.70542284,8.68853456,475.3099569,544
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=60s,60,54.70542284,8.68853456,475.3099569,484.0333333
+Norway,session,clock-aligned,f=banking unattended share; P=900s; J=60s,900,54.70542284,1,54.70542284,55.46888889
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=1s,1,54.70542284,1977.502563,108180.1139,109198
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=1s,60,54.70542284,33.40168136,1827.253102,1844.333333
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=1s,900,54.70542284,2.64754312,144.8349659,146.0766667
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=10s,1,54.70542284,198.1559934,10840.2074,11163
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=10s,60,54.70542284,33.40168136,1827.253102,1844.333333
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=10s,900,54.70542284,2.64754312,144.8349659,146.0766667
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=60s,1,54.70542284,33.40168136,1827.253102,1961
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=60s,60,54.70542284,33.40168136,1827.253102,1844.333333
+Norway,session,clock-aligned,f=banking unattended share; P=3600s; J=60s,900,54.70542284,2.64754312,144.8349659,146.0766667
+Norway,session,mass revocation,q=0.01; w=600s; fan-out=3,1,54.70542284,2.240571345,122.5714028,158
+Norway,session,mass revocation,q=0.01; w=600s; fan-out=3,60,54.70542284,2.240571345,122.5714028,127.0166667
+Norway,session,mass revocation,q=0.01; w=600s; fan-out=3,900,54.70542284,1.827047563,99.94940951,100.9811111
+Norway,session,mass revocation,q=0.01; w=3600s; fan-out=3,1,54.70542284,1.206761891,66.01641951,92
+Norway,session,mass revocation,q=0.01; w=3600s; fan-out=3,60,54.70542284,1.206761891,66.01641951,69.28333333
+Norway,session,mass revocation,q=0.01; w=3600s; fan-out=3,900,54.70542284,1.206761891,66.01641951,66.85444444
+Norway,session,mass revocation,q=0.1; w=600s; fan-out=3,1,54.70542284,13.40571345,733.3652228,818
+Norway,session,mass revocation,q=0.1; w=600s; fan-out=3,60,54.70542284,13.40571345,733.3652228,744.2
+Norway,session,mass revocation,q=0.1; w=600s; fan-out=3,900,54.70542284,9.270475635,507.1452895,509.4666667
+Norway,session,mass revocation,q=0.1; w=3600s; fan-out=3,1,54.70542284,3.067618909,167.8153895,209
+Norway,session,mass revocation,q=0.1; w=3600s; fan-out=3,60,54.70542284,3.067618909,167.8153895,173
+Norway,session,mass revocation,q=0.1; w=3600s; fan-out=3,900,54.70542284,3.067618909,167.8153895,169.1511111
+Norway,session,synchronised dispatch,participation=0.05; w=60s,1,54.70542284,1.569169655,85.84208949,116
+Norway,session,synchronised dispatch,participation=0.05; w=60s,60,54.70542284,1.569169655,85.84208949,89.56666667
+Norway,session,synchronised dispatch,participation=0.05; w=60s,900,54.70542284,1.037944644,56.78120062,57.55888889
+Norway,session,synchronised dispatch,participation=0.05; w=300s,1,54.70542284,1.113833931,60.93275617,86
+Norway,session,synchronised dispatch,participation=0.05; w=300s,60,54.70542284,1.113833931,60.93275617,64.06666667
+Norway,session,synchronised dispatch,participation=0.05; w=300s,900,54.70542284,1.037944644,56.78120062,57.55888889
+Norway,session,synchronised dispatch,participation=0.2; w=60s,1,54.70542284,3.276678621,179.2520895,222
+Norway,session,synchronised dispatch,participation=0.2; w=60s,60,54.70542284,3.276678621,179.2520895,184.6166667
+Norway,session,synchronised dispatch,participation=0.2; w=60s,900,54.70542284,1.151778575,63.00853395,63.82777778
+Norway,session,synchronised dispatch,participation=0.2; w=300s,1,54.70542284,1.455335724,79.61475616,109
+Norway,session,synchronised dispatch,participation=0.2; w=300s,60,54.70542284,1.455335724,79.61475616,83.2
+Norway,session,synchronised dispatch,participation=0.2; w=300s,900,54.70542284,1.151778575,63.00853395,63.82777778

@@ -1,0 +1,476 @@
+{
+  "plan_sha256": "1d0626860e307371f10b460b2b24b75e6dfce99375198187be857b48c48b396d",
+  "results": [
+    {
+      "id": "V1",
+      "name": "Temporal back-test, CDR banking API invocations",
+      "pass_if": {
+        "MAPE_max": 0.15,
+        "coverage_min": 0.8
+      },
+      "result": "PASS",
+      "fit_rate_per_consent_day": 13.992818075621495,
+      "fit_log_sd": 0.08205101927589165,
+      "n_fit": 5,
+      "n_holdout": 6,
+      "MAPE": 0.0809182404209925,
+      "coverage": 1.0,
+      "inside": 6,
+      "signed_bias": 0.022571686790837903,
+      "periods": [
+        {
+          "end": "2025-09-30",
+          "observed": 717014517.0,
+          "predicted": 817683785.3399308,
+          "rel_error": 0.14040059992248488
+        },
+        {
+          "end": "2025-12-31",
+          "observed": 1106253250.0,
+          "predicted": 1014253410.4275455,
+          "rel_error": -0.08316345246665213
+        },
+        {
+          "end": "2026-03-31",
+          "observed": 1179342526.0,
+          "predicted": 1243733863.7726605,
+          "rel_error": 0.05459935205682598
+        },
+        {
+          "end": "2026-06-30",
+          "observed": 1477203291.0,
+          "predicted": 1556077742.8101668,
+          "rel_error": 0.0533944463099405
+        },
+        {
+          "end": "2026-09-30",
+          "observed": 1988663076.0,
+          "predicted": 1805952252.7446856,
+          "rel_error": -0.09187620842381161
+        },
+        {
+          "end": "2026-11-29",
+          "observed": 1276219250.0,
+          "predicted": 1355441049.1776006,
+          "rel_error": 0.06207538334623974
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "name": "Temporal back-test, CDR banking sessions (per-session decision count)",
+      "pass_if": {
+        "MAPE_max": 0.2,
+        "coverage_min": 0.8
+      },
+      "result": "FAIL",
+      "fit_rate_per_consent_day": 1.4097014257204428,
+      "fit_log_sd": 0.11057778138291954,
+      "n_fit": 5,
+      "n_holdout": 6,
+      "MAPE": 0.31176168217299155,
+      "coverage": 0.16666666666666666,
+      "inside": 1,
+      "signed_bias": -0.27142827768391525,
+      "periods": [
+        {
+          "end": "2025-09-30",
+          "observed": 73485498.0,
+          "predicted": 82377258.94474562,
+          "rel_error": 0.12100021346722878
+        },
+        {
+          "end": "2025-12-31",
+          "observed": 150309149.0,
+          "predicted": 102180595.14491527,
+          "rel_error": -0.32019710160879644
+        },
+        {
+          "end": "2026-03-31",
+          "observed": 184962333.0,
+          "predicted": 125299520.90435089,
+          "rel_error": -0.32256736346231696
+        },
+        {
+          "end": "2026-06-30",
+          "observed": 252046069.0,
+          "predicted": 156766492.6904948,
+          "rel_error": -0.3780244488141776
+        },
+        {
+          "end": "2026-09-30",
+          "observed": 316036485.0,
+          "predicted": 181940010.34806952,
+          "rel_error": -0.4243069424466307
+        },
+        {
+          "end": "2026-11-29",
+          "observed": 196331159.0,
+          "predicted": 136553421.1321338,
+          "rel_error": -0.30447402323879824
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "name": "Temporal back-test, CDR energy API invocations",
+      "pass_if": {
+        "MAPE_max": 0.2,
+        "coverage_min": 0.8
+      },
+      "result": "FAIL",
+      "fit_rate_per_consent_day": 26.0447905859297,
+      "fit_log_sd": 0.08751397101514603,
+      "n_fit": 5,
+      "n_holdout": 6,
+      "MAPE": 0.20216391158969207,
+      "coverage": 0.6666666666666666,
+      "inside": 4,
+      "signed_bias": 0.17748718971990365,
+      "periods": [
+        {
+          "end": "2025-09-30",
+          "observed": 16622584.0,
+          "predicted": 17825940.199890207,
+          "rel_error": 0.07239284818113756
+        },
+        {
+          "end": "2025-12-31",
+          "observed": 14821165.0,
+          "predicted": 16557194.271287229,
+          "rel_error": 0.11713176874336328
+        },
+        {
+          "end": "2026-03-31",
+          "observed": 14791466.0,
+          "predicted": 15744857.252912082,
+          "rel_error": 0.06445549433112863
+        },
+        {
+          "end": "2026-06-30",
+          "observed": 15321530.0,
+          "predicted": 14187274.596711142,
+          "rel_error": -0.07403016560936526
+        },
+        {
+          "end": "2026-09-30",
+          "observed": 9864884.0,
+          "predicted": 14337188.411323754,
+          "rel_error": 0.45335600614500415
+        },
+        {
+          "end": "2026-11-29",
+          "observed": 6996861.0,
+          "predicted": 10016826.459348563,
+          "rel_error": 0.4316171865281535
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "name": "Cross-sector transfer, banking -> energy",
+      "pass_if": {
+        "MAPE_max": 0.5
+      },
+      "result": "PASS",
+      "fit_rate_per_consent_day": 13.992818075621495,
+      "fit_log_sd": 0.08205101927589165,
+      "n_fit": 5,
+      "n_holdout": 6,
+      "MAPE": 0.3673835088915429,
+      "coverage": 0.0,
+      "inside": 0,
+      "signed_bias": -0.3673835088915429,
+      "periods": [
+        {
+          "end": "2025-09-30",
+          "observed": 16622584.0,
+          "predicted": 9577160.446769921,
+          "rel_error": -0.42384647015350196
+        },
+        {
+          "end": "2025-12-31",
+          "observed": 14821165.0,
+          "predicted": 8895514.307034096,
+          "rel_error": -0.399810048195665
+        },
+        {
+          "end": "2026-03-31",
+          "observed": 14791466.0,
+          "predicted": 8459078.311255462,
+          "rel_error": -0.42811089101949307
+        },
+        {
+          "end": "2026-06-30",
+          "observed": 15321530.0,
+          "predicted": 7622251.819060994,
+          "rel_error": -0.5025136641666339
+        },
+        {
+          "end": "2026-09-30",
+          "observed": 9864884.0,
+          "predicted": 7702794.479904272,
+          "rel_error": -0.21917029334513494
+        },
+        {
+          "end": "2026-11-29",
+          "observed": 6996861.0,
+          "predicted": 5381637.8318840265,
+          "rel_error": -0.23084968646882842
+        }
+      ]
+    },
+    {
+      "id": "V5",
+      "name": "Constant per-consent intensity (scaling exponent)",
+      "pass_if": {
+        "ci95_contains": 1.0
+      },
+      "result": "PASS",
+      "exponent_b": 1.0044524869120286,
+      "ci95": [
+        0.9094569623480819,
+        1.0994480114759753
+      ],
+      "n": 11,
+      "r2": 0.9845130487384727
+    },
+    {
+      "id": "V6",
+      "name": "Little's law consistency of CDR consent stocks and flows",
+      "pass_if": {
+        "ratio_range": [
+          0.667,
+          1.5
+        ],
+        "share_of_quarters_min": 0.75
+      },
+      "result": "PASS",
+      "share_within": 0.7727272727272727,
+      "n": 22,
+      "by_sector": {
+        "banking": 0.9090909090909091,
+        "energy": 0.6363636363636364
+      },
+      "ratios": [
+        {
+          "sector": "banking",
+          "end": "2024-06-30",
+          "ratio": 0.853049993781868
+        },
+        {
+          "sector": "banking",
+          "end": "2024-09-30",
+          "ratio": 0.9905604936457799
+        },
+        {
+          "sector": "banking",
+          "end": "2024-12-31",
+          "ratio": 0.7238933132087463
+        },
+        {
+          "sector": "banking",
+          "end": "2025-03-31",
+          "ratio": 0.6528053938173174
+        },
+        {
+          "sector": "banking",
+          "end": "2025-06-30",
+          "ratio": 0.7077228851144463
+        },
+        {
+          "sector": "banking",
+          "end": "2025-09-30",
+          "ratio": 0.6898165390549802
+        },
+        {
+          "sector": "banking",
+          "end": "2025-12-31",
+          "ratio": 0.7157212289831177
+        },
+        {
+          "sector": "banking",
+          "end": "2026-03-31",
+          "ratio": 0.7071630524355652
+        },
+        {
+          "sector": "banking",
+          "end": "2026-06-30",
+          "ratio": 0.6747904059608584
+        },
+        {
+          "sector": "banking",
+          "end": "2026-09-30",
+          "ratio": 0.8209775900278413
+        },
+        {
+          "sector": "banking",
+          "end": "2026-11-29",
+          "ratio": 1.0036440453264115
+        },
+        {
+          "sector": "energy",
+          "end": "2024-06-30",
+          "ratio": 4.53040390590324
+        },
+        {
+          "sector": "energy",
+          "end": "2024-09-30",
+          "ratio": 2.8636707902044938
+        },
+        {
+          "sector": "energy",
+          "end": "2024-12-31",
+          "ratio": 0.8817474265628922
+        },
+        {
+          "sector": "energy",
+          "end": "2025-03-31",
+          "ratio": 1.4496065942300487
+        },
+        {
+          "sector": "energy",
+          "end": "2025-06-30",
+          "ratio": 1.2064220183486236
+        },
+        {
+          "sector": "energy",
+          "end": "2025-09-30",
+          "ratio": 1.7417150666211139
+        },
+        {
+          "sector": "energy",
+          "end": "2025-12-31",
+          "ratio": 1.0964330153463295
+        },
+        {
+          "sector": "energy",
+          "end": "2026-03-31",
+          "ratio": 1.1942816297355254
+        },
+        {
+          "sector": "energy",
+          "end": "2026-06-30",
+          "ratio": 1.6691717551276033
+        },
+        {
+          "sector": "energy",
+          "end": "2026-09-30",
+          "ratio": 1.3232235701906412
+        },
+        {
+          "sector": "energy",
+          "end": "2026-11-29",
+          "ratio": 1.473320778405524
+        }
+      ]
+    },
+    {
+      "id": "V7",
+      "name": "Energy-native churn back-test, Elhub supplier switches",
+      "pass_if": {
+        "MAPE_max": 0.25,
+        "coverage_min": 0.8
+      },
+      "result": "FAIL",
+      "fit_rate_per_household_year": 0.10059395154380903,
+      "fit_log_sd": 0.29118002827626177,
+      "n_holdout_blocks": 7,
+      "MAPE": 0.32205406309499274,
+      "coverage": 0.8571428571428571,
+      "inside": 6,
+      "blocks": [
+        {
+          "start": "2025-01-01",
+          "observed": 66997.0,
+          "predicted": 66539.51502437954
+        },
+        {
+          "start": "2025-04-01",
+          "observed": 57402.0,
+          "predicted": 66702.60249049867
+        },
+        {
+          "start": "2025-07-01",
+          "observed": 52647.0,
+          "predicted": 66858.59364851727
+        },
+        {
+          "start": "2025-10-01",
+          "observed": 107366.0,
+          "predicted": 67034.22641266983
+        },
+        {
+          "start": "2026-01-01",
+          "observed": 62030.0,
+          "predicted": 67190.45519036762
+        },
+        {
+          "start": "2026-04-01",
+          "observed": 37509.0,
+          "predicted": 67314.73665354213
+        },
+        {
+          "start": "2026-07-01",
+          "observed": 43173.0,
+          "predicted": 67441.13449609753
+        }
+      ]
+    },
+    {
+      "id": "V8",
+      "name": "UK Open Banking intensity stability",
+      "pass_if": {
+        "relative_difference_max": 0.15
+      },
+      "result": "PASS",
+      "calls_per_connection_day": {
+        "2025-12": 4.583370981427175,
+        "2026-06": 4.971646349459507
+      },
+      "relative_difference": 0.08471392990131277
+    },
+    {
+      "id": "V9",
+      "name": "Nesting of the v1 model",
+      "pass_if": {
+        "relative_error_max": 1e-06
+      },
+      "result": "PASS",
+      "max_relative_error": 4.69078513587462e-07
+    }
+  ],
+  "exploratory_post_hoc": {
+    "label": "NOT PRE-REGISTERED; does not affect PASS/FAIL",
+    "one_step_rolling_forecast": [
+      {
+        "sector": "banking",
+        "quantity": "api_total_invocations",
+        "n_forecasts": 8,
+        "MAPE_one_step": 0.07299396622057934,
+        "max_abs_error": 0.14665664061919803
+      },
+      {
+        "sector": "banking",
+        "quantity": "api_sessions",
+        "n_forecasts": 8,
+        "MAPE_one_step": 0.15940591617640432,
+        "max_abs_error": 0.32558373987789213
+      },
+      {
+        "sector": "energy",
+        "quantity": "api_total_invocations",
+        "n_forecasts": 8,
+        "MAPE_one_step": 0.13363943699844982,
+        "max_abs_error": 0.3910206733537587
+      },
+      {
+        "sector": "energy",
+        "quantity": "api_sessions",
+        "n_forecasts": 8,
+        "MAPE_one_step": 0.27991986951744413,
+        "max_abs_error": 0.8496032126006274
+      }
+    ]
+  }
+}

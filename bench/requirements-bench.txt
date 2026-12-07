@@ -1,0 +1,7 @@
+# Benchmark dependencies: the runtime lock plus the PostgreSQL driver.
+-r ../requirements.txt
+asyncpg==0.30.0
+grpcio==1.68.1
+grpcio-tools==1.68.1
+googleapis-common-protos==1.66.0
+protobuf==5.28.3

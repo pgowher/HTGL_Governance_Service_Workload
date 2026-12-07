@@ -1,0 +1,577 @@
+case,adoption,K,granularity,backend,capacity_events_per_s,demand_metric,demand_events_per_s,headroom,shards_needed
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,2.13748,369.357,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,2.74661,287.443,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),44.8363,17.6083,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),44.8363,17.6083,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,2.13748,1065.29,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,2.74661,829.038,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),44.8363,50.7857,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),44.8363,50.7857,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,Trillian transparency log,166.321,mean p50,2.13748,77.8117,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,Trillian transparency log,166.321,mean p95,2.74661,60.555,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),44.8363,3.70951,1
+Australia (NECF regions),low (current energy CDR order),0.001,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),44.8363,3.70951,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.738845,1068.55,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.09527,720.823,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),17.8794,44.1566,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),17.8794,44.1566,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.738845,3081.9,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.09527,2078.99,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),17.8794,127.356,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),17.8794,127.356,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,Trillian transparency log,166.321,mean p50,0.738845,225.11,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,Trillian transparency log,166.321,mean p95,1.09527,151.854,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),17.8794,9.30239,1
+Australia (NECF regions),low (current energy CDR order),0.001,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),17.8794,9.30239,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.738845,1068.55,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.09527,720.823,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),17.8794,44.1566,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),17.8794,44.1566,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.738845,3081.9,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.09527,2078.99,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),17.8794,127.356,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),17.8794,127.356,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,Trillian transparency log,166.321,mean p50,0.738845,225.11,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,Trillian transparency log,166.321,mean p95,1.09527,151.854,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),17.8794,9.30239,1
+Australia (NECF regions),low (current energy CDR order),0.001,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),17.8794,9.30239,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.345693,2283.8,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.615577,1282.52,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),10.0488,78.5656,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),10.0488,78.5656,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.345693,6586.91,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.615577,3699.04,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),10.0488,226.598,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),10.0488,226.598,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,mean p50,0.345693,481.124,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,mean p95,0.615577,270.187,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),10.0488,16.5513,1
+Australia (NECF regions),low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),10.0488,16.5513,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,178.042,4.43431,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,235.028,3.35914,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),3836.66,0.205776,5
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),3836.66,0.205776,5
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,178.042,12.7894,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,235.028,9.6884,1
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),3836.66,0.593497,2
+Australia (NECF regions),mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),3836.66,0.593497,2
+Australia (NECF regions),mid,0.1,request,Trillian transparency log,166.321,mean p50,178.042,0.934168,2
+Australia (NECF regions),mid,0.1,request,Trillian transparency log,166.321,mean p95,235.028,0.707665,2
+Australia (NECF regions),mid,0.1,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),3836.66,0.0433505,24
+Australia (NECF regions),mid,0.1,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),3836.66,0.0433505,24
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,38.1836,20.6762,1
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,64.2031,12.2968,1
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),1048.07,0.753285,2
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),1048.07,0.753285,2
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,38.1836,59.6341,1
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,64.2031,35.4663,1
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),1048.07,2.17261,1
+Australia (NECF regions),mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),1048.07,2.17261,1
+Australia (NECF regions),mid,0.1,session,Trillian transparency log,166.321,mean p50,38.1836,4.35583,1
+Australia (NECF regions),mid,0.1,session,Trillian transparency log,166.321,mean p95,64.2031,2.59055,1
+Australia (NECF regions),mid,0.1,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),1048.07,0.158693,7
+Australia (NECF regions),mid,0.1,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),1048.07,0.158693,7
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,38.1836,20.6762,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,64.2031,12.2968,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),1048.07,0.753285,2
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),1048.07,0.753285,2
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,38.1836,59.6341,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,64.2031,35.4663,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),1048.07,2.17261,1
+Australia (NECF regions),mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),1048.07,2.17261,1
+Australia (NECF regions),mid,0.1,token,Trillian transparency log,166.321,mean p50,38.1836,4.35583,1
+Australia (NECF regions),mid,0.1,token,Trillian transparency log,166.321,mean p95,64.2031,2.59055,1
+Australia (NECF regions),mid,0.1,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),1048.07,0.158693,7
+Australia (NECF regions),mid,0.1,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),1048.07,0.158693,7
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.760764,1037.76,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.0337,763.757,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),16.8743,46.7866,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),16.8743,46.7866,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.760764,2993.1,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.0337,2202.82,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),16.8743,134.941,1
+Australia (NECF regions),mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),16.8743,134.941,1
+Australia (NECF regions),mid,0.1,consent,Trillian transparency log,166.321,mean p50,0.760764,218.624,1
+Australia (NECF regions),mid,0.1,consent,Trillian transparency log,166.321,mean p95,1.0337,160.899,1
+Australia (NECF regions),mid,0.1,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),16.8743,9.85646,1
+Australia (NECF regions),mid,0.1,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),16.8743,9.85646,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,533.386,1.48015,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,704.277,1.121,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),11496.8,0.0686707,15
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),11496.8,0.0686707,15
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,533.386,4.26904,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,704.277,3.23317,1
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),11496.8,0.198059,6
+Australia (NECF regions),mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),11496.8,0.198059,6
+Australia (NECF regions),mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,mean p50,533.386,0.311821,4
+Australia (NECF regions),mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,mean p95,704.277,0.236159,5
+Australia (NECF regions),mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),11496.8,0.0144667,70
+Australia (NECF regions),mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),11496.8,0.0144667,70
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,113.825,6.93604,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,191.873,4.11467,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),3132.17,0.252059,4
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),3132.17,0.252059,4
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,113.825,20.0048,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,191.873,11.8675,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),3132.17,0.726985,2
+Australia (NECF regions),mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),3132.17,0.726985,2
+Australia (NECF regions),mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,mean p50,113.825,1.4612,1
+Australia (NECF regions),mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,mean p95,191.873,0.866831,2
+Australia (NECF regions),mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),3132.17,0.0531008,19
+Australia (NECF regions),mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),3132.17,0.0531008,19
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,113.825,6.93604,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,191.873,4.11467,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),3132.17,0.252059,4
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),3132.17,0.252059,4
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,113.825,20.0048,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,191.873,11.8675,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),3132.17,0.726985,2
+Australia (NECF regions),mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),3132.17,0.726985,2
+Australia (NECF regions),mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,mean p50,113.825,1.4612,1
+Australia (NECF regions),mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,mean p95,191.873,0.866831,2
+Australia (NECF regions),mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),3132.17,0.0531008,19
+Australia (NECF regions),mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),3132.17,0.0531008,19
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,1.60085,493.171,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.91541,412.18,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),31.2676,25.2496,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),31.2676,25.2496,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,1.60085,1422.4,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.91541,1188.8,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),31.2676,72.8245,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),31.2676,72.8245,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,mean p50,1.60085,103.895,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,mean p95,1.91541,86.8333,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),31.2676,5.31928,1
+Australia (NECF regions),mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),31.2676,5.31928,1
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,1777.09,0.444262,3
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,2346.64,0.336436,3
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),38307.1,0.0206096,49
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),38307.1,0.0206096,49
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,1777.09,1.28134,1
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,2346.64,0.970343,2
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),38307.1,0.0594418,17
+Australia (NECF regions),high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),38307.1,0.0594418,17
+Australia (NECF regions),high,1,request,Trillian transparency log,166.321,mean p50,1777.09,0.093592,11
+Australia (NECF regions),high,1,request,Trillian transparency log,166.321,mean p95,2346.64,0.0708763,15
+Australia (NECF regions),high,1,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),38307.1,0.00434178,231
+Australia (NECF regions),high,1,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),38307.1,0.00434178,231
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,378.565,2.08549,1
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,638.721,1.23605,1
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),10426.6,0.0757188,14
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),10426.6,0.0757188,14
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,378.565,6.01493,1
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,638.721,3.56501,1
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),10426.6,0.218387,5
+Australia (NECF regions),high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),10426.6,0.218387,5
+Australia (NECF regions),high,1,session,Trillian transparency log,166.321,mean p50,378.565,0.439346,3
+Australia (NECF regions),high,1,session,Trillian transparency log,166.321,mean p95,638.721,0.260397,4
+Australia (NECF regions),high,1,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),10426.6,0.0159515,63
+Australia (NECF regions),high,1,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),10426.6,0.0159515,63
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,378.565,2.08549,1
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,638.721,1.23605,1
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),10426.6,0.0757188,14
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),10426.6,0.0757188,14
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,378.565,6.01493,1
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,638.721,3.56501,1
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),10426.6,0.218387,5
+Australia (NECF regions),high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),10426.6,0.218387,5
+Australia (NECF regions),high,1,token,Trillian transparency log,166.321,mean p50,378.565,0.439346,3
+Australia (NECF regions),high,1,token,Trillian transparency log,166.321,mean p95,638.721,0.260397,4
+Australia (NECF regions),high,1,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),10426.6,0.0159515,63
+Australia (NECF regions),high,1,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),10426.6,0.0159515,63
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,4.52588,174.44,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,5.16802,152.765,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),84.3641,9.35817,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),84.3641,9.35817,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,4.52588,503.116,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,5.16802,440.603,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),84.3641,26.9907,1
+Australia (NECF regions),high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),84.3641,26.9907,1
+Australia (NECF regions),high,1,consent,Trillian transparency log,166.321,mean p50,4.52588,36.7489,1
+Australia (NECF regions),high,1,consent,Trillian transparency log,166.321,mean p95,5.16802,32.1827,1
+Australia (NECF regions),high,1,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),84.3641,1.97147,1
+Australia (NECF regions),high,1,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),84.3641,1.97147,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,4.57125,172.708,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,5.93464,133.031,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),96.8785,8.14931,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),96.8785,8.14931,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,4.57125,498.123,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,5.93464,383.687,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),96.8785,23.5041,1
+California,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),96.8785,23.5041,1
+California,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,mean p50,4.57125,36.3842,1
+California,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,mean p95,5.93464,28.0255,1
+California,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),96.8785,1.7168,1
+California,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),96.8785,1.7168,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,1.21985,647.204,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.86685,422.901,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),30.4749,25.9063,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),30.4749,25.9063,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,1.21985,1866.66,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.86685,1219.73,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),30.4749,74.7186,1
+California,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),30.4749,74.7186,1
+California,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,mean p50,1.21985,136.345,1
+California,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,mean p95,1.86685,89.0918,1
+California,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),30.4749,5.45764,1
+California,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),30.4749,5.45764,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,1.21985,647.204,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.86685,422.901,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),30.4749,25.9063,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),30.4749,25.9063,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,1.21985,1866.66,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.86685,1219.73,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),30.4749,74.7186,1
+California,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),30.4749,74.7186,1
+California,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,mean p50,1.21985,136.345,1
+California,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,mean p95,1.86685,89.0918,1
+California,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),30.4749,5.45764,1
+California,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),30.4749,5.45764,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.302673,2608.4,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.539393,1463.67,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),8.80519,89.6623,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),8.80519,89.6623,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.302673,7523.12,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.539393,4221.49,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),8.80519,258.603,1
+California,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),8.80519,258.603,1
+California,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,mean p50,0.302673,549.507,1
+California,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,mean p95,0.539393,308.348,1
+California,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),8.80519,18.889,1
+California,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),8.80519,18.889,1
+California,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,426.573,1.85078,1
+California,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,561.38,1.40634,1
+California,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),9164.1,0.0861507,12
+California,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),9164.1,0.0861507,12
+California,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,426.573,5.338,1
+California,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,561.38,4.05616,1
+California,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),9164.1,0.248475,5
+California,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),9164.1,0.248475,5
+California,mid,0.1,request,Trillian transparency log,166.321,mean p50,426.573,0.389901,3
+California,mid,0.1,request,Trillian transparency log,166.321,mean p95,561.38,0.296272,4
+California,mid,0.1,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),9164.1,0.0181492,56
+California,mid,0.1,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),9164.1,0.0181492,56
+California,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,91.002,8.67556,1
+California,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,153,5.1601,1
+California,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),2497.6,0.3161,4
+California,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),2497.6,0.3161,4
+California,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,91.002,25.0219,1
+California,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,153,14.8827,1
+California,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),2497.6,0.911692,2
+California,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),2497.6,0.911692,2
+California,mid,0.1,session,Trillian transparency log,166.321,mean p50,91.002,1.82766,1
+California,mid,0.1,session,Trillian transparency log,166.321,mean p95,153,1.08707,1
+California,mid,0.1,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),2497.6,0.0665923,16
+California,mid,0.1,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),2497.6,0.0665923,16
+California,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,91.002,8.67556,1
+California,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,153,5.1601,1
+California,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),2497.6,0.3161,4
+California,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),2497.6,0.3161,4
+California,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,91.002,25.0219,1
+California,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,153,14.8827,1
+California,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),2497.6,0.911692,2
+California,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),2497.6,0.911692,2
+California,mid,0.1,token,Trillian transparency log,166.321,mean p50,91.002,1.82766,1
+California,mid,0.1,token,Trillian transparency log,166.321,mean p95,153,1.08707,1
+California,mid,0.1,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),2497.6,0.0665923,16
+California,mid,0.1,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),2497.6,0.0665923,16
+California,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,1.29827,608.112,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.56652,503.979,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),25.5723,30.873,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),25.5723,30.873,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,1.29827,1753.91,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.56652,1453.57,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),25.5723,89.0436,1
+California,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),25.5723,89.0436,1
+California,mid,0.1,consent,Trillian transparency log,166.321,mean p50,1.29827,128.11,1
+California,mid,0.1,consent,Trillian transparency log,166.321,mean p95,1.56652,106.172,1
+California,mid,0.1,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),25.5723,6.50396,1
+California,mid,0.1,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),25.5723,6.50396,1
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,1279.05,0.61725,2
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1683.52,0.468954,3
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),27482.2,0.0287274,35
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),27482.2,0.0287274,35
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,1279.05,1.78026,1
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1683.52,1.35255,1
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),27482.2,0.0828553,13
+California,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),27482.2,0.0828553,13
+California,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,mean p50,1279.05,0.130035,8
+California,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,mean p95,1683.52,0.0987937,11
+California,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),27482.2,0.00605196,166
+California,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),27482.2,0.00605196,166
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,272.387,2.89843,1
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,458.497,1.72192,1
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),7484.62,0.105482,10
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),7484.62,0.105482,10
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,272.387,8.35961,1
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,458.497,4.96632,1
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),7484.62,0.30423,4
+California,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),7484.62,0.30423,4
+California,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,mean p50,272.387,0.610607,2
+California,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,mean p95,458.497,0.362753,3
+California,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),7484.62,0.0222217,46
+California,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),7484.62,0.0222217,46
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,272.387,2.89843,1
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,458.497,1.72192,1
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),7484.62,0.105482,10
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),7484.62,0.105482,10
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,272.387,8.35961,1
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,458.497,4.96632,1
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),7484.62,0.30423,4
+California,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),7484.62,0.30423,4
+California,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,mean p50,272.387,0.610607,2
+California,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,mean p95,458.497,0.362753,3
+California,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),7484.62,0.0222217,46
+California,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),7484.62,0.0222217,46
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,3.29916,239.301,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,3.77796,208.973,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),61.6724,12.8014,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),61.6724,12.8014,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,3.29916,690.19,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,3.77796,602.717,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),61.6724,36.9216,1
+California,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),61.6724,36.9216,1
+California,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,mean p50,3.29916,50.4132,1
+California,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,mean p95,3.77796,44.024,1
+California,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),61.6724,2.69685,1
+California,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),61.6724,2.69685,1
+California,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,4262.81,0.185205,6
+California,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,5611.14,0.140701,8
+California,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),91597.6,0.00861914,117
+California,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),91597.6,0.00861914,117
+California,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,4262.81,0.534165,2
+California,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,5611.14,0.405808,3
+California,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),91597.6,0.0248592,41
+California,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),91597.6,0.0248592,41
+California,high,1,request,Trillian transparency log,166.321,mean p50,4262.81,0.0390168,26
+California,high,1,request,Trillian transparency log,166.321,mean p95,5611.14,0.0296412,34
+California,high,1,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),91597.6,0.00181578,551
+California,high,1,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),91597.6,0.00181578,551
+California,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,907.236,0.870218,2
+California,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1527.75,0.516768,2
+California,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),24939.4,0.0316565,32
+California,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),24939.4,0.0316565,32
+California,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,907.236,2.50987,1
+California,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1527.75,1.49045,1
+California,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),24939.4,0.0913031,11
+California,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),24939.4,0.0913031,11
+California,high,1,session,Trillian transparency log,166.321,mean p50,907.236,0.183327,6
+California,high,1,session,Trillian transparency log,166.321,mean p95,1527.75,0.108867,10
+California,high,1,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),24939.4,0.00666901,150
+California,high,1,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),24939.4,0.00666901,150
+California,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,907.236,0.870218,2
+California,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1527.75,0.516768,2
+California,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),24939.4,0.0316565,32
+California,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),24939.4,0.0316565,32
+California,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,907.236,2.50987,1
+California,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1527.75,1.49045,1
+California,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),24939.4,0.0913031,11
+California,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),24939.4,0.0913031,11
+California,high,1,token,Trillian transparency log,166.321,mean p50,907.236,0.183327,6
+California,high,1,token,Trillian transparency log,166.321,mean p95,1527.75,0.108867,10
+California,high,1,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),24939.4,0.00666901,150
+California,high,1,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),24939.4,0.00666901,150
+California,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,10.2817,76.7865,1
+California,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,11.7286,67.3138,1
+California,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),191.46,4.12355,1
+California,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),191.46,4.12355,1
+California,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,10.2817,221.467,1
+California,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,11.7286,194.145,1
+California,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),191.46,11.8931,1
+California,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),191.46,11.8931,1
+California,high,1,consent,Trillian transparency log,166.321,mean p50,10.2817,16.1765,1
+California,high,1,consent,Trillian transparency log,166.321,mean p95,11.7286,14.1809,1
+California,high,1,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),191.46,0.8687,2
+California,high,1,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),191.46,0.8687,2
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.988931,798.33,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1.26238,625.401,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),20.6074,38.3112,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),20.6074,38.3112,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.988931,2302.53,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1.26238,1803.77,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),20.6074,110.497,1
+Norway,low (current energy CDR order),0.001,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),20.6074,110.497,1
+Norway,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,mean p50,0.988931,168.183,1
+Norway,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,mean p95,1.26238,131.752,1
+Norway,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),20.6074,8.07095,1
+Norway,low (current energy CDR order),0.001,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),20.6074,8.07095,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.310705,2540.97,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.435812,1811.55,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),7.1143,110.973,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),7.1143,110.973,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.310705,7328.63,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.435812,5224.83,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),7.1143,320.066,1
+Norway,low (current energy CDR order),0.001,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),7.1143,320.066,1
+Norway,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,mean p50,0.310705,535.301,1
+Norway,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,mean p95,0.435812,381.635,1
+Norway,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),7.1143,23.3784,1
+Norway,low (current energy CDR order),0.001,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),7.1143,23.3784,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.310705,2540.97,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.435812,1811.55,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),7.1143,110.973,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),7.1143,110.973,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.310705,7328.63,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.435812,5224.83,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),7.1143,320.066,1
+Norway,low (current energy CDR order),0.001,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),7.1143,320.066,1
+Norway,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,mean p50,0.310705,535.301,1
+Norway,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,mean p95,0.435812,381.635,1
+Norway,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),7.1143,23.3784,1
+Norway,low (current energy CDR order),0.001,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),7.1143,23.3784,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.129006,6119.83,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.132459,5960.29,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),2.16229,365.119,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),2.16229,365.119,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.129006,17650.7,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.132459,17190.6,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),2.16229,1053.07,1
+Norway,low (current energy CDR order),0.001,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),2.16229,1053.07,1
+Norway,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,mean p50,0.129006,1289.25,1
+Norway,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,mean p95,0.132459,1255.64,1
+Norway,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),2.16229,76.919,1
+Norway,low (current energy CDR order),0.001,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),2.16229,76.919,1
+Norway,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,86.305,9.14771,1
+Norway,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,113.619,6.94857,1
+Norway,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),1854.75,0.425659,3
+Norway,mid,0.1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),1854.75,0.425659,3
+Norway,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,86.305,26.3837,1
+Norway,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,113.619,20.041,1
+Norway,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),1854.75,1.22768,1
+Norway,mid,0.1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),1854.75,1.22768,1
+Norway,mid,0.1,request,Trillian transparency log,166.321,mean p50,86.305,1.92713,1
+Norway,mid,0.1,request,Trillian transparency log,166.321,mean p95,113.619,1.46384,1
+Norway,mid,0.1,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),1854.75,0.0896729,12
+Norway,mid,0.1,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),1854.75,0.0896729,12
+Norway,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,18.486,42.7076,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,30.9841,25.4805,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),505.793,1.5609,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),505.793,1.5609,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,18.486,123.177,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,30.9841,73.4907,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),505.793,4.50193,1
+Norway,mid,0.1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),505.793,4.50193,1
+Norway,mid,0.1,session,Trillian transparency log,166.321,mean p50,18.486,8.99713,1
+Norway,mid,0.1,session,Trillian transparency log,166.321,mean p95,30.9841,5.36794,1
+Norway,mid,0.1,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),505.793,0.328832,4
+Norway,mid,0.1,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),505.793,0.328832,4
+Norway,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,18.486,42.7076,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,30.9841,25.4805,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),505.793,1.5609,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),505.793,1.5609,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,18.486,123.177,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,30.9841,73.4907,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),505.793,4.50193,1
+Norway,mid,0.1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),505.793,4.50193,1
+Norway,mid,0.1,token,Trillian transparency log,166.321,mean p50,18.486,8.99713,1
+Norway,mid,0.1,token,Trillian transparency log,166.321,mean p95,30.9841,5.36794,1
+Norway,mid,0.1,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),505.793,0.328832,4
+Norway,mid,0.1,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),505.793,0.328832,4
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.329213,2398.12,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.358502,2202.2,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),5.85228,134.904,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),5.85228,134.904,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.329213,6916.63,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.358502,6351.55,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),5.85228,389.087,1
+Norway,mid,0.1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),5.85228,389.087,1
+Norway,mid,0.1,consent,Trillian transparency log,166.321,mean p50,0.329213,505.208,1
+Norway,mid,0.1,consent,Trillian transparency log,166.321,mean p95,0.358502,463.933,1
+Norway,mid,0.1,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),5.85228,28.4199,1
+Norway,mid,0.1,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),5.85228,28.4199,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,258.66,3.05224,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,340.609,2.31789,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),5560.18,0.141991,8
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),5560.18,0.141991,8
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,258.66,8.80323,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,340.609,6.68523,1
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),5560.18,0.409527,3
+Norway,mature (UK open-banking order),0.3,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),5560.18,0.409527,3
+Norway,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,mean p50,258.66,0.64301,2
+Norway,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,mean p95,340.609,0.488306,3
+Norway,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),5560.18,0.0299129,34
+Norway,mature (UK open-banking order),0.3,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),5560.18,0.0299129,34
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,55.203,14.3016,1
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,92.6997,8.51667,1
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),1513.25,0.521719,2
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),1513.25,0.521719,2
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,55.203,41.2485,1
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,92.6997,24.5637,1
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),1513.25,1.50473,1
+Norway,mature (UK open-banking order),0.3,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),1513.25,1.50473,1
+Norway,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,mean p50,55.203,3.0129,1
+Norway,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,mean p95,92.6997,1.79419,1
+Norway,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),1513.25,0.10991,10
+Norway,mature (UK open-banking order),0.3,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),1513.25,0.10991,10
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,55.203,14.3016,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,92.6997,8.51667,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),1513.25,0.521719,2
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),1513.25,0.521719,2
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,55.203,41.2485,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,92.6997,24.5637,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),1513.25,1.50473,1
+Norway,mature (UK open-banking order),0.3,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),1513.25,1.50473,1
+Norway,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,mean p50,55.203,3.0129,1
+Norway,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,mean p95,92.6997,1.79419,1
+Norway,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),1513.25,0.10991,10
+Norway,mature (UK open-banking order),0.3,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),1513.25,0.10991,10
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,0.733302,1076.63,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,0.820732,961.938,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),13.3978,58.9269,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),13.3978,58.9269,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,0.733302,3105.19,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,0.820732,2774.41,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),13.3978,169.956,1
+Norway,mature (UK open-banking order),0.3,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),13.3978,169.956,1
+Norway,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,mean p50,0.733302,226.811,1
+Norway,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,mean p95,0.820732,202.65,1
+Norway,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),13.3978,12.414,1
+Norway,mature (UK open-banking order),0.3,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),13.3978,12.414,1
+Norway,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,861.903,0.915989,2
+Norway,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,1135.07,0.695546,2
+Norway,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),18529.2,0.0426081,24
+Norway,high,1,request,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),18529.2,0.0426081,24
+Norway,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,861.903,2.64188,1
+Norway,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,1135.07,2.00608,1
+Norway,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),18529.2,0.12289,9
+Norway,high,1,request,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),18529.2,0.12289,9
+Norway,high,1,request,Trillian transparency log,166.321,mean p50,861.903,0.19297,6
+Norway,high,1,request,Trillian transparency log,166.321,mean p95,1135.07,0.146529,7
+Norway,high,1,request,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),18529.2,0.00897618,112
+Norway,high,1,request,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),18529.2,0.00897618,112
+Norway,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,183.714,4.2974,1
+Norway,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,308.705,2.55744,1
+Norway,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),5039.38,0.156665,7
+Norway,high,1,session,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),5039.38,0.156665,7
+Norway,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,183.714,12.3945,1
+Norway,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,308.705,7.37612,1
+Norway,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),5039.38,0.451851,3
+Norway,high,1,session,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),5039.38,0.451851,3
+Norway,high,1,session,Trillian transparency log,166.321,mean p50,183.714,0.905325,2
+Norway,high,1,session,Trillian transparency log,166.321,mean p95,308.705,0.53877,2
+Norway,high,1,session,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),5039.38,0.0330043,31
+Norway,high,1,session,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),5039.38,0.0330043,31
+Norway,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,183.714,4.2974,1
+Norway,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,308.705,2.55744,1
+Norway,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),5039.38,0.156665,7
+Norway,high,1,token,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),5039.38,0.156665,7
+Norway,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,183.714,12.3945,1
+Norway,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,308.705,7.37612,1
+Norway,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),5039.38,0.451851,3
+Norway,high,1,token,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),5039.38,0.451851,3
+Norway,high,1,token,Trillian transparency log,166.321,mean p50,183.714,0.905325,2
+Norway,high,1,token,Trillian transparency log,166.321,mean p95,308.705,0.53877,2
+Norway,high,1,token,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),5039.38,0.0330043,31
+Norway,high,1,token,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),5039.38,0.0330043,31
+Norway,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p50,2.14741,367.649,1
+Norway,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,mean p95,2.43876,323.727,1
+Norway,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 60 s (p95 mean x PAR),39.8109,19.8311,1
+Norway,high,1,consent,"PostgreSQL hash chain, 1 event/tx",789.493,peak 1 s (p95 mean x PAR),39.8109,19.8311,1
+Norway,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p50,2.14741,1060.37,1
+Norway,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,mean p95,2.43876,933.689,1
+Norway,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 60 s (p95 mean x PAR),39.8109,57.1965,1
+Norway,high,1,consent,"PostgreSQL hash chain, 10 events/tx",2277.04,peak 1 s (p95 mean x PAR),39.8109,57.1965,1
+Norway,high,1,consent,Trillian transparency log,166.321,mean p50,2.14741,77.4521,1
+Norway,high,1,consent,Trillian transparency log,166.321,mean p95,2.43876,68.199,1
+Norway,high,1,consent,Trillian transparency log,166.321,peak 60 s (p95 mean x PAR),39.8109,4.17777,1
+Norway,high,1,consent,Trillian transparency log,166.321,peak 1 s (p95 mean x PAR),39.8109,4.17777,1

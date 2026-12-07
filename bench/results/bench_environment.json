@@ -1,0 +1,45 @@
+{
+  "images": [
+    {
+      "ref": "postgres:16.4",
+      "repo_digests": [
+        "postgres@sha256:e62fbf9d3e2b49816a32c400ed2dba83e3b361e6833e624024309c35d334b412"
+      ],
+      "image_id": "sha256:e62fbf9d3e2b49816a32c400ed2dba83e3b361e6833e624024309c35d334b412"
+    },
+    {
+      "ref": "gcr.io/trillian-opensource-ci/db_server:v1.4.0",
+      "repo_digests": [
+        "gcr.io/trillian-opensource-ci/db_server@sha256:0794abd3bdf44a567f5d6ef18a0b76802f388611b63aae33eaf28c3b0c5964d8"
+      ],
+      "image_id": "sha256:0794abd3bdf44a567f5d6ef18a0b76802f388611b63aae33eaf28c3b0c5964d8"
+    },
+    {
+      "ref": "beffee16bb07",
+      "repo_digests": [
+        "ghcr.io/sigstore/scaffolding/trillian_log_server@sha256:beffee16bb07b5cb051dc4e476d3a1063521ed5ae0b670efc7fe6f3507d94d2b"
+      ],
+      "image_id": "sha256:beffee16bb07b5cb051dc4e476d3a1063521ed5ae0b670efc7fe6f3507d94d2b"
+    },
+    {
+      "ref": "79d57af375cf",
+      "repo_digests": [
+        "ghcr.io/sigstore/scaffolding/trillian_log_signer@sha256:79d57af375cfa997ed5452cc0c02c0396d909fcc91d11065586f119490aa9214"
+      ],
+      "image_id": "sha256:79d57af375cfa997ed5452cc0c02c0396d909fcc91d11065586f119490aa9214"
+    }
+  ],
+  "trillian_version": "v1.6.0 (from Go module metadata in the binaries)",
+  "trillian_schema": "https://raw.githubusercontent.com/google/trillian/v1.6.0/storage/mysql/schema/storage.sql",
+  "host": {
+    "host_cpu": "Intel(R) Core(TM) 5 120U",
+    "host_cpus": 12,
+    "kernel": "7.0.0-44-generic",
+    "docker": "29.10.1",
+    "image": "postgres:16.4",
+    "container_cpus": "4",
+    "container_memory": "4g",
+    "postgres_settings": "fsync=on, synchronous_commit=on, shared_buffers=1GB",
+    "storage": "EG6 KIOXIA 512GB nvme"
+  }
+}

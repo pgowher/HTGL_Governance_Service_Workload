@@ -1,0 +1,35 @@
+{
+  "backend": "PostgreSQL hash-chained append log",
+  "environment": {
+    "host_cpu": "Intel(R) Core(TM) 5 120U",
+    "host_cpus": 12,
+    "kernel": "7.0.0-44-generic",
+    "docker": "29.10.1",
+    "image": "postgres:16.4",
+    "container_cpus": "4",
+    "container_memory": "4g",
+    "postgres_settings": "fsync=on, synchronous_commit=on, shared_buffers=1GB",
+    "storage": "EG6 KIOXIA 512GB nvme"
+  },
+  "quick_mode": false,
+  "repetitions": 3,
+  "step_seconds": 20,
+  "sequential_mean_response_s": 0.0017634676021000587,
+  "closed_loop_capacity_tx_per_s_by_rep": [
+    877.2144183346093,
+    928.8469422854009,
+    897.9011407673672
+  ],
+  "sustained_capacity_events_per_s": 789.4929765011484,
+  "sustained_rule": "highest offered rate with p99 < 100 ms in every repetition",
+  "queue_model": "T = D + rho/mu (1 + c_s^2)/(2(1 - rho)); D from rho=0.1 run; mu, c_s^2 from closed-loop saturation",
+  "out_of_sample_mean_abs_rel_error_rho_0.3_to_0.8": 5.408182494956665,
+  "out_of_sample_max_abs_rel_error_rho_0.3_to_0.8": 10.937453789552075,
+  "chain_verified": true,
+  "records_appended": 491383,
+  "batching_events_per_s": {
+    "1": 797.1012240215412,
+    "10": 2277.0447834629067,
+    "100": 1685.5542950560323
+  }
+}

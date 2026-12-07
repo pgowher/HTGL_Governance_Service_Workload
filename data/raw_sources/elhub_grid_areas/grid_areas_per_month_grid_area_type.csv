@@ -1,0 +1,400 @@
+MONTH,GRID_AREA_TYPE,COUNT
+2022-02-01,Distribution,97
+2022-02-01,Industrial,34
+2022-02-01,Production,114
+2022-02-01,Regional,54
+2022-02-01,Sub Grid,53
+2022-02-01,Transmission,29
+2022-02-01,Virtual,1
+2022-03-01,Distribution,97
+2022-03-01,Industrial,34
+2022-03-01,Production,114
+2022-03-01,Regional,54
+2022-03-01,Sub Grid,53
+2022-03-01,Transmission,29
+2022-03-01,Virtual,1
+2022-04-01,Distribution,97
+2022-04-01,Industrial,34
+2022-04-01,Production,114
+2022-04-01,Regional,54
+2022-04-01,Sub Grid,53
+2022-04-01,Transmission,29
+2022-04-01,Virtual,1
+2022-05-01,Distribution,97
+2022-05-01,Industrial,34
+2022-05-01,Production,114
+2022-05-01,Regional,54
+2022-05-01,Sub Grid,53
+2022-05-01,Transmission,29
+2022-05-01,Virtual,1
+2022-06-01,Distribution,97
+2022-06-01,Industrial,34
+2022-06-01,Production,114
+2022-06-01,Regional,54
+2022-06-01,Sub Grid,54
+2022-06-01,Transmission,29
+2022-06-01,Virtual,1
+2022-07-01,Distribution,97
+2022-07-01,Industrial,34
+2022-07-01,Production,114
+2022-07-01,Regional,54
+2022-07-01,Sub Grid,54
+2022-07-01,Transmission,29
+2022-07-01,Virtual,1
+2022-08-01,Distribution,96
+2022-08-01,Industrial,34
+2022-08-01,Production,114
+2022-08-01,Regional,54
+2022-08-01,Sub Grid,53
+2022-08-01,Transmission,29
+2022-08-01,Virtual,1
+2022-09-01,Distribution,96
+2022-09-01,Industrial,34
+2022-09-01,Production,114
+2022-09-01,Regional,54
+2022-09-01,Sub Grid,51
+2022-09-01,Transmission,29
+2022-09-01,Virtual,1
+2022-10-01,Distribution,96
+2022-10-01,Industrial,34
+2022-10-01,Production,114
+2022-10-01,Regional,54
+2022-10-01,Sub Grid,51
+2022-10-01,Transmission,29
+2022-10-01,Virtual,1
+2022-11-01,Distribution,95
+2022-11-01,Industrial,34
+2022-11-01,Production,114
+2022-11-01,Regional,54
+2022-11-01,Sub Grid,51
+2022-11-01,Transmission,29
+2022-11-01,Virtual,1
+2022-12-01,Distribution,95
+2022-12-01,Industrial,34
+2022-12-01,Production,115
+2022-12-01,Regional,54
+2022-12-01,Sub Grid,51
+2022-12-01,Transmission,29
+2022-12-01,Virtual,1
+2023-01-01,Distribution,94
+2023-01-01,Industrial,35
+2023-01-01,Production,115
+2023-01-01,Regional,53
+2023-01-01,Sub Grid,52
+2023-01-01,Transmission,29
+2023-01-01,Virtual,2
+2023-02-01,Distribution,94
+2023-02-01,Industrial,35
+2023-02-01,Production,116
+2023-02-01,Regional,53
+2023-02-01,Sub Grid,51
+2023-02-01,Transmission,29
+2023-02-01,Virtual,2
+2023-03-01,Distribution,92
+2023-03-01,Industrial,35
+2023-03-01,Production,116
+2023-03-01,Regional,53
+2023-03-01,Sub Grid,51
+2023-03-01,Transmission,29
+2023-03-01,Virtual,2
+2023-04-01,Distribution,92
+2023-04-01,Industrial,35
+2023-04-01,Production,116
+2023-04-01,Regional,53
+2023-04-01,Sub Grid,51
+2023-04-01,Transmission,29
+2023-04-01,Virtual,2
+2023-05-01,Distribution,92
+2023-05-01,Industrial,35
+2023-05-01,Production,117
+2023-05-01,Regional,53
+2023-05-01,Sub Grid,51
+2023-05-01,Transmission,29
+2023-05-01,Virtual,2
+2023-06-01,Distribution,92
+2023-06-01,Industrial,35
+2023-06-01,Production,117
+2023-06-01,Regional,53
+2023-06-01,Sub Grid,51
+2023-06-01,Transmission,29
+2023-06-01,Virtual,2
+2023-07-01,Distribution,92
+2023-07-01,Industrial,35
+2023-07-01,Production,117
+2023-07-01,Regional,53
+2023-07-01,Sub Grid,51
+2023-07-01,Transmission,29
+2023-07-01,Virtual,2
+2023-08-01,Distribution,92
+2023-08-01,Industrial,35
+2023-08-01,Production,117
+2023-08-01,Regional,53
+2023-08-01,Sub Grid,51
+2023-08-01,Transmission,29
+2023-08-01,Virtual,2
+2023-09-01,Distribution,92
+2023-09-01,Industrial,35
+2023-09-01,Production,117
+2023-09-01,Regional,53
+2023-09-01,Sub Grid,51
+2023-09-01,Transmission,29
+2023-09-01,Virtual,2
+2023-10-01,Distribution,92
+2023-10-01,Industrial,35
+2023-10-01,Production,117
+2023-10-01,Regional,53
+2023-10-01,Sub Grid,51
+2023-10-01,Transmission,29
+2023-10-01,Virtual,2
+2023-11-01,Distribution,92
+2023-11-01,Industrial,36
+2023-11-01,Production,117
+2023-11-01,Regional,52
+2023-11-01,Sub Grid,51
+2023-11-01,Transmission,29
+2023-11-01,Virtual,2
+2023-12-01,Distribution,91
+2023-12-01,Industrial,36
+2023-12-01,Production,117
+2023-12-01,Regional,52
+2023-12-01,Sub Grid,51
+2023-12-01,Transmission,29
+2023-12-01,Virtual,3
+2024-01-01,Distribution,91
+2024-01-01,Industrial,36
+2024-01-01,Production,118
+2024-01-01,Regional,52
+2024-01-01,Sub Grid,51
+2024-01-01,Transmission,29
+2024-01-01,Virtual,3
+2024-02-01,Distribution,91
+2024-02-01,Industrial,36
+2024-02-01,Production,118
+2024-02-01,Regional,52
+2024-02-01,Sub Grid,45
+2024-02-01,Transmission,29
+2024-02-01,Virtual,3
+2024-03-01,Distribution,91
+2024-03-01,Industrial,36
+2024-03-01,Production,118
+2024-03-01,Regional,52
+2024-03-01,Sub Grid,44
+2024-03-01,Transmission,29
+2024-03-01,Virtual,4
+2024-04-01,Distribution,91
+2024-04-01,Industrial,37
+2024-04-01,Production,118
+2024-04-01,Regional,52
+2024-04-01,Sub Grid,40
+2024-04-01,Transmission,29
+2024-04-01,Virtual,4
+2024-05-01,Distribution,91
+2024-05-01,Industrial,37
+2024-05-01,Production,118
+2024-05-01,Regional,52
+2024-05-01,Sub Grid,40
+2024-05-01,Transmission,29
+2024-05-01,Virtual,5
+2024-06-01,Distribution,91
+2024-06-01,Industrial,37
+2024-06-01,Production,118
+2024-06-01,Regional,52
+2024-06-01,Sub Grid,40
+2024-06-01,Transmission,29
+2024-06-01,Virtual,5
+2024-07-01,Distribution,91
+2024-07-01,Industrial,37
+2024-07-01,Production,118
+2024-07-01,Regional,52
+2024-07-01,Sub Grid,40
+2024-07-01,Transmission,29
+2024-07-01,Virtual,5
+2024-08-01,Distribution,91
+2024-08-01,Industrial,37
+2024-08-01,Production,118
+2024-08-01,Regional,52
+2024-08-01,Sub Grid,39
+2024-08-01,Transmission,29
+2024-08-01,Virtual,5
+2024-09-01,Distribution,91
+2024-09-01,Industrial,37
+2024-09-01,Production,118
+2024-09-01,Regional,52
+2024-09-01,Sub Grid,39
+2024-09-01,Transmission,29
+2024-09-01,Virtual,6
+2024-10-01,Distribution,91
+2024-10-01,Industrial,37
+2024-10-01,Production,117
+2024-10-01,Regional,52
+2024-10-01,Sub Grid,39
+2024-10-01,Transmission,29
+2024-10-01,Virtual,7
+2024-11-01,Distribution,91
+2024-11-01,Industrial,37
+2024-11-01,Production,118
+2024-11-01,Regional,50
+2024-11-01,Sub Grid,39
+2024-11-01,Transmission,29
+2024-11-01,Virtual,7
+2024-12-01,Distribution,91
+2024-12-01,Industrial,37
+2024-12-01,Production,118
+2024-12-01,Regional,50
+2024-12-01,Sub Grid,39
+2024-12-01,Transmission,29
+2024-12-01,Virtual,8
+2025-01-01,Distribution,91
+2025-01-01,Industrial,37
+2025-01-01,Production,118
+2025-01-01,Regional,50
+2025-01-01,Sub Grid,39
+2025-01-01,Transmission,29
+2025-01-01,Virtual,8
+2025-02-01,Distribution,91
+2025-02-01,Industrial,37
+2025-02-01,Production,118
+2025-02-01,Regional,50
+2025-02-01,Sub Grid,40
+2025-02-01,Transmission,29
+2025-02-01,Virtual,8
+2025-03-01,Distribution,92
+2025-03-01,Industrial,37
+2025-03-01,Production,118
+2025-03-01,Regional,50
+2025-03-01,Sub Grid,40
+2025-03-01,Transmission,29
+2025-03-01,Virtual,10
+2025-04-01,Distribution,92
+2025-04-01,Industrial,37
+2025-04-01,Production,119
+2025-04-01,Regional,50
+2025-04-01,Sub Grid,40
+2025-04-01,Transmission,29
+2025-04-01,Virtual,11
+2025-05-01,Distribution,92
+2025-05-01,Industrial,37
+2025-05-01,Production,119
+2025-05-01,Regional,50
+2025-05-01,Sub Grid,40
+2025-05-01,Transmission,29
+2025-05-01,Virtual,12
+2025-06-01,Distribution,91
+2025-06-01,Industrial,37
+2025-06-01,Production,120
+2025-06-01,Regional,50
+2025-06-01,Sub Grid,40
+2025-06-01,Transmission,29
+2025-06-01,Virtual,12
+2025-07-01,Distribution,91
+2025-07-01,Industrial,37
+2025-07-01,Production,120
+2025-07-01,Regional,50
+2025-07-01,Sub Grid,40
+2025-07-01,Transmission,29
+2025-07-01,Virtual,12
+2025-08-01,Distribution,91
+2025-08-01,Industrial,37
+2025-08-01,Production,120
+2025-08-01,Regional,50
+2025-08-01,Sub Grid,40
+2025-08-01,Transmission,29
+2025-08-01,Virtual,12
+2025-09-01,Distribution,91
+2025-09-01,Industrial,38
+2025-09-01,Production,120
+2025-09-01,Regional,50
+2025-09-01,Sub Grid,40
+2025-09-01,Transmission,29
+2025-09-01,Virtual,12
+2025-10-01,Distribution,91
+2025-10-01,Industrial,38
+2025-10-01,Production,120
+2025-10-01,Regional,51
+2025-10-01,Sub Grid,40
+2025-10-01,Transmission,29
+2025-10-01,Virtual,12
+2025-11-01,Distribution,91
+2025-11-01,Industrial,38
+2025-11-01,Production,120
+2025-11-01,Regional,51
+2025-11-01,Sub Grid,40
+2025-11-01,Transmission,29
+2025-11-01,Virtual,12
+2025-12-01,Distribution,91
+2025-12-01,Industrial,39
+2025-12-01,Production,120
+2025-12-01,Regional,51
+2025-12-01,Sub Grid,40
+2025-12-01,Transmission,29
+2025-12-01,Virtual,12
+2026-01-01,Distribution,91
+2026-01-01,Industrial,39
+2026-01-01,Production,120
+2026-01-01,Regional,52
+2026-01-01,Sub Grid,40
+2026-01-01,Transmission,29
+2026-01-01,Virtual,12
+2026-02-01,Distribution,91
+2026-02-01,Industrial,39
+2026-02-01,Production,120
+2026-02-01,Regional,52
+2026-02-01,Sub Grid,41
+2026-02-01,Transmission,29
+2026-02-01,Virtual,13
+2026-03-01,Distribution,90
+2026-03-01,Industrial,39
+2026-03-01,Production,120
+2026-03-01,Regional,52
+2026-03-01,Sub Grid,41
+2026-03-01,Transmission,29
+2026-03-01,Virtual,14
+2026-04-01,Distribution,90
+2026-04-01,Industrial,40
+2026-04-01,Production,120
+2026-04-01,Regional,52
+2026-04-01,Sub Grid,41
+2026-04-01,Transmission,29
+2026-04-01,Virtual,14
+2026-05-01,Distribution,90
+2026-05-01,Industrial,41
+2026-05-01,Production,119
+2026-05-01,Regional,52
+2026-05-01,Sub Grid,41
+2026-05-01,Transmission,29
+2026-05-01,Virtual,15
+2026-06-01,Distribution,90
+2026-06-01,Industrial,41
+2026-06-01,Production,119
+2026-06-01,Regional,52
+2026-06-01,Sub Grid,41
+2026-06-01,Transmission,29
+2026-06-01,Virtual,15
+2026-07-01,Distribution,90
+2026-07-01,Industrial,41
+2026-07-01,Production,119
+2026-07-01,Regional,52
+2026-07-01,Sub Grid,41
+2026-07-01,Transmission,29
+2026-07-01,Virtual,15
+2026-08-01,Distribution,90
+2026-08-01,Industrial,41
+2026-08-01,Production,119
+2026-08-01,Regional,52
+2026-08-01,Sub Grid,41
+2026-08-01,Transmission,29
+2026-08-01,Virtual,15
+2026-09-01,Distribution,90
+2026-09-01,Industrial,41
+2026-09-01,Production,119
+2026-09-01,Regional,52
+2026-09-01,Sub Grid,41
+2026-09-01,Transmission,29
+2026-09-01,Virtual,15
+2026-10-01,Distribution,90
+2026-10-01,Industrial,41
+2026-10-01,Production,119
+2026-10-01,Regional,52
+2026-10-01,Sub Grid,41
+2026-10-01,Transmission,29
+2026-10-01,Virtual,15

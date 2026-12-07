@@ -1,0 +1,41 @@
+{
+  "source": "Open Banking Limited published figures (news releases and insights)",
+  "method": "manual_transcription",
+  "transcribed_utc": "2026-11-30",
+  "caveat": "OBL counts user connections per reporting brand, not unique individuals (OBL's own caveat). OBL's March 2025 impact report counted 13.3 M active users on a different basis.",
+  "figures": [
+    {
+      "metric": "successful_api_calls_calendar_year",
+      "period": "2025",
+      "value": 24000000000.0,
+      "url": "https://www.openbanking.org.uk/insights/open-banking-in-2025-now-part-of-the-uks-everyday-financial-life/",
+      "verified": true,
+      "quote": "The ecosystem recorded 24.0 billion successful API calls in 2025, up 27% on 2024."
+    },
+    {
+      "metric": "user_connections",
+      "period": "2025-12",
+      "value": 16500000.0,
+      "url": "https://www.openbanking.org.uk/insights/open-banking-in-2025-now-part-of-the-uks-everyday-financial-life/",
+      "verified": true,
+      "quote": "By December 2025, open banking reached 16.5 million user connections*"
+    },
+    {
+      "metric": "user_connections",
+      "period": "2026-06",
+      "value": 18810000.0,
+      "url": "https://www.openbanking.org.uk/news/news-type/api-calls/",
+      "verified": true,
+      "quote": "User connections: 18.81m (-4.2%)"
+    },
+    {
+      "metric": "successful_api_calls_month",
+      "period": "2026-06",
+      "value": 2810000000.0,
+      "url": "https://www.openbanking.org.uk/news/news-type/api-calls/",
+      "verified": true,
+      "quote": "Total API calls: 2.81bn (+4.4% month on month)"
+    }
+  ],
+  "verification_status": "All four figures verified verbatim on the source pages, 2026-11-30."
+}
