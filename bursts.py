@@ -5,23 +5,29 @@ Two burst mechanisms, each with interpretable parameters:
 
 A. Clock-aligned automation. A fraction f of a stream with mean rate lam is
    scheduled at period boundaries (period P) and spread uniformly over a
-   jitter J. Expected peak-to-average ratio in a window of length D placed at
-   a burst start:
-       PAR(D) = (1 - f) + f P / J                    for D <= J
-       PAR(D) = (1 - f) + f P ceil(D/P) / D          for D >= J
+   jitter J (0 < J <= P). Maximum expected window-averaged rate, normalised
+   by lam, for a window of length D with n = floor(D/P) and r = D - nP:
+       PAR(D) = (1 - f) + (f P / D) (n + min(r, J) / J)
+   which reduces to (1 - f) + f P / J for D <= J and to 1 for D = mP.
+   (Up to v2.0 the code used (1 - f) + f P ceil(D/P) / D for D > J. The two
+   forms agree for every D <= P, which covers every window evaluated.)
 B. Trigger clusters (shot noise). Triggers arrive as Poisson(nu per day);
    each releases C events spread uniformly over w seconds. During a burst
        PAR(D) = 1 + C / (lam max(D, w))   (window inside or covering the burst)
    and for counting windows D >= w the index of dispersion is
-       IDC(D) = (lam D + nu_s D E[C^2]) / (lam D + nu_s D E[C]),  nu_s = nu / 86400.
+       IDC(D) = 1 + nu_s (E[C^2] - E[C]) (1 - w/(3D)) / (lam + nu_s E[C]),
+   nu_s = nu / 86400. The edge factor applies only to pairs of distinct events
+   from the same cluster. (Up to v2.0 the code applied it to the whole E[C^2]
+   term, which understates the IDC by nu_s E[C] w/(3D) / (lam + nu_s E[C]),
+   below 0.01 % for the configurations evaluated.)
 
 Peak-window counts are Poisson given the intensity, so the p99.9 count in the
 peak window is the Poisson quantile of its expected count. A 1-second
 simulation of one day verifies each closed form.
 
 Calibration anchors:
-* f: share of "unattended" (background) API calls in CDR (energy 22 %,
-  banking 55 %, full period) bounds the automatable fraction.
+* f: share of "unattended" (background) API calls in CDR (energy 26 %,
+  banking 55 %, full period), used as a scenario value for the aligned share.
 * Sustained regime shifts observed in data: CDR energy consent-flow
   abandonments in 2026 vs 2025, and Elhub supplier switching in the 2022/23
   price crisis vs the post-crisis median.
@@ -56,9 +62,15 @@ WINDOWS = (1, 60, 900)
 # Closed forms
 # --------------------------------------------------------------------------- #
 def par_aligned(f: float, period: float, jitter: float, window: float) -> float:
+    """Maximum expected window-averaged rate over lam for clock-aligned automation."""
+
+    if not (0 < jitter <= period) or window <= 0:
+        raise ValueError("need 0 < jitter <= period and window > 0")
     if window <= jitter:
         return (1 - f) + f * period / jitter
-    return (1 - f) + f * period * math.ceil(window / period) / window
+    n = math.floor(window / period)
+    r = window - n * period
+    return (1 - f) + f * period / window * (n + min(r, jitter) / jitter)
 
 
 def par_cluster(lam: float, cluster: float, spread: float, window: float) -> float:
@@ -67,12 +79,16 @@ def par_cluster(lam: float, cluster: float, spread: float, window: float) -> flo
 
 def idc_cluster(lam: float, nu_per_day: float, c_mean: float, c_sq_mean: float,
                 spread: float = 0.0, window: float = np.inf) -> float:
-    """IDC of window counts; clusters straddling window edges reduce the C^2 term by
-    1 - w/(3D) (uniform cluster start, uniform spread over w <= D)."""
+    """IDC of window counts for Poisson background plus Poisson-arriving clusters.
+
+    Pairs of distinct events from one cluster contribute E[C^2] - E[C]. Clusters that
+    straddle a window edge reduce that pair term by 1 - w/(3D) (uniform cluster start,
+    uniform spread over w <= D). Single events are counted in full.
+    """
 
     nu_s = nu_per_day / DAY
     edge = 1 - spread / (3 * window) if np.isfinite(window) else 1.0
-    return (lam + nu_s * c_sq_mean * edge) / (lam + nu_s * c_mean)
+    return 1 + nu_s * (c_sq_mean - c_mean) * edge / (lam + nu_s * c_mean)
 
 
 def expected_daily_max_rate(expected_count: float, window: float, n_peak_windows: float) -> float:
