@@ -46,9 +46,10 @@ STAGES = [
     ["uq.py"],
     ["bursts.py"],
     ["validation.py"],
+    ["revision_sensitivity.py"],
 ]
 CODE = ["fetch_sources.py", "calibration.py", "schemas.py", "model.py", "uq.py", "bursts.py",
-        "validation.py", "pipeline_v2.py", "data/sources.json", "validation/validation_plan.json"]
+        "validation.py", "pipeline_v2.py", "revision_sensitivity.py", "data/sources.json", "validation/validation_plan.json"]
 OUTPUT_DIRS = ["data/calibration", "data/model", "validation"]
 PACKAGES = ["numpy", "pandas", "scipy", "openpyxl", "xlrd"]
 CSV_TOLERANCE = {"rtol": 1e-7, "atol": 1e-12}
@@ -150,8 +151,25 @@ def compare_json(ref_bytes: bytes, new_path: Path) -> tuple[bool, str]:
     return True, f"{stats['n']} numbers differ; max abs {stats['abs']:.3g}, max rel {stats['rel']:.3g}"
 
 
-def run_stages() -> None:
-    for stage in STAGES:
+def verify_bundled_calibration() -> None:
+    """Fail closed unless the shipped calibration files match the original archive.
+    This checks integrity, not raw-source regeneration."""
+    original = json.loads((ROOT / "reproduction/history/original_v2/v2_manifest.json").read_text())
+    expected = {k: h for k, h in original["outputs_sha256"].items()
+                if k.startswith("data/calibration/")}
+    if not expected:
+        raise SystemExit("No historical calibration fingerprints")
+    for name, digest in expected.items():
+        p = ROOT / name
+        if not p.is_file() or output_sha(p) != digest:
+            raise SystemExit(f"Bundled calibration mismatch: {name}")
+    print(f"[pipeline_v2] verified {len(expected)} bundled calibration files; RAW-SOURCE REGENERATION SKIPPED", flush=True)
+
+
+def run_stages(calibrated_only: bool = False) -> None:
+    if calibrated_only:
+        verify_bundled_calibration()
+    for stage in (STAGES[2:] if calibrated_only else STAGES):
         print(f"[pipeline_v2] {' '.join(stage)}", flush=True)
         done = subprocess.run([sys.executable, *stage], cwd=ROOT, capture_output=True, text=True)
         if done.returncode != 0:
@@ -162,6 +180,8 @@ def run_stages() -> None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--calibrated-only", action="store_true",
+                        help="verify bundled calibration fingerprints; rerun downstream stages only")
     args = parser.parse_args(argv)
     ref = json.loads(MANIFEST.read_text(encoding="utf-8")) if args.check else None
     reference_bytes: dict[str, bytes] = {}
@@ -170,8 +190,13 @@ def main(argv: list[str] | None = None) -> int:
             p = ROOT / k
             if k.endswith((".csv", ".json")) and p.is_file() and output_sha(p) == h:
                 reference_bytes[k] = p.read_bytes()
-    run_stages()
+    run_stages(args.calibrated_only)
     snap = snapshot()
+    snap["verification_scope"] = (
+        "bundled calibration verified; downstream analysis regenerated; raw-source regeneration not performed"
+        if args.calibrated_only else "full raw-source verification and calibration regeneration" 
+    )
+    snap["revision"] = "post-review analytical revision"
     if ref:
         diffs = sorted(k for k, v in snap["outputs_sha256"].items() if ref["outputs_sha256"].get(k) != v)
         missing = set(ref["outputs_sha256"]) - set(snap["outputs_sha256"])

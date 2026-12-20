@@ -83,3 +83,17 @@ def test_copula_reproduces_observed_rho_s_correlation():
 def test_burst_scenarios_within_observed_envelope():
     env = bursts.plausibility_envelope()
     assert (env.modelled_max_PAR_60s_all_scenarios < env.observed_peak_over_average).all()
+
+
+def test_par_aligned_multi_period_windows():
+    import revision_sensitivity
+    checks = revision_sensitivity.aligned_boundary_checks()
+    assert len(checks) == 84
+    assert checks.abs_difference.max() < 1e-9
+
+
+def test_cluster_idc_boundary_conditions():
+    assert bursts.idc_cluster(10, 0, 5, 25, 60, 900) == pytest.approx(1)
+    assert bursts.idc_cluster(1, 86400, 1, 1, 60, 60) == pytest.approx(1)
+    assert bursts.idc_cluster(1, 86400, 5, 25, 0, 60) == pytest.approx(26/6)
+    assert 1 <= bursts.idc_cluster(1, 86400, 5, 25, 60, 60) <= bursts.idc_cluster(1, 86400, 5, 25, 0, 60)

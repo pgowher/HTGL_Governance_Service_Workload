@@ -47,4 +47,4 @@ Compress-Archive -Path $Out -DestinationPath $Zip -Force
 ((Get-FileHash $Zip -Algorithm SHA256).Hash.ToLower() + "  " + (Split-Path $Zip -Leaf)) |
   Out-File -Encoding ascii "$Zip.sha256"
 "digest_check_exit=$DigestRc runner_exit=$RunRc (0 = passed)"
-"Created $Zip and $Zip.sha256. Copy both to the laptop folder /home/user/Desktop/TSC/incoming/."
+"Created $Zip and $Zip.sha256. Copy both to the laptop folder /home/gowher/Desktop/TSC/incoming/."

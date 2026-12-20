@@ -28,4 +28,4 @@ tar -czf "$ARCHIVE" \
 ( cd "$(dirname "$ARCHIVE")" && sha256sum "$(basename "$ARCHIVE")" > "$(basename "$ARCHIVE").sha256" )
 echo "Created: $ARCHIVE ($(du -h "$ARCHIVE" | cut -f1))"
 echo "Checksum: $ARCHIVE.sha256"
-echo "Copy BOTH files to the laptop folder /home/user/Desktop/TSC/incoming/ (HTGL_Ryzen_Runbook.docx, step G2)."
+echo "Copy BOTH files to the laptop folder /home/gowher/Desktop/TSC/incoming/ (HTGL_Ryzen_Runbook.docx, step G2)."

@@ -1,0 +1,53 @@
+{
+  "code_sha256": {
+    "bursts.py": "5177f9d950bb4f3cdd72bcca651a3d3dd82b6ebd3b41fd2ec0218b5f3cae2ee0",
+    "calibration.py": "65cff7138031ee1b38b72a08aba129e8c99c01e6c4516828000190ee89e8982a",
+    "data/sources.json": "c62944eb842baba1f630f6cc427ad9ff380e713c583b91fe458768e17ebe2f24",
+    "fetch_sources.py": "ad9db32f1405829c6bcbba41d32cf8aa1c108f4d2dd635864ba584f69407f367",
+    "model.py": "0fcb7350e2b0af66bc40c650673ffa6f82ea9457154990a9ba2ac5a3f3a9928f",
+    "pipeline_v2.py": "7750f04b87f5ca5c7c7a55c2a7df944edc7d6f83fa218796d7ee260ffe900191",
+    "schemas.py": "18e1ca3f4efb60a56d3f64bf06ec1203ecbe430507e76ef0baae13fa29542bd8",
+    "uq.py": "5da26f56d0ad06e9e99c8def9f5a412f9ed6d5ccc493b6bd2e70927e21b66010",
+    "validation.py": "b21d456df502c26efc78dc9bafc849cc98816fc3155bd911bb8f23202ab9ae04",
+    "validation/validation_plan.json": "1d0626860e307371f10b460b2b24b75e6dfce99375198187be857b48c48b396d"
+  },
+  "environment": {
+    "packages": {
+      "numpy": "2.3.5",
+      "openpyxl": "3.1.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "xlrd": "2.0.1"
+    },
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.12.16"
+  },
+  "outputs_sha256": {
+    "data/calibration/aemo_quarterly.csv": "bdf1873428f925da367fe1a5ed22bc95cd110e92646e20ebdbd587520d204284",
+    "data/calibration/beta_regression.csv": "09e9ac3888b3717230be1f78d6423c8aa010c511e0fd94cdf02e745ee7e6aa48",
+    "data/calibration/calibration_summary.json": "892d2ffeebbda9ccff15ca4841abe5750d9a4adb4db4f27f6c4c0637aa388f93",
+    "data/calibration/cdr_quarterly.csv": "3ddef92a12e1c6438b062903683f5f62dcbab7a6e3611f67840d96f7831c3619",
+    "data/calibration/elhub_monthly.csv": "308533adb55ae1cfe74d4a9b17e7b04cf62ffae54a620587f9f6714676531443",
+    "data/calibration/obl_monthly.csv": "2bce3a31d6eef17ff0f7b060bd1611c137258b00dc96e09780ec11c70e16b47e",
+    "data/calibration/parameter_calibration.csv": "084f1ac92921196d9de0d2244736ef517562139b8e84fb3ec4bc80041255e5a7",
+    "data/calibration/provenance.csv": "7d036c2feec0ccc88d85b54a8b27d3c7cbd3934921eda33aca08a931459e325c",
+    "data/calibration/sahamati_monthly.csv": "103903039813b2f7f035bb77a460e6510b529efaf0d4d7c3c242f3104671ebff",
+    "data/calibration/us_states.csv": "a3b4e1e6be666b41d8bba6bc5cbd3aa207d2a8e15c5c1554997fa25b95fc404f",
+    "data/calibration/us_tenure_mobility.csv": "d00e78d6f8b98953276721a53e6a2d526e9377299d9c416cadef54160a3d807b",
+    "data/model/burst_closed_form.csv": "40963fbd677b557124a12e10daae237a71647355da2ed0854419eba0f8a8d64c",
+    "data/model/burst_plausibility.csv": "a4f623280f0119dae9eb7f08992a1e6e7fe6a6a8f65ae45f34bab3701747b34a",
+    "data/model/burst_regime_shifts.csv": "b181b4f2a7cf1df2a836d95f27c15f5c93e409466116b1d087599ff1371f9271",
+    "data/model/burst_simulation.csv": "9f4cf4ba4d071f7df53294ca2220fef443b135b06c45a2f1f2c81c5b6b40521e",
+    "data/model/case_estimates.csv": "761f1e0b799ce468d07027b9214e68542291eb04ae3b958c73ca293f2a731e5a",
+    "data/model/fanout_lever.csv": "28660f2bff30f2ab10eb81bad3ebc0f987d18d8154f007ca7ac13973c481456f",
+    "data/model/lever_vs_uncertainty.csv": "487b320b465c57207d3281de88bb98b35e5eb62c15f82c7d699f19620f628b21",
+    "data/model/schema_record_sizes.csv": "45274165b9d6885b65e20aaa83eaa35c6bec3fad8a6da83178ef5d09ba55d879",
+    "data/model/sobol_indices.csv": "a32c3fc40cbdd6864034863147895610eb005b350ce08f1b953bf28537e23480",
+    "data/model/uq_summary.csv": "1d565d4d2fd953c1ee243c0b68ef5124f1e53862be64c99b6e62ce908ac84b0e",
+    "validation/DIAGNOSIS.md": "7cc7886ac61b40b645ddd3f49fb0121ec56a7c9fa93ad545d9b320823725383e",
+    "validation/plan_digest.txt": "7f6a232933a8e6c859b70d3ffed99c4c138ffa20be2208454de319a49c52a66e",
+    "validation/results.csv": "40cc1d86e00c7a88dc407de400d540613fd46bc182eeee093fefe227d5e6faf0",
+    "validation/results.json": "5c419d38d8b91c438257911ec1c1f26aff01877fca9f7fc0916006de125251f1",
+    "validation/validation_plan.json": "1d0626860e307371f10b460b2b24b75e6dfce99375198187be857b48c48b396d"
+  }
+}

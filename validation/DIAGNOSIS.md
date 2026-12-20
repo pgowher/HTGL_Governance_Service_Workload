@@ -30,7 +30,7 @@ calibration used in the model (last 4 quarters) already postdates the break.
 
 **V3: energy request intensity fell in late 2026.** For four hold-out quarters errors were 6–12 %
 (inside the interval). In Q3 2026 and the partial Q4 2026, invocations per consent fell from ~26
-to ~18 per day (−45 %), while consent counts were stable. This coincides with the 2026 surge in
+to ~18 per day (−31 %), while consent counts were stable. This coincides with the 2026 surge in
 pre-identification abandonments in energy; the cause is not identifiable from public aggregates.
 MAPE missed the threshold by 0.2 percentage points; coverage missed by one period.
 

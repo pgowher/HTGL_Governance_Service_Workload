@@ -4,7 +4,7 @@ title: "Modeling Coordination Service Workloads in Federated Energy-Data Ecosyst
 type: software
 authors:
   - family-names: "Parry"
-    given-names: "user Majeed"
+    given-names: "Gowher Majeed"
   - family-names: "Nahar"
     given-names: "Ankur"
 repository-code: "https://github.com/<github-username>/htgl-analytical-workload-characterization"
@@ -22,7 +22,7 @@ preferred-citation:
   title: "Modeling Coordination Service Workloads in Federated Energy-Data Ecosystems: A Demand-Side Analysis"
   authors:
     - family-names: "Parry"
-      given-names: "user Majeed"
+      given-names: "Gowher Majeed"
     - family-names: "Nahar"
       given-names: "Ankur"
   journal: "IEEE Transactions on Network and Service Management"

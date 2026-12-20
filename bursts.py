@@ -5,29 +5,25 @@ Two burst mechanisms, each with interpretable parameters:
 
 A. Clock-aligned automation. A fraction f of a stream with mean rate lam is
    scheduled at period boundaries (period P) and spread uniformly over a
-   jitter J (0 < J <= P). Maximum expected window-averaged rate, normalised
-   by lam, for a window of length D with n = floor(D/P) and r = D - nP:
-       PAR(D) = (1 - f) + (f P / D) (n + min(r, J) / J)
-   which reduces to (1 - f) + f P / J for D <= J and to 1 for D = mP.
-   (Up to v2.0 the code used (1 - f) + f P ceil(D/P) / D for D > J. The two
-   forms agree for every D <= P, which covers every window evaluated.)
+   jitter J. Expected peak-to-average ratio in a window of length D placed at
+   a burst start:
+       n = floor(D/P), r = D - n*P
+       PAR(D) = (1-f) + f*P/D * (n + min(r,J)/J), for D>0, 0<J<=P
 B. Trigger clusters (shot noise). Triggers arrive as Poisson(nu per day);
    each releases C events spread uniformly over w seconds. During a burst
        PAR(D) = 1 + C / (lam max(D, w))   (window inside or covering the burst)
    and for counting windows D >= w the index of dispersion is
-       IDC(D) = 1 + nu_s (E[C^2] - E[C]) (1 - w/(3D)) / (lam + nu_s E[C]),
-   nu_s = nu / 86400. The edge factor applies only to pairs of distinct events
-   from the same cluster. (Up to v2.0 the code applied it to the whole E[C^2]
-   term, which understates the IDC by nu_s E[C] w/(3D) / (lam + nu_s E[C]),
-   below 0.01 % for the configurations evaluated.)
+       IDC(D) = 1 + nu_s*(E[C^2]-E[C])/(lam+nu_s*E[C])*(1-w/(3D)),
+       nu_s = nu / 86400. Independent uniform event offsets within each cluster.
 
-Peak-window counts are Poisson given the intensity, so the p99.9 count in the
-peak window is the Poisson quantile of its expected count. A 1-second
-simulation of one day verifies each closed form.
+For deterministic intensity profiles (periodic automation and a Poissonized
+isolated trigger), peak-window counts are Poisson conditional on the profile.
+Recurring random clusters use a separate overdispersed model. A one-second
+simulation is an implementation check, not independent empirical validation.
 
 Calibration anchors:
 * f: share of "unattended" (background) API calls in CDR (energy 26 %,
-  banking 55 %, full period), used as a scenario value for the aligned share.
+  banking 55 %, full period) motivates alignment scenarios, not measured synchrony.
 * Sustained regime shifts observed in data: CDR energy consent-flow
   abandonments in 2026 vs 2025, and Elhub supplier switching in the 2022/23
   price crisis vs the post-crisis median.
@@ -62,16 +58,11 @@ WINDOWS = (1, 60, 900)
 # Closed forms
 # --------------------------------------------------------------------------- #
 def par_aligned(f: float, period: float, jitter: float, window: float) -> float:
-    """Maximum expected window-averaged rate over lam for clock-aligned automation."""
-
-    if not (0 < jitter <= period) or window <= 0:
-        raise ValueError("need 0 < jitter <= period and window > 0")
-    if window <= jitter:
-        return (1 - f) + f * period / jitter
-    n = math.floor(window / period)
-    r = window - n * period
+    """Maximum expected window-averaged rate / long-run mean."""
+    if not (0 <= f <= 1 and 0 < jitter <= period and window > 0):
+        raise ValueError("Require 0 <= f <= 1, 0 < jitter <= period, window > 0")
+    n, r = divmod(window, period)
     return (1 - f) + f * period / window * (n + min(r, jitter) / jitter)
-
 
 def par_cluster(lam: float, cluster: float, spread: float, window: float) -> float:
     return 1 + cluster / (lam * max(window, spread))
@@ -79,20 +70,20 @@ def par_cluster(lam: float, cluster: float, spread: float, window: float) -> flo
 
 def idc_cluster(lam: float, nu_per_day: float, c_mean: float, c_sq_mean: float,
                 spread: float = 0.0, window: float = np.inf) -> float:
-    """IDC of window counts for Poisson background plus Poisson-arriving clusters.
-
-    Pairs of distinct events from one cluster contribute E[C^2] - E[C]. Clusters that
-    straddle a window edge reduce that pair term by 1 - w/(3D) (uniform cluster start,
-    uniform spread over w <= D). Single events are counted in full.
-    """
-
+    """Continuous-time IDC for Poisson background and independent clusters
+    with iid uniform event offsets; valid for window >= spread."""
+    if (lam < 0 or nu_per_day < 0 or c_mean < 0 or c_sq_mean < c_mean
+            or spread < 0 or window <= 0 or spread > window):
+        raise ValueError("Invalid cluster parameters")
     nu_s = nu_per_day / DAY
-    edge = 1 - spread / (3 * window) if np.isfinite(window) else 1.0
-    return 1 + nu_s * (c_sq_mean - c_mean) * edge / (lam + nu_s * c_mean)
-
+    mean_rate = lam + nu_s * c_mean
+    if mean_rate <= 0:
+        raise ValueError("IDC requires a positive mean event rate")
+    edge = 1 - spread / (3 * window)
+    return 1 + nu_s * (c_sq_mean - c_mean) * edge / mean_rate
 
 def expected_daily_max_rate(expected_count: float, window: float, n_peak_windows: float) -> float:
-    """Approximate expected maximum over M independent peak windows: Poisson quantile at 1 - 1/(M+1)."""
+    """Daily-maximum quantile proxy (not exact expected maximum); M approximates peak-window opportunities."""
 
     return float(stats.poisson.ppf(1 - 1 / (n_peak_windows + 1), expected_count)) / window
 
@@ -267,6 +258,21 @@ def simulation_check() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def abandonment_storm_rates(p: model.Inputs, abandonments_per_completed: float) -> dict:
+    """Replace the baseline rejected-flow component, retain API-error records,
+    and recalculate volume-triggered checkpoints."""
+    if abandonments_per_completed < 0:
+        raise ValueError("Abandonment ratio must be nonnegative")
+    rates = model.component_rates(p)
+    grants = p.n_consumers * p.consents_per_consumer / p.consent_lifetime_days
+    baseline_rejections = grants * p.consent_rejection_rate / (1 - p.consent_rejection_rate)
+    rates["failed"] = rates["failed"] - baseline_rejections + grants * abandonments_per_completed
+    core = sum(rates[c] for c in ("consent", "authz", "failed", "revocation", "der"))
+    rates["checkpoint"] = np.maximum(model.actors(p) * DAY / p.checkpoint_interval_s,
+                                      core / p.checkpoint_batch_max)
+    return rates
+
+
 def regime_shift_table() -> pd.DataFrame:
     m = regime_shift_multipliers()
     rows = []
@@ -277,12 +283,13 @@ def regime_shift_table() -> pd.DataFrame:
             # (i) Elhub-type churn surge: consent lifecycle events multiplied.
             churn = replace(p, lifecycle_events_per_consent_year=p.lifecycle_events_per_consent_year
                             * m["elhub_switch_surge_multiplier"])
-            # (ii) CDR-type abandonment storm: each abandoned flow is a failed authorization event.
-            grants = p.n_consumers * p.consents_per_consumer / p.consent_lifetime_days
-            storm_extra = grants * m["cdr_energy_abandonments_per_completed_2026"]
+            # (ii) Replace baseline rejection records with one record per
+            # abandoned flow in the operationally motivated storm scenario.
+            storm_rates = abandonment_storm_rates(p, m["cdr_energy_abandonments_per_completed_2026"])
+            storm_total = float(sum(storm_rates.values()))
             rows.append({"case": case, "granularity": g, "baseline_events_per_s": base / DAY,
                          "churn_surge_multiplier_on_total": float(sum(model.component_rates(churn).values())) / base,
-                         "abandonment_storm_multiplier_on_total": (base + storm_extra) / base})
+                         "abandonment_storm_multiplier_on_total": storm_total / base})
     out = pd.DataFrame(rows)
     for k, v in m.items():
         out[k] = v

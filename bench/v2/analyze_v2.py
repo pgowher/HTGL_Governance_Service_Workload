@@ -19,6 +19,7 @@ Usage: python bench/v2/analyze_v2.py <results_dir>
 from __future__ import annotations
 
 import glob
+import hashlib
 import json
 import math
 import re
@@ -196,15 +197,34 @@ def headroom(caps: dict, out: Path) -> pd.DataFrame:
     return h
 
 
+def validate_protocol_digests(digests: dict, protocol_path: Path, digest_path: Path) -> None:
+    """Reject mixed campaigns; digest equality alone does not prove pre-registration."""
+    if not digest_path.is_file():
+        raise RuntimeError("Historical protocol digest is missing; recover original registration evidence.")
+    registered = digest_path.read_text().split()
+    actual = hashlib.sha256(protocol_path.read_bytes()).hexdigest()
+    if not registered or registered[0] != actual:
+        raise RuntimeError("Protocol differs from registered digest")
+    if not digests or any(digest != actual for digest in digests.values()):
+        raise RuntimeError("Benchmark runs do not match the registered protocol")
+
+
 def main() -> int:
     res = Path(sys.argv[1]).resolve()
     out = ROOT / "bench" / "v2" / "analysis" / res.name
     out.mkdir(parents=True, exist_ok=True)
     digests = {d: json.loads((res / d / "run_config.json").read_text())["protocol_sha256"]
                for d in ("pg_full", "trillian_full", "fabric_full")}
-    registered = (res.parents[2] / "bench" / "v2" / "protocol_digest.txt")
+    validate_protocol_digests(digests, ROOT / "bench/v2/BENCH_PROTOCOL.json",
+                              ROOT / "bench/v2/protocol_digest.txt")
     summary = {"run_id": res.name, "protocol_sha256_in_runs": digests,
                "pg": analyse_pg(res, out), "trillian": analyse_trillian(res, out), "fabric": analyse_fabric(res, out)}
+    summary["interpretation"] = {
+        "pg_P1_P2": "Historical timing proxies; inconclusive as isolated M/G/1 tests.",
+        "trillian_audit": "Component-wise acceptance and FIFO-estimated integration; not paired end-to-end.",
+        "fabric_P5": "Not instrumented (fixed-rate controller).",
+        "headroom": "Analytical independent balanced partition projection, not deployment measurements."
+    }
     caps = {
         "PostgreSQL 1 event/tx, critical tier": summary["pg"]["P3_critical"]["capacity_per_s"],
         "Trillian, critical tier (acceptance)": summary["trillian"]["P3_critical"]["capacity_per_s"],

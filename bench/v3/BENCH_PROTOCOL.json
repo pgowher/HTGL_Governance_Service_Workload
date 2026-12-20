@@ -1,0 +1,108 @@
+{
+  "protocol_version": 3,
+  "status": "DRAFT FOLLOW-UP \u2014 not registered or executed. Review and commit protocol/code/digest before any full run.",
+  "supersedes": "Separate PostgreSQL instrumentation follow-up; v2 historical measurements remain unchanged.",
+  "hardware": {
+    "host": "Ubuntu machine, AMD Ryzen 9 9950X (16 cores / 32 threads), 64 GB RAM, NVMe SSD",
+    "isolation": "System under test (SUT) and load generator run on disjoint physical cores (docker --cpuset-cpus for the SUT; taskset for the generator). CPU governor = performance. No other heavy workloads during runs.",
+    "default_cpu_split": {
+      "sut": "0-7,16-23",
+      "generator": "8-15,24-31",
+      "note": "Confirm SMT sibling numbering with `lscpu -e=CPU,CORE` and adjust in bench/v3/host.env if siblings are not i and i+16."
+    }
+  },
+  "workload": "Same calibrated Australia NECF per-session K=0.3 event mix and Protobuf payload sizes; Poisson dispatch. New measurement boundary makes v3 a separate experiment.",
+  "slos": {
+    "critical_path": {
+      "p99_s": 0.1,
+      "p999_s": 0.25,
+      "meaning": "authorization and consent decisions on the data-access path"
+    },
+    "audit_path": {
+      "p99_s": 2.0,
+      "meaning": "audit and anchoring records that tolerate seconds of delay"
+    }
+  },
+  "sustained_capacity_rule": "Highest tested target utilisation where all five repetitions have valid generator, meet tier-specific client response percentiles, complete >=98% offered, and no failures. Critical: p99 and p99.9; audit: p99. Report minimum actual offered rate across repetitions of selected level.",
+  "generator_validity": "A step is valid only if client dispatch lag p99 <= 2 ms and the generator cores' mean utilisation < 80 % (resource monitor). Invalid steps are reported and excluded from capacity.",
+  "backends": {
+    "B1_postgresql_hash_chain": {
+      "image": "postgres:16.4@sha256:e62fbf9d3e2b49816a32c400ed2dba83e3b361e6833e624024309c35d334b412",
+      "config": "fsync=on, synchronous_commit=on, shared_buffers=8GB, max_wal_size=32GB, checkpoint_timeout=60min (checkpoints recorded per step)",
+      "instrumentation": "Explicit SELECT FOR UPDATE before acquisition-return timestamp; client acknowledgement recorded inside pool context. Both intervals remain timing proxies; actual lock release not measured. Client response includes pool acquisition, excludes pool release.",
+      "main_experiment": {
+        "repetitions": 5,
+        "step_s": 120,
+        "warmup_s": 20,
+        "calibration_step": "open loop at 0.5 x closed-loop capacity; gives E[S], E[S^2]",
+        "utilisation_grid": [
+          0.1,
+          0.3,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.85,
+          0.9,
+          0.95,
+          1.0
+        ],
+        "grid_reference": "mu_S = 1 / E[S] from the calibration step of the same repetition"
+      },
+      "batching_experiment": {
+        "repetitions": 3,
+        "batch_sizes": [
+          1,
+          5,
+          10,
+          20,
+          50
+        ],
+        "max_wait_ms": 10,
+        "step_s": 60,
+        "warmup_s": 10,
+        "load_grid": [
+          0.3,
+          0.5,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "grid_reference": "closed-loop capacity with the same batch size"
+      }
+    }
+  },
+  "prespecified_tests": [
+    {
+      "id": "P1",
+      "name": "Queueing prediction at the B1 bottleneck (timing-proxy diagnostic)",
+      "rule": "Predict the mean lock wait at each grid step with Pollaczek-Khinchine, W = lambda E[S^2] / (2 (1 - lambda E[S])), using E[S], E[S^2] from the calibration step of the same repetition. Compare with the measured mean lock wait. Not a conclusive test of pure M/G/1 waiting/service times. Evaluate only valid grid steps in the stated range; flag an incomplete grid.",
+      "pass_if": "mean absolute relative error <= 0.25 over steps with target utilisation 0.3-0.85, pooled over repetitions, and no single step error beyond +/-0.50"
+    },
+    {
+      "id": "P2",
+      "name": "Formula check with same-step moments (timing-proxy diagnostic)",
+      "rule": "As P1 but with E[S], E[S^2] measured in the same step. Not a conclusive test of pure M/G/1 waiting/service times. Evaluate only valid grid steps in the stated range; flag an incomplete grid.",
+      "pass_if": "mean absolute relative error <= 0.15 over target utilisation 0.3-0.85"
+    },
+    {
+      "id": "P3",
+      "name": "Sustained capacity per backend and SLO tier",
+      "rule": "sustained_capacity_rule above",
+      "pass_if": "reported (no threshold)"
+    },
+    {
+      "id": "P4",
+      "name": "Run-to-run stability",
+      "rule": "Coefficient of variation of the closed-loop capacity across repetitions, per backend.",
+      "pass_if": "CV <= 0.05; otherwise results are flagged as noisy in the paper"
+    },
+    {
+      "id": "P5",
+      "name": "Generator validity",
+      "rule": "generator_validity above",
+      "pass_if": "all capacity-relevant steps valid"
+    }
+  ]
+}
