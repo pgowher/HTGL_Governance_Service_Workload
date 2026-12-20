@@ -104,7 +104,9 @@ class Param:
 
 
 def fit_distribution(p: Param) -> tuple[str, str]:
-    """Fit a Monte Carlo distribution that treats [lower, upper] as a 90% interval."""
+    """Parameterize scenario distributions using the reported range as a
+    nominal spread reference, not exact probability bounds. Beta parameters
+    use approximate moment matching; their quantiles need not match the range."""
 
     if p.kind == "count":
         return "point", json.dumps({"value": p.estimate})

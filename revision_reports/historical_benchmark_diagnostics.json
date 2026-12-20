@@ -1,0 +1,70 @@
+{
+  "scope": "Historical processed CSVs only; no raw latency replay or hardware rerun.",
+  "pg_legacy_proxy_P1_MAPE": 0.43320672222844175,
+  "pg_legacy_proxy_P2_MAPE": 0.4207277657517951,
+  "trillian_audit_component_sums": [
+    {
+      "rep": 0,
+      "accept_p999_s": 0.0241080945100003,
+      "integration_p999_s": 0.1609537923600309,
+      "integrated_fraction": 1.0,
+      "p999_component_sum_s": 0.1850618868700312
+    },
+    {
+      "rep": 1,
+      "accept_p999_s": 0.1533335734820029,
+      "integration_p999_s": 0.2676484024000002,
+      "integrated_fraction": 1.0,
+      "p999_component_sum_s": 0.42098197588200315
+    },
+    {
+      "rep": 2,
+      "accept_p999_s": 0.1931127335000006,
+      "integration_p999_s": 0.321305283659001,
+      "integrated_fraction": 1.0,
+      "p999_component_sum_s": 0.5144180171590016
+    },
+    {
+      "rep": 3,
+      "accept_p999_s": 0.247204122480001,
+      "integration_p999_s": 0.3737388416440012,
+      "integrated_fraction": 1.0,
+      "p999_component_sum_s": 0.6209429641240022
+    },
+    {
+      "rep": 4,
+      "accept_p999_s": 0.264507492864,
+      "integration_p999_s": 0.3980602661440094,
+      "integrated_fraction": 1.0,
+      "p999_component_sum_s": 0.6625677590080095
+    }
+  ],
+  "max_trillian_p999_component_sum_s": 0.6625677590080095,
+  "fabric_generator_validity": "not instrumented",
+  "max_estimated_instances": {
+    "Fabric, audit tier (lower bound, not saturated)": {
+      "consent": 1,
+      "request": 46,
+      "session": 13,
+      "token": 13
+    },
+    "PostgreSQL 1 event/tx, critical tier": {
+      "consent": 1,
+      "request": 33,
+      "session": 9,
+      "token": 9
+    },
+    "Trillian, audit tier (acceptance + integration)": {
+      "consent": 1,
+      "request": 40,
+      "session": 11,
+      "token": 11
+    },
+    "Trillian, critical tier (acceptance)": {
+      "consent": 1,
+      "request": 66,
+      "session": 18,
+      "token": 18
+    }
+  }
+}

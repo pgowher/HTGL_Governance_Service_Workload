@@ -53,3 +53,6 @@ bench/v2/fabric/caliper/report.html
 
 # Go modules vendored by the Fabric test network deployCC step (recreate from go.sum)
 bench/v2/fabric/chaincode/governance/vendor/
+
+# Prospective v3 follow-up: raw runs distributed as a separate artifact
+bench/results_v3/
